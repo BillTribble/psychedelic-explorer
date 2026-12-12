@@ -4,12 +4,11 @@ window.PX = window.PX || {};
 PX.timeline = (function () {
   const REF_YEAR = 2026;
   const MIN_AGE = 20;
-  const MAX_AGE = 80000;
+  const MAX_AGE = 26000;
   const LOG_MIN = Math.log(MIN_AGE);
   const LOG_MAX = Math.log(MAX_AGE);
 
   const TICKS = [
-    { y: -70000, label: '70k BP' },
     { y: -20000, label: '20k BP' },
     { y: -8000, label: '8000 BCE' },
     { y: -4000, label: '4000 BCE' },
