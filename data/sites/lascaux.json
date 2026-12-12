@@ -1,0 +1,106 @@
+{
+  "id": "lascaux",
+  "name": "Lascaux Cave",
+  "altNames": [
+    "Grotte de Lascaux",
+    "Lascaux"
+  ],
+  "country": "France",
+  "countryCode": "250",
+  "region": "Dordogne, Vézère Valley",
+  "lat": 45.0536,
+  "lon": 1.17,
+  "locationPrecision": "exact",
+  "dateStart": -19550,
+  "dateEnd": -19050,
+  "dateLabel": "c. 19,550–19,050 BCE (21,500–21,000 cal BP)",
+  "category": "rock-art",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Archaeologists and neuropsychologists including Paul Bahn, Patricia Helvenston, and Michel Lorblanchet dispute Lewis-Williams, Dowson, and Clottes's shamanic altered-states and entoptic model, arguing that geometric signs do not require trance, no psychoactive plant evidence exists in Franco-Cantabrian caves, and ethnographic analogies from southern African San rock art cannot be projected onto Upper Palaeolithic Europe.",
+  "summary": "Lascaux is a decorated limestone cave network in southwestern France containing over 600 Upper Palaeolithic parietal paintings and roughly 1,400 engravings, dated by recent AMS radiocarbon measurements of associated reindeer remains to c. 21,500–21,000 cal BP. J. David Lewis-Williams, Thomas Dowson, and Jean Clottes have cited Lascaux's geometric signs, deep chambers, and the narrative 'Shaft Scene' as evidence for shamanic altered states of consciousness and entoptic phenomena, though no psychoactive plants or residues have been found and leading Palaeolithic specialists strongly dispute the trance model.",
+  "details": [
+    "Discovered in September 1940 near Montignac in the Dordogne, Lascaux was first documented by Henri Breuil and extensively excavated and traced by André Glory between 1952 and 1963, when the cave was closed to the public to arrest microbial and calcite deterioration. Its galleries—including the Hall of the Bulls, Axial Gallery, Passageway, Nave, Chamber of Felines, and the deep Shaft (Puits)—preserve polychrome paintings and engravings of horses, aurochs, stags, bison, ibex, and enigmatic geometric signs executed with mineral pigments such as iron oxides and manganese dioxide.",
+    "Early radiocarbon dates on charcoal from the Shaft and floor deposits in the 1950s–2000s produced wide ranges (~15,500–19,000 uncal. BP, alongside older ~22,000–23,500 BP outliers), fueling debate between Solutrean stylistic attributions and early Magdalenian floor assemblages. In 2019, Sylvain Ducasse and Mathieu Langlais published ultrafiltered AMS radiocarbon dates on anthropogenically modified reindeer bones from multiple sectors clustering tightly around 17,600 uncal. BP (21,500–21,000 cal BP), placing the main occupations at the Badegoulian–early Magdalenian transition.",
+    "In 1988, J. David Lewis-Williams and Thomas Dowson proposed a three-stage neuropsychological model of Upper Palaeolithic art, arguing that dots, grids, zigzags, and nested curves in caves such as Lascaux represent 'entoptic phenomena' (phosphenes) generated in altered states of consciousness, while animals emerging from rock contours reflect deeper hallucinatory visions projected onto the cave wall as a spirit-world membrane. Building on earlier shamanic readings of the bird-headed ithyphallic figure and disemboweled bison in the Shaft (Kirchner 1952; Davenport and Jochim 1988), Clottes and Lewis-Williams argued that subterranean darkness, acoustic resonance, flickering animal-fat lamps, and possible psychoactive or rhythmic trance induction underlay Lascaux's ritual use.",
+    "This altered-states interpretation remains sharply contested. Patricia Helvenston and Paul Bahn (2002, 2003) argued that the three-stage trance model misrepresents clinical neuropsychology, that entoptic forms occur in ordinary waking perception without deep trance or hallucinogens, and that there is no empirical evidence for psychoactive plant or fungal use at Lascaux or in Upper Palaeolithic France. Cognitive and rock-art researchers such as Derek Hodgson and Michel Lorblanchet likewise argue that geometric motifs and naturalistic fauna can be explained through normal visual pattern-processing, social signaling, and multi-generational artistic traditions without invoking shamanic trance."
+  ],
+  "findings": [
+    "Over 600 parietal paintings and ~1,400 engravings across multiple subterranean chambers, executed with mineral ochre, hematite, and manganese pigments rather than organic dyes.",
+    "Ultrafiltered AMS radiocarbon dates on cut-marked reindeer remains from several cave sectors cluster around 17,600 uncal. BP (21,500–21,000 cal BP), corresponding to the Badegoulian–early Magdalenian transition (Ducasse & Langlais 2019).",
+    "Abstract geometric signs (grids, quadrangles, dots, and linear motifs) appear alongside animals and are interpreted by Lewis-Williams and Dowson as Stage 1 entoptic imagery.",
+    "The isolated deep 'Shaft Scene' depicts a prostrate bird-headed human figure with an erect phallus, a bird-topped staff, a wounded bison, and a rhinoceros, interpreted by some scholars as a shamanic trance or soul-flight depiction.",
+    "No archaeobotanical remains or chemical residues of psychoactive plants or fungi have been identified at Lascaux; hypothesized altered states rely on cave sensory deprivation, animal-fat stone lamps, and contested neuropsychological inference."
+  ],
+  "plants": [],
+  "images": [
+    {
+      "file": "File:Lascaux painting.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+      "caption": "Aurochs, horses, and deer painted in the Hall of the Bulls, original Lascaux Cave",
+      "credit": "EU",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Lascaux, squares painting.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascaux,_squares_painting.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Lascaux%2C_squares_painting.JPG/960px-Lascaux%2C_squares_painting.JPG",
+      "caption": "Geometric quadrangular signs and painted fauna (Lascaux replica, Anthropos Pavilion, Brno); such geometric motifs are cited in the entoptic-phenomena debate",
+      "credit": "HTO",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Lascaux II.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascaux_II.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lascaux_II.jpg/960px-Lascaux_II.jpg",
+      "caption": "Reproduction of painted horses and aurochs in the Lascaux II facsimile",
+      "credit": "Jack Versloot",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Lascaux entrance.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lascaux_entrance.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Lascaux_entrance.jpg/960px-Lascaux_entrance.jpg",
+      "caption": "Entrance to the original Lascaux Cave near Montignac, Dordogne, closed to the public since 1963",
+      "credit": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Lascaux",
+      "url": "https://en.wikipedia.org/wiki/Lascaux"
+    },
+    {
+      "title": "Entoptic phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Entoptic_phenomenon"
+    },
+    {
+      "title": "Magdalenian",
+      "url": "https://en.wikipedia.org/wiki/Magdalenian"
+    },
+    {
+      "title": "David Lewis-Williams",
+      "url": "https://en.wikipedia.org/wiki/David_Lewis-Williams"
+    }
+  ],
+  "references": [
+    {
+      "title": "Ducasse & Langlais 2019, Paléo 30-1 (Reassessing Lascaux 14C AMS chronology)",
+      "url": "https://doi.org/10.4000/paleo.4558"
+    },
+    {
+      "title": "Lewis-Williams & Dowson 1988, Current Anthropology 29(2) (The Signs of All Times)",
+      "url": "https://doi.org/10.1086/203629"
+    },
+    {
+      "title": "Helvenston & Bahn 2003, Cambridge Archaeological Journal 13(2) (Testing the 'Three Stages of Trance' Model)",
+      "url": "https://doi.org/10.1017/S0959774303000131"
+    },
+    {
+      "title": "Davenport & Jochim 1988, Antiquity 62(236) (The scene in the Shaft at Lascaux)",
+      "url": "https://doi.org/10.1017/S0003598X00074718"
+    }
+  ]
+}

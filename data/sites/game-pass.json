@@ -1,0 +1,134 @@
+{
+  "id": "game-pass",
+  "name": "Game Pass Shelter (San trance art)",
+  "altNames": [
+    "Game Pass 1",
+    "Kamberg Rock Art Shelter"
+  ],
+  "country": "South Africa",
+  "countryCode": "710",
+  "region": "Kamberg Nature Reserve, uKhahlamba-Drakensberg, KwaZulu-Natal",
+  "lat": -29.3937,
+  "lon": 29.6465,
+  "locationPrecision": "exact",
+  "dateStart": -2050,
+  "dateEnd": 1850,
+  "dateLabel": "c. 2050 BCE–1850 CE (4000–100 BP)",
+  "category": "rock-art",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Mainstream archaeologists and ethnographers (including J. David Lewis-Williams and Richard Lee) maintain that San healing dances depicted at Game Pass Shelter induced trance solely through rhythmic dancing, singing, and hyperventilation without psychoactive substances, whereas ethnobotanists (Winkelman & Dobkin de Rios 1989; Mitchell & Hudson 2004) argue that southern African plants such as Boophone disticha and Mesembryanthemum tortuosum (Sceletium tortuosum) may have played an overlooked ritual role.",
+  "summary": "Game Pass Shelter, a sandstone overhang in the Kamberg Nature Reserve of South Africa's Maloti-Drakensberg Park, preserves finely shaded San (Bushman) polychrome rock paintings often called the 'Rosetta Stone' of southern African rock art. J. David Lewis-Williams used its Main Panel—depicting a stumbling, dying eland and a partially transformed figure holding its tail—to interpret San rock art as visual records of shamanic trance dances and spiritual potency (n/om). While the paintings are widely accepted as depicting altered states of consciousness, whether southern African hunter-gatherers used psychoactive plants to induce or supplement those trances remains disputed.",
+  "details": [
+    "Cut into Clarens Formation sandstone in the uKhahlamba-Drakensberg foothills, Game Pass Shelter contains extensive fine-line polychrome paintings documented by the Rock Art Research Institute (RARI) at the University of the Witwatersrand and protected as a South African National Heritage Site. In the late 1970s and early 1980s, archaeologist J. David Lewis-Williams paired detailed panel recordings with 19th-century /Xam San testimonies from the Bleek and Lloyd archive and 20th-century Kalahari San ethnography to decode the shelter's Main Panel. The central 'Dying Eland' scene shows a large eland with crossed hind legs, lowered head, and bristling hair alongside a therianthropic figure with antelope hooves grasping its tail, which Lewis-Williams interpreted as a ritual specialist entering trance and harnessing the dying animal's supernatural potency (n/om).",
+    "Although individual paintings at Game Pass Shelter have not been directly radiocarbon-dated, RARI archives bracket the Eland Main Panel broadly to c. 4000–100 BP (c. 2050 BCE–1850 CE) based on regional stylistic sequences and Later Stone Age shelter deposits. Across the wider Maloti-Drakensberg and adjacent ranges, Aron Mazel and Alan Watchman (2003) used accelerator mass spectrometry (AMS) radiocarbon dating on calcium oxalate mineral crusts overlying and underlying pigments to show that Drakensberg painting traditions extend beyond 2,000–3,000 BP, and Adelphine Bonneau et al. (2017) directly dated carbon-black pigments in southern African shelters back several millennia into the nineteenth century CE.",
+    "The link between Game Pass Shelter's trance imagery and psychoactive plants is indirect and contested. Lewis-Williams and Kalahari ethnographers such as Richard Lee concluded that San healers achieved altered states (!kia) exclusively through prolonged rhythmic dancing, clapping, hyperventilation, and sensory exertion without chemical intoxicants. In contrast, ethnobotanists Michael Winkelman and Marlene Dobkin de Rios (1989), Peter Mitchell and Andrew Hudson (2004), and Jean-François Sobiecki (2008) noted that southern African hunter-gatherers possessed extensive pharmacological knowledge of psychoactive species—such as Mesembryanthemum tortuosum (kanna) and the toxic, deliriant bulb Boophone disticha—and argued that plant adjuncts may have been underreported or abandoned following colonial disruption, even though no botanical or chemical residues link such plants directly to Game Pass Shelter."
+  ],
+  "findings": [
+    "The Main Panel ('Rosetta Stone' of San rock art) depicts a stumbling, dying eland with crossed hind legs alongside a hooved therianthropic figure holding its tail, interpreted by J. David Lewis-Williams as a visual metaphor for trance and the transfer of spiritual potency (n/om).",
+    "Fine-line shaded polychrome paintings executed in red and white mineral pigments on Clarens Formation sandstone contain no known depictions or chemical residues of psychoactive plants.",
+    "Game Pass Shelter's panels lack direct radiocarbon dates and are bracketed by RARI at c. 4000–100 BP, consistent with regional AMS dates on oxalate crusts (Mazel & Watchman 2003) and carbon pigments (Bonneau et al. 2017) spanning more than 3,000 years.",
+    "Ethnobotanical reviews (Winkelman & Dobkin de Rios 1989; Mitchell & Hudson 2004) highlight psychoactive alkaloids in regional flora such as Mesembryanthemum tortuosum and Boophone disticha, challenging the mainstream ethnographic view that San trance dances were strictly non-pharmacological."
+  ],
+  "plants": [
+    {
+      "common": "Kanna",
+      "scientific": "Mesembryanthemum tortuosum",
+      "compounds": [
+        "mesembrine",
+        "mesembrenone",
+        "mesembrenol"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Mesembryanthemum_tortuosum",
+      "image": {
+        "file": "File:Sceletium tortuosum 01102003 Afrique du sud 2.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Sceletium_tortuosum_01102003_Afrique_du_sud_2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sceletium_tortuosum_01102003_Afrique_du_sud_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Mesembryanthemum tortuosum (syn. Sceletium tortuosum), native to South Africa",
+        "credit": "H Brisse (upload by Abalg)",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Century plant (Bushman poison bulb)",
+      "scientific": "Boophone disticha",
+      "compounds": [
+        "buphanidrine",
+        "buphanine",
+        "lycorine",
+        "buphanamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Boophone_disticha",
+      "image": {
+        "file": "File:Boophone disticha07.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Boophone_disticha07.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Boophone_disticha07.jpg/960px-Boophone_disticha07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Boophone disticha growing in habitat in South Africa",
+        "credit": "Paul venter",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Southern San - Eland Main Panel - Google Art Project.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Southern_San_-_Eland_Main_Panel_-_Google_Art_Project.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Southern_San_-_Eland_Main_Panel_-_Google_Art_Project.jpg/960px-Southern_San_-_Eland_Main_Panel_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Eland Main Panel at Game Pass Shelter, Kamberg, KwaZulu-Natal (Rock Art Research Institute archive)",
+      "credit": "Southern San (Rock Art Research Institute / Google Art Project)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Shaman at work Game Pass 2004 0522 121946AA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shaman_at_work_Game_Pass_2004_0522_121946AA.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Shaman_at_work_Game_Pass_2004_0522_121946AA.jpg/960px-Shaman_at_work_Game_Pass_2004_0522_121946AA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Detail of the 'Rosetta Stone' panel at Game Pass Shelter showing a therianthropic figure holding a dying eland's tail",
+      "credit": "Alandmanson",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "San rock art",
+      "url": "https://en.wikipedia.org/wiki/San_rock_art"
+    },
+    {
+      "title": "Maloti-Drakensberg Park",
+      "url": "https://en.wikipedia.org/wiki/Maloti-Drakensberg_Park"
+    },
+    {
+      "title": "David Lewis-Williams",
+      "url": "https://en.wikipedia.org/wiki/David_Lewis-Williams"
+    },
+    {
+      "title": "San peoples",
+      "url": "https://en.wikipedia.org/wiki/San_peoples"
+    },
+    {
+      "title": "Mesembryanthemum tortuosum",
+      "url": "https://en.wikipedia.org/wiki/Mesembryanthemum_tortuosum"
+    },
+    {
+      "title": "Boophone disticha",
+      "url": "https://en.wikipedia.org/wiki/Boophone_disticha"
+    }
+  ],
+  "references": [
+    {
+      "title": "Lewis-Williams, J. D. (1980), Ethnography and iconography: aspects of southern San thought and art, Man 15(3): 467–482",
+      "url": "https://doi.org/10.2307/2801345"
+    },
+    {
+      "title": "Winkelman, M., & Dobkin de Rios, M. (1989), Psychoactive properties of !Kung Bushmen medicine plants, Journal of Psychoactive Drugs 21(1): 51–59",
+      "url": "https://doi.org/10.1080/02791072.1989.10472143"
+    },
+    {
+      "title": "Mitchell, P., & Hudson, A. (2004), Psychoactive plants and southern African hunter-gatherers: a review of the evidence, Southern African Humanities 16: 39–57",
+      "url": "https://hdl.handle.net/10520/EJC84745"
+    },
+    {
+      "title": "Bonneau, A. et al. (2017), The earliest directly dated rock paintings from southern Africa: new AMS radiocarbon dates, Antiquity 91(356): 322–333",
+      "url": "https://doi.org/10.15184/aqy.2016.271"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "tiwanaku",
+  "name": "Tiwanaku",
+  "altNames": ["Tiahuanaco", "Tiahuanacu", "Taypiqala"],
+  "country": "Bolivia",
+  "countryCode": "068",
+  "region": "La Paz Department (Lake Titicaca Basin)",
+  "lat": -16.5547,
+  "lon": -68.6733,
+  "locationPrecision": "exact",
+  "dateStart": 500,
+  "dateEnd": 1000,
+  "dateLabel": "c. 500–1000 CE",
+  "category": "artifact",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Monumental ceremonial center in the southern Lake Titicaca basin where excavated stone and bone snuffing kits and carved monoliths document state-sponsored psychoactive snuff rituals during Tiwanaku's Middle Horizon florescence (c. 500–1000 CE). Major statues such as the Ponce and Bennett monoliths depict figures holding a qiru drinking vessel alongside a carved snuff tablet, linking hallucinogenic Anadenanthera (vilca) inhalation with ceremonial chicha consumption; specific reliefs have also been interpreted as depicting the mescaline-bearing San Pedro cactus.",
+  "details": [
+    "Located at ~3,825 m elevation near Lake Titicaca, Tiwanaku served as the monumental core of an influential Andean polity centered on sunken-court temples and terraced platforms including the Kalasasaya, Semi-Subterranean Temple, Akapana, and Putuni palace complex. Key stone sculptures were exhumed in twentieth-century excavations—most notably the 7.3 m Bennett Monolith (Stela 10) by Wendell C. Bennett in 1932 and the Ponce Monolith by Carlos Ponce Sanginés in 1957. Bayesian modeling of more than 100 radiocarbon dates by Erik J. Marsh and colleagues (2023) places the urban core's founding in the Late Formative (c. 110–180 CE), the cessation of monument building around 720 CE, and rapid residential collapse around 1010–1050 CE, framing the c. 500–1000 CE Tiwanaku IV–V peak of the snuffing complex.",
+    "Archaeological excavations at Tiwanaku itself—including the Putuni elite compound, the Akapana sector, and the nearby urban center of Lukurmata—have recovered camelid-bone and stone snuff trays, bone inhalation tubes, spatulas, and miniature mortars. Iconographic studies by José Berenguer (1998, 2001) and Constantino Manuel Torres (2001) established that monumental sculptures such as the Ponce, Bennett, and El Fraile monoliths explicitly depict elite or supernatural figures grasping a qiru drinking beaker in one hand and a rectangular snuff tablet in the other. While chemical residues have not been published from Tiwanaku's stone monuments themselves, GC-MS analysis of snuff powders associated with Tiwanaku-style wooden trays in hyper-arid cemeteries of San Pedro de Atacama, northern Chile (Torres et al. 1991), identified bufotenine, DMT, and 5-MeO-DMT from Anadenanthera colubrina (vilca/cebil) seeds imported from eastern Andean foothills.",
+    "In comparative analyses of the Ponce Stela (Torres and Torres 2014), Bennett Monolith, and the Gate of the Sun (Puerta del Sol), researchers have linked Tiwanaku's Staff Deity and winged attendant motifs directly to portable wooden snuff tablets distributed across the south-central Andes. Eleonora Mulvany (1994) and Constantino Torres have further interpreted stylized flowering columnar plant motifs carved on Tiwanaku sculpture—most prominently alongside camelids on the Bennett Monolith—as representations of the San Pedro cactus (Echinopsis pachanoi), alongside Anadenanthera motifs. Scholars note that whereas psychoactive snuffing paraphernalia and regional Anadenanthera use are directly corroborated by artifacts and chemical residues, San Pedro cactus identifications and visionary readings of the Gate of the Sun remain iconographic interpretations, as the Gateway's central frieze is also interpreted in calendrical and cosmological terms and lacks direct mescaline residue at the site."
+  ],
+  "findings": [
+    "Ponce Monolith (Kalasasaya courtyard, exhumed 1957): 3.05 m carved andesite stela depicting a standing figure holding a snuff tablet in its right hand and a qiru drinking vessel in its left.",
+    "Bennett Monolith (Stela 10, Semi-Subterranean Temple, exhumed 1932): 7.3 m reddish sandstone stela holding a qiru and snuff tablet, with low-relief panels showing camelids and plant forms interpreted by some scholars as San Pedro cactus.",
+    "Excavated snuffing paraphernalia at Tiwanaku and Lukurmata: camelid-bone and stone snuff trays (including a bone tray from the Putuni palace complex), hollow bone tubes, spatulas, and miniature mortars.",
+    "Gate of the Sun (Puerta del Sol): carved andesite portal bearing the Staff Deity and winged profile attendants, closely matching motifs incised on Tiwanaku-style wooden snuff tablets across the southern Andes.",
+    "Regional chemical confirmation: GC-MS analyses of Tiwanaku-style snuff kits from San Pedro de Atacama (Torres et al. 1991) detected bufotenine, DMT, and 5-MeO-DMT derived from Anadenanthera colubrina seeds."
+  ],
+  "plants": [
+    {
+      "common": "Vilca (Cebil)",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": ["Bufotenin", "DMT", "5-MeO-DMT"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg",
+        "caption": "Anadenanthera colubrina tree, source of vilca/cebil seeds used for Andean psychoactive snuff",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "common": "San Pedro cactus",
+      "scientific": "Echinopsis pachanoi",
+      "compounds": ["Mescaline"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi",
+      "image": {
+        "file": "File:Starr 070320-5799 Echinopsis pachanoi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_070320-5799_Echinopsis_pachanoi.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Starr_070320-5799_Echinopsis_pachanoi.jpg/960px-Starr_070320-5799_Echinopsis_pachanoi.jpg",
+        "caption": "Echinopsis pachanoi (San Pedro cactus), columnar Andean cactus rich in mescaline",
+        "credit": "Forest & Kim Starr",
+        "license": "CC BY 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Tiwanaku - Ponce monolith.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiwanaku_-_Ponce_monolith.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tiwanaku_-_Ponce_monolith.jpg/960px-Tiwanaku_-_Ponce_monolith.jpg",
+      "caption": "The Ponce Monolith in the Kalasasaya sunken courtyard at Tiwanaku, depicting a ceremonial figure holding a snuff tablet in its right hand and a qiru beaker in its left",
+      "credit": "P. Hughes",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:PUERTA DEL SOL TIWANAKU.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PUERTA_DEL_SOL_TIWANAKU.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/PUERTA_DEL_SOL_TIWANAKU.jpg/960px-PUERTA_DEL_SOL_TIWANAKU.jpg",
+      "caption": "The Gate of the Sun (Puerta del Sol) at Tiwanaku, carved with the Staff Deity and winged attendant frieze paralleled on Tiwanaku-style snuff trays",
+      "credit": "CLAUDIOLD",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Bennet Monolith, Tiwanaku.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bennet_Monolith,_Tiwanaku.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bennet_Monolith%2C_Tiwanaku.jpg/960px-Bennet_Monolith%2C_Tiwanaku.jpg",
+      "caption": "The 7.3 m Bennett Monolith (Stela 10), originally from the Semi-Subterranean Temple, covered in low-relief iconography including a snuff tablet, qiru, and plant motifs interpreted by some scholars as San Pedro cactus",
+      "credit": "Sodacan",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Snuff tablet MET DP102148.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuff_tablet_MET_DP102148.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Snuff_tablet_MET_DP102148.jpg",
+      "caption": "Tiwanaku-style carved wooden snuff tablet (4th–8th century CE, Metropolitan Museum of Art), representative of the Andean hallucinogenic snuffing complex",
+      "credit": "Metropolitan Museum of Art",
+      "license": "CC0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Tiwanaku",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "title": "Ponce Monolith",
+      "url": "https://en.wikipedia.org/wiki/Ponce_Monolith"
+    },
+    {
+      "title": "Bennett Monolith",
+      "url": "https://en.wikipedia.org/wiki/Bennett_Monolith"
+    },
+    {
+      "title": "Gate of the Sun",
+      "url": "https://en.wikipedia.org/wiki/Gate_of_the_Sun"
+    },
+    {
+      "title": "Anadenanthera colubrina",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina"
+    },
+    {
+      "title": "Echinopsis pachanoi",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi"
+    }
+  ],
+  "references": [
+    {
+      "title": "Torres 2001, Boletín de Arqueología PUCP 5",
+      "url": "https://doi.org/10.18800/boletindearqueologiapucp.200101.016"
+    },
+    {
+      "title": "Torres & Torres 2014, Art&Sensorium 1(1)",
+      "url": "https://doi.org/10.33871/23580437.2014.1.01.49-73"
+    },
+    {
+      "title": "Torres et al. 1991, Current Anthropology 32(5)",
+      "url": "https://doi.org/10.1086/204014"
+    },
+    {
+      "title": "Marsh et al. 2023, PLOS ONE 18(11)",
+      "url": "https://doi.org/10.1371/journal.pone.0288798"
+    }
+  ]
+}

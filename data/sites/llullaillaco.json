@@ -1,0 +1,144 @@
+{
+  "id": "llullaillaco",
+  "name": "Llullaillaco mummies",
+  "altNames": [
+    "Children of Llullaillaco",
+    "Momias de Llullaillaco",
+    "Llullaillaco Maiden"
+  ],
+  "country": "Argentina",
+  "countryCode": "032",
+  "region": "Salta Province",
+  "lat": -24.7197,
+  "lon": -68.5367,
+  "locationPrecision": "exact",
+  "dateStart": 1462,
+  "dateEnd": 1507,
+  "dateLabel": "c. 1462–1507 CE",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Three freeze-dried Inca child mummies excavated in 1999 near the ~6,700 m summit of Volcán Llullaillaco in northwestern Argentina preserve direct biochemical evidence of pre-sacrifice drugging. Incremental hair-strand analyses revealed escalating ingestion of coca leaves and alcohol (chicha maize beer) during the final months and weeks before their capacocha ritual entombment (radiocarbon dated to 1462–1507 CE).",
+  "details": [
+    "In March 1999, archaeologists Johan Reinhard, María Constanza Ceruti, and their team excavated three exceptionally preserved frozen mummies from an Inca summit shrine near the 6,739 m peak of Volcán Llullaillaco on the Argentina–Chile border: an adolescent girl known as the Maiden (La Doncella, ~13–15 years old) and two younger children, a boy (El Niño) and a girl (La Niña del Rayo, ~4–7 years old). Accompanying grave goods included miniature human and camelid figurines, textiles, pottery vessels, and botanical offerings. Initial radiocarbon dating placed the burials broadly in the late 15th to early 16th century CE, and Bayesian radiocarbon modeling of short-lived botanical remains published in 2026 refined the sacrifice window to 1462–1507 CE.",
+    "Because scalp hair grows at roughly 1 cm per month and locks in metabolic markers without degrading in freezing, arid conditions, Andrew S. Wilson and colleagues (2007, 2013) performed incremental stable isotope and liquid chromatography–tandem mass spectrometry (LC-MS/MS) analyses along segmented hair braids. All three children tested positive for cocaine and its primary metabolite benzoylecgonine, demonstrating repeated consumption of coca leaves (Erythroxylum coca). Researchers also detected cocaethylene—a metabolite synthesized in the liver only when cocaine and ethanol are present simultaneously—confirming co-ingestion of coca and alcohol alongside a carbon- and nitrogen-isotope shift toward maize and animal protein.",
+    "In the Maiden's 24-month hair sequence, coca intake rose sharply about 12 months before death—interpreted as marking her selection for the imperial capacocha rite—while both coca and alcohol consumption peaked markedly in her final weeks, and a wad of chewed coca leaves remained clenched in her mouth. Scholars interpret the escalating administration of coca and chicha maize beer as serving dual ritual and practical roles: inducing sacred altered states within Inca cosmology while sedating and pacifying the children during the arduous high-altitude ascent and entombment."
+  ],
+  "findings": [
+    "Three naturally freeze-dried Inca child mummies excavated in 1999 near the summit of Volcán Llullaillaco (~6,700 m elevation) with 46+ ritual grave goods including textiles, figurines, pottery, and plant offerings.",
+    "Segmented LC-MS/MS hair analysis detected cocaine and benzoylecgonine in all three children, confirming sustained coca leaf (Erythroxylum coca) consumption prior to death.",
+    "Detection of cocaethylene in hair segments proved simultaneous ingestion of cocaine and ethanol (interpreted as fermented maize beer, chicha).",
+    "In the Maiden's 24-month hair record, coca metabolites surged ~12 months before death and both coca and alcohol peaked in her final weeks; a chewed coca quid remained in her mouth.",
+    "Stable isotope shifts in hair indicated a transition to an elite diet rich in maize (Zea mays) and meat around one year before the sacrifice.",
+    "Radiocarbon dating of short-lived botanical offerings refined the capacocha burial window to 1462–1507 CE (peak probability c. 1499 CE)."
+  ],
+  "plants": [
+    {
+      "common": "Coca",
+      "scientific": "Erythroxylum coca",
+      "compounds": [
+        "Cocaine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Coca",
+      "image": {
+        "file": "File:Erythroxylum novogranatense var. Novogranatense (retouched).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Erythroxylum_novogranatense_var._Novogranatense_(retouched).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Erythroxylum_novogranatense_var._Novogranatense_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Coca (Erythroxylum) plant leaves and branches",
+        "credit": "Dbotany / Ilmari Karonen",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Maize (chicha)",
+      "scientific": "Zea mays",
+      "compounds": [
+        "Ethanol (fermented)"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Maize",
+      "image": {
+        "file": "File:Zea mays - Köhler–s Medizinal-Pflanzen-283.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Maize (Zea mays), the primary base for Andean chicha beer",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Momias de Llullaillaco en la Provincia de Salta (Argentina).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Momias_de_Llullaillaco_en_la_Provincia_de_Salta_(Argentina).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Momias_de_Llullaillaco_en_la_Provincia_de_Salta_%28Argentina%29.jpg/960px-Momias_de_Llullaillaco_en_la_Provincia_de_Salta_%28Argentina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The Llullaillaco Maiden (La Doncella), exhibited at the Museum of High Altitude Archaeology (MAAM), Salta",
+      "credit": "grooverpedro",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:El Niño, momias de Llullaillaco, Salta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o,_momias_de_Llullaillaco,_Salta.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/El_Ni%C3%B1o%2C_momias_de_Llullaillaco%2C_Salta.jpg/960px-El_Ni%C3%B1o%2C_momias_de_Llullaillaco%2C_Salta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "El Niño, one of the three frozen Inca child mummies from Llullaillaco, at MAAM, Salta",
+      "credit": "Joseph Castro",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Ajuar, momias del Llullaillaco.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ajuar,_momias_del_Llullaillaco.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Ajuar%2C_momias_del_Llullaillaco.jpg/960px-Ajuar%2C_momias_del_Llullaillaco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Miniature Inca textiles and grave goods excavated with the Llullaillaco mummies",
+      "credit": "José Fontanelli",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Chozas dobles.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chozas_dobles.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Chozas_dobles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Inca double-walled stone structures (chozas dobles) on the secondary summit of Volcán Llullaillaco",
+      "credit": "Christian Vitri",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Children of Llullaillaco",
+      "url": "https://en.wikipedia.org/wiki/Children_of_Llullaillaco"
+    },
+    {
+      "title": "Llullaillaco",
+      "url": "https://en.wikipedia.org/wiki/Llullaillaco"
+    },
+    {
+      "title": "Capacocha",
+      "url": "https://en.wikipedia.org/wiki/Capacocha"
+    },
+    {
+      "title": "Coca",
+      "url": "https://en.wikipedia.org/wiki/Coca"
+    },
+    {
+      "title": "Chicha",
+      "url": "https://en.wikipedia.org/wiki/Chicha"
+    }
+  ],
+  "references": [
+    {
+      "title": "Wilson et al. 2013, PNAS 110(33)",
+      "url": "https://doi.org/10.1073/pnas.1305117110"
+    },
+    {
+      "title": "Wilson et al. 2007, PNAS 104(42)",
+      "url": "https://doi.org/10.1073/pnas.0704276104"
+    },
+    {
+      "title": "Sieczkowska-Jacyna et al. 2026, Archaeometry",
+      "url": "https://doi.org/10.1111/arcm.70172"
+    },
+    {
+      "title": "Bray et al. 2005, J. Anthropol. Archaeol. 24(1)",
+      "url": "https://doi.org/10.1016/j.jaa.2004.11.001"
+    }
+  ]
+}

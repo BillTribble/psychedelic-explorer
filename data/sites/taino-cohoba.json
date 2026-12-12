@@ -1,0 +1,129 @@
+{
+  "id": "taino-cohoba",
+  "name": "Taíno cohoba",
+  "altNames": [
+    "Cojoba ritual complex",
+    "Hispaniola cohoba tradition",
+    "Cuevas de Borbón / El Pomier"
+  ],
+  "country": "Dominican Republic",
+  "countryCode": "214",
+  "region": "Hispaniola",
+  "lat": 18.4677,
+  "lon": -70.135,
+  "locationPrecision": "approximate",
+  "dateStart": 974,
+  "dateEnd": 1520,
+  "dateLabel": "c. 974–1520 CE",
+  "category": "artifact",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Pre-Columbian Taíno elites and ritual specialists (behiques) on Hispaniola inhaled cohoba, a potent hallucinogenic snuff prepared primarily from roasted and ground seeds of Anadenanthera peregrina, during ceremonies recorded by Spanish chroniclers from 1494 onward. Archaeological evidence across the Dominican Republic and Greater Antilles includes carved hardwood zemí cohoba stands, bifurcated inhalation tubes, manatee-bone vomiting spatulas, and cave pictographs such as those in Cuevas del Pomier. Paired AMS radiocarbon dating of carved Guaiacum cohoba stands and direct dating of Pomier charcoal rock art anchor the tradition from at least the late tenth century CE through European contact.",
+  "details": [
+    "Early colonial accounts from Hispaniola—beginning with Friar Ramón Pané (recorded c. 1494–1498 and first published in 1511) and expanded by Bartolomé de Las Casas and Gonzalo Fernández de Oviedo—describe caciques and behiques fasting, purging with carved vomiting spatulas, and inhaling a cinnamon-colored powder called cohoba through forked tubes from circular trays or platforms atop carved zemí deity figures. Chroniclers reported rapid psychoactive onset, spatial disorientation, and visionary trances interpreted as direct communication with ancestral spirits and zemís for healing and divination.",
+    "Because early European observers sometimes conflated cohoba with tobacco smoking, 19th-century scholars debated whether cohoba was a Nicotiana preparation until botanist William E. Safford (1916) demonstrated that its primary active source was Anadenanthera peregrina (then classified as Piptadenia peregrina), matching South American yopo snuff traditions—while Nicotiana tabacum was also used in parallel or blended ceremonies such as cojibá. Direct microbotanical confirmation in the Greater Antilles arrived when Jaime R. Pagán-Jiménez and Lisabeth A. Carlson (2014) identified Anadenanthera peregrina seed starch grains on a coral milling stone from eastern Puerto Rico dated to c. 1150–1250 CE.",
+    "Material chronology in Hispaniola has been refined by Joanna Ostapkowicz and collaborators (2011, 2012) using wood taxonomic identification and paired pith-and-outer-edge AMS radiocarbon dating to correct for old-wood effects in slow-growing Guaiacum (lignum vitae) hardwoods; their Bayesian model dates the Metropolitan Museum's carved zemí cohoba stand (1979.206.380, tentatively attributed to Hispaniola) to 974–1020 cal CE. At Cuevas de Borbón (El Pomier) in San Cristóbal Province, Dominican Republic, Marcos García-Diez and colleagues (2022) obtained a direct AMS radiocarbon date of 890 ± 30 BP (1045–1225 cal CE) on charcoal pigment from a bird pictograph in Cave No. 1, within the same karst complex where Cave No. 2 preserves a pictograph interpreted as a behique performing the cohoba ceremony."
+  ],
+  "findings": [
+    "Paired pith-and-outer-edge AMS radiocarbon dating of the Metropolitan Museum Guaiacum zemí cohoba stand (1979.206.380, tentatively attributed to Hispaniola) modeled creation at 974–1020 cal CE (Ostapkowicz et al. 2012).",
+    "Direct AMS radiocarbon dating of charcoal pigment from a bird pictograph in Borbón Cave No. 1 (Cuevas del Pomier, Dominican Republic) yielded 890 ± 30 BP (1045–1225 cal CE; García-Diez et al. 2022).",
+    "A pictograph in Cave No. 2 at Cuevas del Pomier is interpreted as depicting a Taíno behique performing cohoba inhalation.",
+    "Precolonial Greater Antillean ritual assemblages include carved hardwood cohoba stands, bifurcated inhalation tubes, bone snuff spoons, and manatee-bone vomiting spatulas used for ritual purification prior to inhalation.",
+    "Microbotanical starch-grain analysis of a coral milling stone in eastern Puerto Rico (c. 1150–1250 CE) recovered Anadenanthera peregrina seed starch, providing direct Greater Antillean evidence of cojoba seed processing (Pagán-Jiménez & Carlson 2014)."
+  ],
+  "plants": [
+    {
+      "common": "Cohoba / Yopo",
+      "scientific": "Anadenanthera peregrina",
+      "compounds": [
+        "Bufotenin",
+        "DMT",
+        "5-MeO-DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_peregrina",
+      "image": {
+        "file": "File:Anadenanthera peregrina.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_peregrina.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Anadenanthera_peregrina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Botanical illustration of Anadenanthera peregrina (cohoba / yopo)",
+        "credit": "Clement b (Wikimedia Commons)",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Deity Figure (Zemí) MET DP295635.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Deity_Figure_(Zem%C3%AD)_MET_DP295635.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Deity_Figure_%28Zem%C3%AD%29_MET_DP295635.jpg/960px-Deity_Figure_%28Zem%C3%AD%29_MET_DP295635.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Taíno carved Guaiacum wood zemí cohoba stand with shell inlay, tentatively attributed to Hispaniola (974–1020 cal CE; Metropolitan Museum of Art, 1979.206.380)",
+      "credit": "Metropolitan Museum of Art",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Pictografia cohoba.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pictografia_cohoba.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Pictografia_cohoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Pre-Columbian pictograph in Cave No. 2 at Cuevas del Pomier (San Cristóbal, Dominican Republic), interpreted as a behique performing the cohoba ritual",
+      "credit": "Espeleogrupo (Wikimedia Commons)",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "File:Taino - Cohaba Inhaler in the Form of a Shaman - Walters 2006156.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Taino_-_Cohaba_Inhaler_in_the_Form_of_a_Shaman_-_Walters_2006156.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Taino_-_Cohaba_Inhaler_in_the_Form_of_a_Shaman_-_Walters_2006156.jpg/960px-Taino_-_Cohaba_Inhaler_in_the_Form_of_a_Shaman_-_Walters_2006156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Taíno carved bone cohoba inhaler in the form of a shaman/deity figure (Walters Art Museum, 2006.156)",
+      "credit": "Walters Art Museum",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Spatula, 900–1492. Caribbean, Greater Antilles, Taino, 10th-15th century. Manatee bone.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Spatula,_900%E2%80%931492._Caribbean,_Greater_Antilles,_Taino,_10th-15th_century._Manatee_bone.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Spatula%2C_900%E2%80%931492._Caribbean%2C_Greater_Antilles%2C_Taino%2C_10th-15th_century._Manatee_bone.jpg/960px-Spatula%2C_900%E2%80%931492._Caribbean%2C_Greater_Antilles%2C_Taino%2C_10th-15th_century._Manatee_bone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Taíno carved manatee-bone vomiting spatula (10th–15th century CE), used for ritual purging prior to cohoba inhalation (Cleveland Museum of Art, 1995.244)",
+      "credit": "Cleveland Museum of Art (Gift of Brian and Florence Mahony)",
+      "license": "CC0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Cohoba",
+      "url": "https://en.wikipedia.org/wiki/Cohoba"
+    },
+    {
+      "title": "Pomier Caves",
+      "url": "https://en.wikipedia.org/wiki/Pomier_Caves"
+    },
+    {
+      "title": "Zemi",
+      "url": "https://en.wikipedia.org/wiki/Zemi"
+    },
+    {
+      "title": "Anadenanthera peregrina",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_peregrina"
+    },
+    {
+      "title": "Taíno",
+      "url": "https://en.wikipedia.org/wiki/Ta%C3%ADno"
+    }
+  ],
+  "references": [
+    {
+      "title": "Ostapkowicz et al. 2012, Journal of Archaeological Science 39(7)",
+      "url": "https://doi.org/10.1016/j.jas.2012.01.035"
+    },
+    {
+      "title": "Pagán-Jiménez & Carlson 2014, Latin American Antiquity 25(1)",
+      "url": "https://doi.org/10.7183/1045-6635.25.1.101"
+    },
+    {
+      "title": "García-Diez et al. 2022, Latin American Antiquity 33(3)",
+      "url": "https://doi.org/10.1017/laq.2022.37"
+    },
+    {
+      "title": "Ostapkowicz et al. 2011, Antiquity 85(329)",
+      "url": "https://doi.org/10.1017/S0003598X00068411"
+    }
+  ]
+}

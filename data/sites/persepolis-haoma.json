@@ -1,0 +1,137 @@
+{
+  "id": "persepolis-haoma",
+  "name": "Persepolis haoma mortars",
+  "altNames": [
+    "Persepolis Treasury green chert implements",
+    "Persepolis Aramaic Green Chert (PAGC) vessels",
+    "Takht-e Jamshid Treasury"
+  ],
+  "country": "Iran",
+  "countryCode": "364",
+  "region": "Marvdasht Plain, Fars Province",
+  "lat": 29.9350,
+  "lon": 52.8900,
+  "locationPrecision": "exact",
+  "dateStart": -479,
+  "dateEnd": -435,
+  "dateLabel": "479–435 BCE",
+  "category": "artifact",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Baruch A. Levine (1972), Paul Bernard (1972), Joseph Naveh and Shaul Shaked (1973), and Gad Barnea (2025) dispute Raymond Bowman's (1970) interpretation of the inscriptions as records of haoma ceremonies at Persepolis, arguing instead that the Aramaic ink dockets track provincial tribute or regulated gifts from Arachosia, while the psychoactive versus stimulant identity of haoma itself also remains contested.",
+  "summary": "Excavations in Hall 38 of the Imperial Treasury at Persepolis (1936–1938) uncovered 269 carved green chert mortars, pestles, plates, and trays, 203 of which carry Imperial Aramaic ink inscriptions dated between 479/478 and 436/435 BCE. Raymond Bowman (1970) interpreted the utensils as ritual equipment used in Achaemenid court haoma ceremonies, though subsequent philological and archaeological studies view them primarily as administrative tribute or gift dockets connected with Arachosia. No organic residue analysis has been published on the vessels, and scholars continue to debate whether ancient haoma was an ephedrine-containing stimulant (Ephedra spp.) or a harmala-alkaloid preparation (Peganum harmala).",
+  "details": [
+    "During the University of Chicago Oriental Institute excavations at Persepolis directed by Erich F. Schmidt (1936–1938), archaeologists recovered a large cache of finely worked green chert implements clustered primarily in Hall 38 of the Imperial Treasury. As cataloged in Schmidt's 1957 report (Persepolis II, Table 1), the assemblage comprises 269 objects: 97 mortars, 80 pestles, 85 plates, and 7 trays. Formulaic inscriptions written in black ink in Imperial Aramaic appear on 203 pieces (79 mortars, 68 pestles, 55 plates, and 1 tray) and preserve regnal year dates spanning from Year 7 of Xerxes I (479/478 BCE) to Year 29 of Artaxerxes I (436/435 BCE).",
+    "In his 1970 editio princeps (Aramaic Ritual Texts from Persepolis), Raymond A. Bowman interpreted the objects—whose inscriptions explicitly name the utensils as hwn ('mortar', cognate with Avestan hāvana-) and ʾbswn ('pestle')—as cultic implements used in Zoroastrian-style haoma-pressing rituals performed at Persepolis. That interpretation was immediately challenged by Baruch A. Levine (1972), Paul Bernard (1972), and Joseph Naveh and Shaul Shaked (1973), and has been re-evaluated more recently by Gad Barnea (2025). Critics note that the Aramaic dockets read as administrative transfer and accounting records naming treasurers, sub-treasurers, and geographical locales in Arachosia (modern southern Afghanistan, where the green chert likely originated), and that many implements stored in bulk in the Treasury show little or no grinding wear.",
+    "Because no chemical or archaeobotanical residue analysis has confirmed plant alkaloids on the Persepolis mortars or pestles, their direct link to psychoactive consumption remains inferred rather than demonstrated. Even within broader studies of Indo-Iranian haoma (cognate with Vedic soma), the botanical identity of the pressed plant is contested: Dieter Taillieu (Encyclopaedia Iranica) and Harry Falk (1989) argue that the ritual plant was Ephedra (such as E. intermedia, E. procera, or E. distachya), valued as an ephedrine-rich stimulant rather than a hallucinogen, whereas David Stophlet Flattery and Martin Schwartz (1989) proposed Syrian rue (Peganum harmala), rich in beta-carboline alkaloids such as harmaline and harmine, possibly combined with Ephedra."
+  ],
+  "findings": [
+    "Excavation of 269 green chert implements (97 mortars, 80 pestles, 85 plates, and 7 trays) predominantly from Hall 38 of the Persepolis Treasury (Schmidt 1957).",
+    "Preservation of Imperial Aramaic ink inscriptions on 203 implements dated to regnal years from Year 7 of Xerxes I (479/478 BCE) through Year 29 of Artaxerxes I (436/435 BCE).",
+    "Aramaic lexical terms on the vessels including hwn (mortar) and ʾbswn (pestle), structurally matching implements used to pound and press plant stalks in Zoroastrian haoma preparation.",
+    "Administrative formulas, place-names, and stone provenance linking the assemblage to the eastern satrapy of Arachosia rather than exclusively to local liturgical performance at Persepolis.",
+    "Absence of published chemical or archaeobotanical residue evidence on the stone vessels, leaving both active ritual use at Persepolis and specific plant ingredients unverified."
+  ],
+  "plants": [
+    {
+      "common": "Jointfir (Ephedra)",
+      "scientific": "Ephedra distachya",
+      "compounds": [
+        "Ephedrine",
+        "Pseudoephedrine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephedra_distachya",
+      "image": {
+        "file": "File:Ephedra distachya (with cones) 2011 1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ephedra_distachya_(with_cones)_2011_1.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ephedra_distachya_%28with_cones%29_2011_1.jpg/960px-Ephedra_distachya_%28with_cones%29_2011_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Ephedra distachya stems and cones; Eurasian Ephedra species are widely identified in Iranology as a primary botanical source for haoma.",
+        "credit": "Le.Loup.Gris",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Syrian rue",
+      "scientific": "Peganum harmala",
+      "compounds": [
+        "Harmaline",
+        "Harmine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peganum_harmala",
+      "image": {
+        "file": "File:Peganum harmala kz02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peganum_harmala_kz02.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Peganum_harmala_kz02.jpg/960px-Peganum_harmala_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Peganum harmala (Syrian rue / esfand), proposed by Flattery and Schwartz (1989) as the psychoactive core of ancient haoma.",
+        "credit": "Krzysztof Ziarnek, Kenraiz",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Persepolis Mortars.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Persepolis_Mortars.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Persepolis_Mortars.jpg/960px-Persepolis_Mortars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Achaemenid-period stone mortars displayed in the Persepolis Museum, Iran.",
+      "credit": "Pentocelo",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:The Treasury, Persepolis, Iran (47779493071).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Treasury,_Persepolis,_Iran_(47779493071).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/The_Treasury%2C_Persepolis%2C_Iran_%2847779493071%29.jpg/960px-The_Treasury%2C_Persepolis%2C_Iran_%2847779493071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Excavated ruins of the Imperial Treasury at Persepolis, where the green chert implements were found.",
+      "credit": "Carole Raddato",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "File:Persepolis 24.11.2009 11-55-27.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Persepolis_24.11.2009_11-55-27.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Persepolis_24.11.2009_11-55-27.jpg/960px-Persepolis_24.11.2009_11-55-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Imperial Treasury complex on the southeastern terrace of Persepolis.",
+      "credit": "Hansueli Krapf",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Persepolis",
+      "url": "https://en.wikipedia.org/wiki/Persepolis"
+    },
+    {
+      "title": "Haoma",
+      "url": "https://en.wikipedia.org/wiki/Haoma"
+    },
+    {
+      "title": "Ephedra distachya",
+      "url": "https://en.wikipedia.org/wiki/Ephedra_distachya"
+    },
+    {
+      "title": "Peganum harmala",
+      "url": "https://en.wikipedia.org/wiki/Peganum_harmala"
+    },
+    {
+      "title": "Achaemenid Empire",
+      "url": "https://en.wikipedia.org/wiki/Achaemenid_Empire"
+    }
+  ],
+  "references": [
+    {
+      "title": "Bowman 1970, Aramaic Ritual Texts from Persepolis (OIP 91, University of Chicago)",
+      "url": "https://isac.uchicago.edu/publications/aramaic-ritual-texts-persepolis"
+    },
+    {
+      "title": "Levine 1972, Review: Aramaic Texts from Persepolis, JAOS 92(1): 70–79",
+      "url": "https://doi.org/10.2307/600138"
+    },
+    {
+      "title": "Barnea 2025, Deciphering Arachosian Tribute at Persepolis, Religions 16(8): 965",
+      "url": "https://doi.org/10.3390/rel16080965"
+    },
+    {
+      "title": "Falk 1989, Soma I and II, Bulletin of the School of Oriental and African Studies 52(1): 77–90",
+      "url": "https://doi.org/10.1017/S0041977X00023077"
+    }
+  ]
+}

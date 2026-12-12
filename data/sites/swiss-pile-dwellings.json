@@ -1,0 +1,128 @@
+{
+  "id": "swiss-pile-dwellings",
+  "name": "Arbon Bleiche 3 and the Alpine pile dwellings",
+  "altNames": [
+    "Arbon-Bleiche 3",
+    "Bleiche 2–3",
+    "Alpine lake dwellings",
+    "Pfahlbauten"
+  ],
+  "country": "Switzerland",
+  "countryCode": "756",
+  "region": "Canton of Thurgau (Lake Constance) & Swiss Plateau",
+  "lat": 47.5038,
+  "lon": 9.4278,
+  "locationPrecision": "exact",
+  "dateStart": -3384,
+  "dateEnd": -3370,
+  "dateLabel": "3384–3370 BCE",
+  "category": "residue",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "While waterlogged Papaver somniferum cultivation at Arbon Bleiche 3 and across Swiss Neolithic pile dwellings is undisputed, archaeobotanists such as Sabine Hosch and Stefanie Jacomet (2004) interpret the seeds primarily as an oilseed and food crop—noting that mature seeds lack opiates and direct alkaloid or scored-capsule evidence is absent—whereas scholars including Mark Merlin (2003) and Elisa Guerra-Doce (2015) argue that Neolithic cultivators likely also recognized and exploited the plant's psychoactive latex.",
+  "summary": "Arbon Bleiche 3 is a waterlogged Late Neolithic lakeshore settlement on Lake Constance in Switzerland, precisely dated by dendrochronology to 3384–3370 BCE. Alongside contemporaneous Alpine pile dwellings such as Robenhausen and Zürich-Parkhaus Opéra, it preserves dense assemblages of uncharred opium poppy (Papaver somniferum) seeds, with poppy seeds recovered in every analyzed sediment sample at Arbon Bleiche 3. Although the plant's Neolithic cultivation across the Swiss Plateau is firmly established, scholars remain divided over whether Alpine pile dwellers grew it strictly as a nutritious oilseed and food crop or also harvested its analgesic, psychoactive capsule latex.",
+  "details": [
+    "Rescue excavations conducted between 1993 and 1995 by the Amt für Archäologie Thurgau under Urs Leuzinger uncovered 1,050 m² of the Arbon Bleiche 3 lakeshore village, exposing 27 house ground plans belonging to the transitional Pfyn-to-Horgen culture horizon. Anaerobic waterlogged sediments sealed beneath rising lake waters after a fire preserved wood, textiles, coprolites, and fragile plant macroremains in exceptional condition, allowing tree-ring dating to pinpoint construction in 3384 BCE and abandonment in 3370 BCE. Listed in 2011 as part of the UNESCO World Heritage 'Prehistoric pile dwellings around the Alps' (site Bleiche 2–3), Arbon Bleiche 3 belongs to a broader network of 5th–3rd millennium BCE Swiss wetland settlements—including Robenhausen on Lake Pfäffikon, Twann, Egolzwil, and Zürich-Parkhaus Opéra—long famous for abundant prehistoric poppy finds.",
+    "Archaeobotanical analysis of Arbon Bleiche 3 by Sabine Hosch and Stefanie Jacomet (2004) recovered uncharred Papaver somniferum seeds in 100% of sampled cultural-layer sediments alongside flax (Linum usitatissimum), cereals, and gathered wild fruits, establishing local cultivation. Broader direct AMS radiocarbon dating of tiny waterlogged seeds by Aurélie Salavert et al. (2020) demonstrated that opium poppy reached the western Alps by c. 5000–4800 cal BCE after dispersing from the western Mediterranean, where its probable wild progenitor (P. somniferum subsp. setigerum) is native. Subsequent geometric morphometric analyses of waterlogged seeds from ten Neolithic circum-Alpine and Mediterranean sites by Àgueda Jesus et al. (2021, 2023) documented larger, domesticated-type poppy seeds around the Alps during the Late Neolithic.",
+    "Whether Alpine pile dwellers used Papaver somniferum for its psychoactive alkaloids remains debated. Archaeobotanists including Hosch and Jacomet (2004) and Daniel Zohary, Maria Hopf, and Ehud Weiss (2012) treat the Swiss lakeshore poppy primarily as an alimentary and oil-producing crop—pointing to high seed oil content, pressed poppy-seed cake remains at Robenhausen, negligible opiate levels in mature seeds, and the absence of direct alkaloid residues or demonstrably scored capsules. Conversely, researchers of prehistoric intoxicants such as Mark Merlin (2003), Andrew Sherratt (1995), and Elisa Guerra-Doce (2015) argue that communities cultivating P. somniferum intensively and preserving whole seed capsules were likely aware of the milky latex's narcotic and analgesic effects, leaving open a dual culinary and medicinal or ritual role."
+  ],
+  "findings": [
+    "Dendrochronological analysis of structural timbers from the 1993–1995 Arbon Bleiche 3 excavations dated the village precisely to 3384–3370 BCE (Pfyn–Horgen transition).",
+    "Carpological study by Sabine Hosch and Stefanie Jacomet (2004) identified uncharred Papaver somniferum seeds in all analyzed waterlogged sediment samples at Arbon Bleiche 3.",
+    "Direct mini-AMS radiocarbon dating by Salavert et al. (2020) placed the arrival of Papaver somniferum in the western Alpine region at c. 5000–4800 cal BCE.",
+    "Geometric morphometric analysis by Jesus et al. (2023) on waterlogged Neolithic seeds showed larger, domesticated-morphotype poppy seeds in circum-Alpine sites compared with western Mediterranean contexts.",
+    "No direct opium alkaloid residues or scored poppy capsules have been confirmed at Arbon Bleiche 3, leaving food/oilseed versus psychoactive/medicinal use unresolved."
+  ],
+  "plants": [
+    {
+      "common": "Opium poppy",
+      "scientific": "Papaver somniferum",
+      "compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine",
+        "Papaverine",
+        "Noscapine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+      "image": {
+        "file": "File:Papaver somniferum flowers.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering Papaver somniferum (opium poppy); waterlogged seeds of this species appear across Neolithic Alpine pile dwellings including Arbon Bleiche 3.",
+        "credit": "tanja niggendijker",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Arbon-Bleiche 3, Modell.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Arbon-Bleiche_3,_Modell.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Arbon-Bleiche_3%2C_Modell.jpg/960px-Arbon-Bleiche_3%2C_Modell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Architectural scale model of the Late Neolithic lakeshore village of Arbon Bleiche 3 (3384–3370 BCE), created by Christoph Müller for the Amt für Archäologie Thurgau.",
+      "credit": "Christoph Müller, Amt für Archäologie des Kantons Thurgau",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:Pfyn pottery1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pfyn_pottery1.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Pfyn_pottery1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Fourth-millennium BCE Pfyn culture ceramic vessels from the Lake Constance pile-dwelling region (Landesmuseum Württemberg).",
+      "credit": "Landesmuseum Würtemberg, Stuttgart / P. Frankenstein / H. Zwietasch",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Robenhausen Pottery.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Robenhausen_Pottery.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Robenhausen_Pottery.jpg/960px-Robenhausen_Pottery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Neolithic Pfyn-culture pottery fragment from the Swiss pile-dwelling settlement of Wetzikon-Robenhausen, another key site for preserved poppy seeds and capsules (British Museum).",
+      "credit": "Unknown author",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:Robenhausen, neolithische und bronzezeitliche Seeufersiedlungen in Wetzikon 2011-09-02 14-51-46.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Robenhausen,_neolithische_und_bronzezeitliche_Seeufersiedlungen_in_Wetzikon_2011-09-02_14-51-46.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Robenhausen%2C_neolithische_und_bronzezeitliche_Seeufersiedlungen_in_Wetzikon_2011-09-02_14-51-46.JPG/960px-Robenhausen%2C_neolithische_und_bronzezeitliche_Seeufersiedlungen_in_Wetzikon_2011-09-02_14-51-46.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Wetland peat landscape of the Neolithic and Bronze Age pile-dwelling site at Robenhausen near Lake Pfäffikon, Canton of Zurich.",
+      "credit": "Roland zh",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Prehistoric pile dwellings around the Alps",
+      "url": "https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps"
+    },
+    {
+      "title": "Pfahlbausiedlung Arbon-Bleiche 3 (German Wikipedia)",
+      "url": "https://de.wikipedia.org/wiki/Pfahlbausiedlung_Arbon-Bleiche_3"
+    },
+    {
+      "title": "Pfyn culture",
+      "url": "https://en.wikipedia.org/wiki/Pfyn_culture"
+    },
+    {
+      "title": "Papaver somniferum",
+      "url": "https://en.wikipedia.org/wiki/Papaver_somniferum"
+    }
+  ],
+  "references": [
+    {
+      "title": "Jesus et al. 2023, PLOS ONE 18(5): e0286190",
+      "url": "https://doi.org/10.1371/journal.pone.0286190"
+    },
+    {
+      "title": "Salavert et al. 2020, Scientific Reports 10: 20263",
+      "url": "https://doi.org/10.1038/s41598-020-76924-3"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3): 751–782",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    },
+    {
+      "title": "Merlin 2003, Economic Botany 57(3): 295–323",
+      "url": "https://doi.org/10.1663/0013-0001(2003)057%5B0295:AEFTTO%5D2.0.CO;2"
+    }
+  ]
+}

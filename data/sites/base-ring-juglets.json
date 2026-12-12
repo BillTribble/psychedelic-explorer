@@ -1,0 +1,127 @@
+{
+  "id": "base-ring-juglets",
+  "name": "Base-ring juglets of Cyprus",
+  "altNames": [
+    "Bilbil juglets",
+    "Cypriot Base-Ring I–II ware",
+    "Late Cypriot poppy-shaped juglets"
+  ],
+  "country": "Cyprus",
+  "countryCode": "196",
+  "region": "Eastern Cyprus (island-wide; Enkomi)",
+  "lat": 35.1597,
+  "lon": 33.8883,
+  "locationPrecision": "approximate",
+  "dateStart": -1650,
+  "dateEnd": -1350,
+  "dateLabel": "c. 1650–1350 BCE",
+  "category": "residue",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Archaeologists and chemists dispute whether Late Bronze Age Cypriot Base-ring juglets primarily transported liquid opium—as R. S. Merrillees proposed from their inverted poppy-capsule shape and as supported by trace alkaloids detected in a sealed British Museum vessel (Smith et al. 2018)—or non-narcotic perfumed and medicinal plant oils, which Z. Chovanec et al. (2015) and other residue analyses have more commonly found.",
+  "summary": "Handmade Base-ring I and II ceramic juglets (often called bilbils) were produced in Cyprus during the Late Bronze Age (c. 1650–1350 BCE) and widely exported to Egypt and the Levant. In 1962, archaeologist R. S. Merrillees proposed that their bulbous bodies, tall narrow necks, ring bases, and relief or painted bands imitated inverted, scored opium poppy capsules to advertise liquid opium. While several residue studies have detected only aromatic plant oils, a 2018 HPLC-MS/MS analysis of a sealed Base-ring juglet in the British Museum identified trace opium alkaloids (papaverine and thebaine) preserved inside a degraded plant-oil matrix.",
+  "details": [
+    "Late Cypriot Base-ring ware appeared around the start of the Late Bronze Age (c. 1650–1600 BCE) and was produced across Cyprus, with major manufacturing and coastal distribution hubs such as Toumba tou Skourou, Enkomi, Maroni, and Hala Sultan Tekke, before declining after c. 1200 BCE. Base-ring I and II juglets were exported in large quantities across the eastern Mediterranean, particularly to New Kingdom Egypt and the Levant. In 1962, Robert S. Merrillees—drawing on typological parallels and Egyptian funerary contexts—proposed that the juglets were modeled after an inverted, incised Papaver somniferum seed capsule, functioning as recognizable trade packaging for liquid opium or opium-laced preparations.",
+    "Early chemical testing yielded conflicting and contentious results. In 1996, Klaus Koschel reported morphine, codeine, papaverine, and noscapine via TLC and GC-MS in an unprovenanced Base-ring I juglet from Egypt in Würzburg, though N. G. Bisset, J. G. Bruhn, and M. H. Zenk cautioned in the same journal issue that a single isolated analysis could not establish a widespread opium trade and noted the chemical instability of morphine over millennia. Subsequent organic residue analyses using GC-MS with selected ion monitoring (SIM) by Zuzana Chovanec, Shlomo Bunimovitz, and Zvi Lederman (2015) on three Base-ring I juglets from 14th-century BCE contexts at Tel Beth-Shemesh and comparative Cypriot vessels found no opium alkaloids, identifying aromatic and plant oils instead.",
+    "In 2018, Rachel K. Smith, Rebecca J. Stacey, Ed Bergström, and Jane Thomas-Oates revisited the question using a rare intact, sealed Base-ring juglet in the British Museum (reg. no. 1981,1218.53, lacking a recorded excavation find-spot). Sampling interior residue through a micro-drilled opening in the base and applying a targeted HPLC-ESI-MS/MS protocol for degradation-resistant alkaloids, they detected trace quantities of papaverine and thebaine within a bulk matrix of degraded plant oil. These findings demonstrate that at least some Base-ring juglets held poppy-derived substances alongside plant oils, though scholars remain divided on whether opium was a primary trade commodity or an occasional ingredient mixed into specialized perfumed and medicinal oils."
+  ],
+  "findings": [
+    "Distinctive ring-based, narrow-necked handmade juglets manufactured in Late Bronze Age Cyprus and exported across Egypt and the Levant, peaking c. 1650–1350 BCE.",
+    "Morphology and surface relief or white-painted bands interpreted by R. S. Merrillees (1962) as mimicking inverted, scored opium poppy capsules (Papaver somniferum).",
+    "TLC and GC-MS analysis by K. Koschel (1996) reported opium alkaloids in a single Base-ring I juglet from Egypt, though its significance was contested by Bisset et al. (1996).",
+    "GC-MS/SIM residue analyses by Z. Chovanec et al. (2015) on Tel Beth-Shemesh and Cypriot juglets detected no opiates, finding non-narcotic plant and aromatic oils instead.",
+    "HPLC-ESI-MS/MS analysis by R. K. Smith et al. (2018) on a sealed British Museum Base-ring juglet (1981,1218.53) detected trace papaverine and thebaine within a degraded plant-oil matrix."
+  ],
+  "plants": [
+    {
+      "common": "Opium poppy",
+      "scientific": "Papaver somniferum",
+      "compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine",
+        "Papaverine",
+        "Noscapine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+      "image": {
+        "file": "File:Papaver somniferum flowers.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering Papaver somniferum (opium poppy), whose scored seed capsule resembles the inverted profile of Cypriot Base-ring juglets.",
+        "credit": "tanja niggendijker",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Cypriote ring based juglet MET DP112640.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cypriote_ring_based_juglet_MET_DP112640.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cypriote_ring_based_juglet_MET_DP112640.jpg/960px-Cypriote_ring_based_juglet_MET_DP112640.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Late Bronze Age Cypriot Base-ring juglet showing the slender neck, strap handle, globular body, and ring base (Metropolitan Museum of Art, 12.181.263).",
+      "credit": "Metropolitan Museum of Art",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Juglet of the 'Base Ring I' type, imported from Cyprus, baked clay - Museo Egizio Turin C 3671 p01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Juglet_of_the_%27Base_Ring_I%27_type,_imported_from_Cyprus,_baked_clay_-_Museo_Egizio_Turin_C_3671_p01.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Juglet_of_the_%27Base_Ring_I%27_type%2C_imported_from_Cyprus%2C_baked_clay_-_Museo_Egizio_Turin_C_3671_p01.jpg/960px-Juglet_of_the_%27Base_Ring_I%27_type%2C_imported_from_Cyprus%2C_baked_clay_-_Museo_Egizio_Turin_C_3671_p01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Base-ring I juglet imported from Cyprus to New Kingdom Egypt, with incised relief bands around the body (Museo Egizio, Turin, C. 3671).",
+      "credit": "Museo Egizio",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Base ring vessel.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Base_ring_vessel.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Base_ring_vessel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Late Bronze Age Cypriot Base-ring juglet displayed in Room 72 of the British Museum.",
+      "credit": "Udimu",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Late Bronze Period – Hecht Museum 006.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Late_Bronze_Period_%E2%80%93_Hecht_Museum_006.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Late_Bronze_Period_%E2%80%93_Hecht_Museum_006.JPG/960px-Late_Bronze_Period_%E2%80%93_Hecht_Museum_006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Small Cypriot Base-ring II 'bilbil' juglets with dark slip and white painted stripes (Hecht Museum, University of Haifa).",
+      "credit": "Hanay",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Pottery of ancient Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Pottery_of_ancient_Cyprus"
+    },
+    {
+      "title": "Enkomi",
+      "url": "https://en.wikipedia.org/wiki/Enkomi"
+    },
+    {
+      "title": "Alashiya",
+      "url": "https://en.wikipedia.org/wiki/Alashiya"
+    },
+    {
+      "title": "Papaver somniferum",
+      "url": "https://en.wikipedia.org/wiki/Papaver_somniferum"
+    },
+    {
+      "title": "Opium",
+      "url": "https://en.wikipedia.org/wiki/Opium"
+    }
+  ],
+  "references": [
+    {
+      "title": "Smith et al. 2018, Analyst 143(21): 5127–5136",
+      "url": "https://doi.org/10.1039/C8AN01040D"
+    },
+    {
+      "title": "Chovanec, Bunimovitz & Lederman 2015, Mediterranean Archaeology and Archaeometry 15(2): 175–189",
+      "url": "https://doi.org/10.5281/zenodo.16609"
+    },
+    {
+      "title": "Merrillees 1962, Antiquity 36(144): 287–292",
+      "url": "https://doi.org/10.1017/S0003598X00036814"
+    }
+  ]
+}

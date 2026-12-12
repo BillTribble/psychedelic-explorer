@@ -1,0 +1,142 @@
+{
+  "id": "ayahuasca",
+  "name": "Ayahuasca in the upper Amazon",
+  "altNames": [
+    "Yagé",
+    "Caapi",
+    "Natem",
+    "Purga"
+  ],
+  "country": "Peru",
+  "countryCode": "604",
+  "region": "Loreto and Ucayali (Upper Amazon)",
+  "lat": -3.75,
+  "lon": -73.25,
+  "locationPrecision": "approximate",
+  "dateStart": 1737,
+  "dateEnd": 2026,
+  "dateLabel": "1737 CE–present (earliest documentation; antiquity debated)",
+  "category": "ethnographic",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Anthropologists Peter Gow (1994) and Bernd Brabec de Mori (2011) dispute claims of deep pre-Columbian antiquity for upper Amazonian ayahuasca shamanism, arguing from linguistic, ethnohistorical, and musical evidence—and the absence of direct Amazonian archaeological finds—that the brew and its healing complex diffused relatively recently via colonial missions and the rubber boom.",
+  "summary": "Ayahuasca is a visionary decoction brewed across the upper Amazon of Peru by Indigenous peoples (such as the Shipibo-Conibo) and mestizo vegetalistas, classically combining the Banisteriopsis caapi vine with DMT-containing Psychotria viridis leaves. Although often described as millennia old, its earliest unambiguous written records date to 18th-century Jesuit missions and its pre-Columbian antiquity in the lowland Amazon remains actively debated.",
+  "details": [
+    "Traditional upper Amazonian ayahuasca pairs crushed stems of the liana Banisteriopsis caapi with foliage of Psychotria viridis (chacruna) or related admixture plants, boiled together for hours into a concentrated decoction. In an ethnobotanical and gas chromatography–mass spectrometry (GC-MS) study of Sharanahua and Culina brews along the Upper Purús River in southeastern Peru, Laurent Rivier and Jan-Erik Lindgren (1972) confirmed that β-carboline alkaloids from B. caapi (harmine, harmaline, and tetrahydroharmine) act as monoamine oxidase inhibitors, rendering the N,N-dimethyltryptamine (DMT) in P. viridis orally active.",
+    "The earliest clear European records come from Jesuit missionaries in the Mainas missions of the upper Amazon, notably Pablo Maroni (1737) on the Napo River, Juan Magnin (1740) among Jivaroan groups, and Franz Xaver Veigl (1768), who described a bitter liana brewed for divination and curing. Later scientific documentation came from Manuel Villavicencio (1858) in Ecuador and British botanist Richard Spruce, who collected specimens of B. caapi along the Uaupés River in 1851–1852 and recorded its ritual use across the Amazon and Orinoco basins.",
+    "Whether the dual-plant brew and its diagnostic curing complex existed in the upper Amazon prior to European contact is contested. While early commentators such as Plutarco Naranjo posited multi-millennial origins from undated or non-specific Ecuadorian ceramics, no direct archaeological or residue evidence of brewed ayahuasca has been recovered from the Peruvian lowlands. Peter Gow (1994) and Bernd Brabec de Mori (2011) argue that the widespread reliance on Quechua healing chants (ícaros) and shared ritual motifs points to diffusion through colonial mission reductions and the 19th-century Amazonian rubber boom, even as chemical finds elsewhere—such as harmine in Early Nasca hair on Peru's south coast (100 BCE–450 CE; Socha et al. 2022) and harmine with DMT in a c. 1000 CE bundle at Cueva del Chileno in Bolivia (Miller et al. 2019)—show pre-Hispanic familiarity with these constituent alkaloids in neighboring Andean–Amazonian exchange networks."
+  ],
+  "findings": [
+    "Earliest explicit Jesuit documentation by Pablo Maroni (1737) and Juan Magnin (1740) in the upper Amazon Mainas missions describing divinatory and medicinal use of ayahuasca",
+    "First formal botanical collection and description of Banisteriopsis caapi by Richard Spruce (1851–1852), followed by Manuel Villavicencio's 1858 ethnographic account",
+    "GC-MS chemical confirmation by Rivier and Lindgren (1972) of harmala β-carbolines from B. caapi combined with DMT from Psychotria viridis in Peruvian Upper Purús brews",
+    "Ethnohistorical and linguistic critiques by Gow (1994) and Brabec de Mori (2011) noting the absence of direct Amazonian archaeological evidence and recent spread via missions and the rubber trade",
+    "Indirect pre-Columbian alkaloid evidence outside the lowland Amazon: harmine in Early Nasca hair (100 BCE–450 CE, south coast of Peru) and harmine + DMT in a c. 1000 CE ritual bundle at Cueva del Chileno, Bolivia"
+  ],
+  "plants": [
+    {
+      "common": "Ayahuasca vine (caapi)",
+      "scientific": "Banisteriopsis caapi",
+      "compounds": [
+        "harmine",
+        "harmaline",
+        "tetrahydroharmine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi",
+      "image": {
+        "file": "File:Caapi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Caapi.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Caapi.jpg",
+        "caption": "Young Banisteriopsis caapi vine",
+        "credit": "Wowbobwow12",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Chacruna",
+      "scientific": "Psychotria viridis",
+      "compounds": [
+        "DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psychotria_viridis",
+      "image": {
+        "file": "File:Hojas de chacruna (Psychotria viridis).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hojas_de_chacruna_(Psychotria_viridis).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Hojas_de_chacruna_%28Psychotria_viridis%29.jpg/960px-Hojas_de_chacruna_%28Psychotria_viridis%29.jpg",
+        "caption": "Leaves of chacruna (Psychotria viridis), Centro Takiwasi botanical garden, Tarapoto, Peru",
+        "credit": "Pisofrix",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Ayahuasca brewing 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ayahuasca_brewing_02.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ayahuasca_brewing_02.jpg/960px-Ayahuasca_brewing_02.jpg",
+      "caption": "Brewing an ayahuasca decoction in Iquitos, Loreto, Peru",
+      "credit": "Apollo",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Machacando los tallos de ayahuasca (Banisteriopsis caapi).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Machacando_los_tallos_de_ayahuasca_(Banisteriopsis_caapi).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Machacando_los_tallos_de_ayahuasca_%28Banisteriopsis_caapi%29.jpg",
+      "caption": "Crushing Banisteriopsis caapi vine stems prior to boiling, Centro Takiwasi, Tarapoto, Peru",
+      "credit": "Gary Saucedo/Archivo Centro Takiwasi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Ayahuasca and chacruna cocinando.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ayahuasca_and_chacruna_cocinando.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ayahuasca_and_chacruna_cocinando.jpg",
+      "caption": "Simmering Banisteriopsis caapi stems and Psychotria viridis (chacruna) leaves together",
+      "credit": "Awkipuma",
+      "license": "CC BY 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Ayahuasca",
+      "url": "https://en.wikipedia.org/wiki/Ayahuasca"
+    },
+    {
+      "title": "Banisteriopsis caapi",
+      "url": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi"
+    },
+    {
+      "title": "Psychotria viridis",
+      "url": "https://en.wikipedia.org/wiki/Psychotria_viridis"
+    },
+    {
+      "title": "Vegetalismo",
+      "url": "https://en.wikipedia.org/wiki/Vegetalismo"
+    },
+    {
+      "title": "Shipibo-Conibo",
+      "url": "https://en.wikipedia.org/wiki/Shipibo-Conibo"
+    },
+    {
+      "title": "Richard Spruce",
+      "url": "https://en.wikipedia.org/wiki/Richard_Spruce"
+    }
+  ],
+  "references": [
+    {
+      "title": "Gow 1994, 'River People: Shamanism and History in Western Amazonia' in Shamanism, History, and the State (Univ. of Michigan Press)",
+      "url": "https://doi.org/10.3998/mpub.14055"
+    },
+    {
+      "title": "Rivier & Lindgren 1972, Economic Botany 26(2):101–129",
+      "url": "https://doi.org/10.1007/BF02860772"
+    },
+    {
+      "title": "Miller et al. 2019, PNAS 116(23):11207–11212",
+      "url": "https://doi.org/10.1073/pnas.1902174116"
+    },
+    {
+      "title": "Socha, Sykutera & Orefici 2022, Journal of Archaeological Science 148:105688",
+      "url": "https://doi.org/10.1016/j.jas.2022.105688"
+    }
+  ]
+}

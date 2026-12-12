@@ -1,0 +1,150 @@
+{
+  "id": "mixtec-codex",
+  "name": "Codex Vindobonensis mushroom ceremony",
+  "altNames": [
+    "Codex Vindobonensis Mexicanus I",
+    "Codex Yuta Tnoho",
+    "Vienna Codex",
+    "Codex Vindobonensis C"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Mixteca Alta, Oaxaca",
+  "lat": 17.6500,
+  "lon": -97.1333,
+  "locationPrecision": "approximate",
+  "dateStart": 1350,
+  "dateEnd": 1519,
+  "dateLabel": "14th–early 16th century CE (c. 1350–1519)",
+  "category": "textual",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Folio 24 of the pre-Columbian Mixtec Codex Vindobonensis Mexicanus I (Codex Yuta Tnoho) depicts a primordial mushroom ceremony before the first dawn. Nine Wind (Quetzalcóatl) sings and plays a bone rasp over a human skull while deities, including a weeping Seven Flower, hold pairs of sacred mushrooms.",
+  "details": [
+    "The Codex Vindobonensis Mexicanus I is a pre-Columbian accordion-fold screenfold manuscript of 52 painted deerskin leaves coated in white lime plaster, originating in the Mixteca Alta of Oaxaca and likely linked to the ruling dynasties of Tilantongo and Apoala (Mixtec: Yuta Tnoho). Sent to Europe around 1519 CE and preserved today in the Austrian National Library in Vienna, the manuscript carries no radiocarbon determination because destructive sampling of the hide is restricted; codicologists date it on stylistic, iconographic, and genealogical grounds to the Late Postclassic period, broadly between the 14th and early 16th centuries CE.",
+    "On the cosmogonic obverse (folio 24, continuing onto folio 25), the manuscript portrays a foundational nocturnal ritual taking place before the first sunrise. Nine Wind (Coo Dzavui, the Mixtec counterpart of Quetzalcóatl) is seated singing and scraping a notched bone rasp against a human skull, while participating deities—including Seven Flower (equated with Piltzintecuhtli/Xochipilli), Two Dog, and others—hold pairs of stalked, umbrella-shaped mushrooms. Seven Flower is shown shedding tears, widely interpreted as representing an emotional or visionary trance state.",
+    "Mexican archaeologist Alfonso Caso formally identified these paired objects as sacred mushrooms in 1963, and subsequent iconographic and ethnomycological studies by Jill Leslie Furst, R. Gordon Wasson, Ferdinand Anders, Maarten Jansen, Gabina Aurora Pérez Jiménez, Gastón Guzmán, and Faustino Hernández-Santiago have treated folio 24 as the earliest surviving pre-Hispanic pictographic depiction of a Mesoamerican mushroom ceremony. Rather than depicting a specific historical event, the scene is interpreted as a mythic charter sanctifying the Mixtec calendar, agricultural fertility, and elite ritual authority through teonanácatl (Mixtec: xi'i ndoto), an enduring tradition corroborated by early colonial Oaxaca records and indigenous Psilocybe use in the region."
+  ],
+  "findings": [
+    "Pre-Columbian Mixtec screenfold of 52 stuccoed deerskin leaves; obverse narrates cosmogony and ritual foundations while the reverse records Tilantongo dynastic genealogies.",
+    "Folio 24 depicts Nine Wind singing and playing a skull-and-bone musical rasp alongside deities holding pairs of stalked, bi-colored mushrooms.",
+    "Lord Seven Flower (equated with Piltzintecuhtli/Xochipilli) holds a pair of mushrooms while weeping, interpreted as a visual marker of visionary trance.",
+    "Iconographic identification of the mushrooms by Alfonso Caso (1963) was reinforced by Jill Leslie Furst (1978), R. Gordon Wasson (1980), and Mixtec codicologists Anders, Jansen, and Pérez Jiménez.",
+    "Ethnomycological studies associate the Oaxacan Mixtec tradition (xi'i ndoto) with native psilocybin-containing fungi including Psilocybe mexicana, P. caerulescens, and P. zapotecorum."
+  ],
+  "plants": [
+    {
+      "common": "Teonanácatl (Mexican Psilocybe)",
+      "scientific": "Psilocybe mexicana",
+      "compounds": ["psilocybin", "psilocin"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_mexicana",
+      "image": {
+        "file": "File:Psilocybe mexicana Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_mexicana_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Psilocybe_mexicana_Veracruz.jpg/960px-Psilocybe_mexicana_Veracruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Psilocybe mexicana growing in grass, Veracruz, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Landslide mushroom (Derrumbe)",
+      "scientific": "Psilocybe caerulescens",
+      "compounds": ["psilocybin", "psilocin"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_caerulescens",
+      "image": {
+        "file": "File:Psilocybe.caerulescens.Colima.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe.caerulescens.Colima.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Psilocybe.caerulescens.Colima.jpg/960px-Psilocybe.caerulescens.Colima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Psilocybe caerulescens photographed at Nevado de Colima, Jalisco, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Zapotec Psilocybe",
+      "scientific": "Psilocybe zapotecorum",
+      "compounds": ["psilocybin", "psilocin"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_zapotecorum",
+      "image": {
+        "file": "File:Psilocybe zapotecorum Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_zapotecorum_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Psilocybe_zapotecorum_Veracruz.jpg/960px-Psilocybe_zapotecorum_Veracruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Psilocybe zapotecorum photographed at Monte Grande, Veracruz, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Codex Vindobonensis, f.24.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis,_f.24.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Codex_Vindobonensis%2C_f.24.jpg/960px-Codex_Vindobonensis%2C_f.24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Folio 24 (obverse) of the Codex Vindobonensis Mexicanus I depicting Mixtec deities holding pairs of sacred mushrooms in a pre-dawn ceremony",
+      "credit": "Anonymous Mixtec scribe (British Museum)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Codex Vindobonensis Mexicanus I (page 1).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Codex_Vindobonensis_Mexicanus_I_(page_1).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Codex_Vindobonensis_Mexicanus_I_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Page 1 of the Codex Vindobonensis Mexicanus I (Codex Yuta Tnoho), Graz facsimile",
+      "credit": "Anonymous Mixtec scribe (FAMSI)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Códice Vindobonensis.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3dice_Vindobonensis.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/C%C3%B3dice_Vindobonensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Page 37 (Sheet 39) of the Codex Vindobonensis depicting the Mixtec origin myth from the sacred tree at Apoala (Yuta Tnoho)",
+      "credit": "Anonymous Mixtec scribe (Austrian National Library)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Quetzalcóatl descendiendo de los cielos para su misión en la Tierra, en la página 48.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Quetzalc%C3%B3atl_descendiendo_de_los_cielos_para_su_misi%C3%B3n_en_la_Tierra,_en_la_p%C3%A1gina_48.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Quetzalc%C3%B3atl_descendiendo_de_los_cielos_para_su_misi%C3%B3n_en_la_Tierra%2C_en_la_p%C3%A1gina_48.jpg/960px-Quetzalc%C3%B3atl_descendiendo_de_los_cielos_para_su_misi%C3%B3n_en_la_Tierra%2C_en_la_p%C3%A1gina_48.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Detail of page 48 showing Lord Nine Wind (Quetzalcóatl), the central deity of the page 24 mushroom ceremony, descending from the sky",
+      "credit": "Anonymous Mixtec scribe (Austrian National Library)",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Codex Vindobonensis Mexicanus I",
+      "url": "https://en.wikipedia.org/wiki/Codex_Vindobonensis_Mexicanus_I"
+    },
+    {
+      "title": "Psilocybin mushroom",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin_mushroom"
+    },
+    {
+      "title": "Mixtec",
+      "url": "https://en.wikipedia.org/wiki/Mixtec"
+    },
+    {
+      "title": "Santiago Apoala",
+      "url": "https://en.wikipedia.org/wiki/Santiago_Apoala"
+    }
+  ],
+  "references": [
+    {
+      "title": "Hernández-Santiago et al. 2017, Scientia Fungorum 46",
+      "url": "https://doi.org/10.33885/sf.2017.46.1173"
+    },
+    {
+      "title": "Guzmán 2008, Economic Botany 62(3)",
+      "url": "https://doi.org/10.1007/s12231-008-9033-8"
+    },
+    {
+      "title": "Carod-Artal 2015, Neurología (English Edition) 30(1)",
+      "url": "https://doi.org/10.1016/j.nrleng.2011.07.010"
+    },
+    {
+      "title": "FAMSI — Codex Vindobonensis Mexicanus I (Codex Vienna)",
+      "url": "https://www.famsi.org/research/graz/vindobonensis/index.html"
+    }
+  ]
+}

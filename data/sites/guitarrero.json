@@ -1,0 +1,108 @@
+{
+  "id": "guitarrero",
+  "name": "Guitarrero Cave",
+  "altNames": [
+    "Cueva del Guitarrero"
+  ],
+  "country": "Peru",
+  "countryCode": "604",
+  "region": "Callejón de Huaylas, Ancash",
+  "lat": -9.2006,
+  "lon": -77.7097,
+  "locationPrecision": "exact",
+  "dateStart": -8600,
+  "dateEnd": -6800,
+  "dateLabel": "c. 8600–6800 BCE",
+  "category": "residue",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "While Samorini (2019) and others cite Trichocereus pollen and cactus fragments from Lynch's (1980) excavations as early San Pedro use, the cactus specimens have never been directly AMS-dated or tested for alkaloids, Smith (1980) noted T. peruvianus grows naturally around the cave for edible fruit, and Kaplan & Lynch (1999) and Jolie et al. (2011) demonstrated bioturbation and downward intrusion of younger plant remains into Complex II.",
+  "summary": "High-altitude preceramic rockshelter in Peru's Callejón de Huaylas where excavations by Thomas F. Lynch yielded early Holocene textiles alongside Trichocereus (Echinopsis) cactus pollen and plant fragments. Ethnobotanists have cited these finds as the earliest evidence of San Pedro cactus use in the Americas, but the interpretation remains disputed due to stratigraphic disturbance, lack of direct AMS dating or alkaloid testing on the cactus remains, and natural local growth of the plant.",
+  "details": [
+    "Located 50 m above the Santa River at 2,580 m elevation in Yungay Province, Ancash, Guitarrero Cave was excavated by archaeologist Thomas F. Lynch in the late 1960s and 1970s (Lynch 1980). Its dry front deposits (Complex II) preserved rare organic artifacts including cordage, basketry, textiles, and botanical remains. Robert R. Kautz's (1980) pollen analysis and C. Earle Smith Jr.'s (1980) botanical studies documented Trichocereus (T. peruvianus / Echinopsis macrogona) pollen and cactus fragments in the early occupation levels, which ethnobotanical syntheses such as Samorini (2019) interpret as intentional human introduction around c. 8600–6800 BCE.",
+    "Subsequent accelerator mass spectrometry (AMS) radiocarbon programs refined the cave's chronology and clarified its taphonomic complexity. Lynch et al. (1985) dated charcoal, wood, and cordage mainly to the 8th millennium BCE (with a possible brief visit around 12,560 BP), and Jolie et al. (2011) directly AMS-dated six Complex II textiles and cords to ~12,100–11,080 cal BP (c. 10,150–9,130 BCE). However, Jolie et al. also noted that wet Complex I had no direct stratigraphic connection to dry Complex II and that the cave sediments suffered substantial disturbance from rodent burrowing and later prehistoric cist-tomb digging.",
+    "These stratigraphic concerns directly weaken claims for early psychoactive cactus use. When Kaplan and Lynch (1999) directly AMS-dated Phaseolus beans from Complex II, specimens previously assumed to be early Holocene proved thousands of years younger (c. 2,700–2,400 BP in some Complex II sub-layers, and ~4,400 BP for the earliest Guitarrero beans), demonstrating downward vertical mixing of plant macroremains. No Trichocereus fragment or pollen sample from Guitarrero Cave has been directly AMS-dated or chemically assayed for mescaline, and Smith (1980) explicitly observed that Trichocereus peruvianus grows abundantly around the cave and bears edible fruit, leaving secure Andean evidence for ritual San Pedro use anchored much later at sites such as Chavín de Huántar (c. 1200–500 BCE)."
+  ],
+  "findings": [
+    "High concentrations of Trichocereus (Echinopsis macrogona / T. peruvianus) pollen and cactus fragments reported from early preceramic deposits (Kautz 1980; Smith 1980; cited by Samorini 2019 as c. 8600–6800 BCE)",
+    "Six finely woven Complex II textiles and cords directly AMS-dated to ~12,100–11,080 cal BP, confirming early Andean highland occupation (Jolie et al. 2011)",
+    "Direct AMS dating of Complex II Phaseolus beans yielded ages of c. 2,700–2,400 BP (~4,400 BP earliest at the site), demonstrating downward intrusion of younger botanical remains (Kaplan & Lynch 1999)",
+    "No direct AMS radiocarbon date or mescaline/alkaloid chemical residue analysis has been performed on the Guitarrero Cave cactus remains"
+  ],
+  "plants": [
+    {
+      "common": "Peruvian torch / San Pedro cactus",
+      "scientific": "Echinopsis macrogona",
+      "compounds": [
+        "Mescaline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinopsis_macrogona",
+      "image": {
+        "file": "File:Echinopsis macrogona peruvianus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Echinopsis_macrogona_peruvianus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Echinopsis_macrogona_peruvianus.jpg/960px-Echinopsis_macrogona_peruvianus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Echinopsis macrogona (syn. Trichocereus peruvianus) growing in Peru",
+        "credit": "Thibaud Aronson",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Cueva del Guitarrero.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cueva_del_Guitarrero.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Cueva_del_Guitarrero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Guitarrero Cave viewed from across the Santa River valley near Yungay, Ancash, Peru",
+      "credit": "Ondando",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Vista desde el exterior en la Cueva de Guitarrero hacia el oeste.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_exterior_en_la_Cueva_de_Guitarrero_hacia_el_oeste.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vista_desde_el_exterior_en_la_Cueva_de_Guitarrero_hacia_el_oeste.jpg/960px-Vista_desde_el_exterior_en_la_Cueva_de_Guitarrero_hacia_el_oeste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Exterior view at Guitarrero Cave looking west toward the Cordillera Negra, Shupluy District, Yungay",
+      "credit": "Roxana Sepúlveda",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Vista desde el interior en la Cueva de Guitarrero hacia el este.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_desde_el_interior_en_la_Cueva_de_Guitarrero_hacia_el_este.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Vista_desde_el_interior_en_la_Cueva_de_Guitarrero_hacia_el_este.jpg/960px-Vista_desde_el_interior_en_la_Cueva_de_Guitarrero_hacia_el_este.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "View from inside Guitarrero Cave looking east across the Callejón de Huaylas",
+      "credit": "Roxana Sepúlveda",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Guitarrero Cave",
+      "url": "https://en.wikipedia.org/wiki/Guitarrero_Cave"
+    },
+    {
+      "title": "Echinopsis macrogona",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_macrogona"
+    },
+    {
+      "title": "Echinopsis pachanoi",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi"
+    }
+  ],
+  "references": [
+    {
+      "title": "Kautz, R. R. 1980, Pollen Analysis and Paleoethnobotany, in T. F. Lynch (ed.), Guitarrero Cave: Early Man in the Andes, Academic Press",
+      "url": "https://doi.org/10.1016/b978-0-12-460580-0.50009-2"
+    },
+    {
+      "title": "Kaplan, L., & Lynch, T. F. 1999, Phaseolus (Fabaceae) in Archaeology: AMS Radiocarbon Dates and Their Significance for Pre-Columbian Agriculture, Economic Botany 53(3): 261–272",
+      "url": "https://doi.org/10.1007/bf02866636"
+    },
+    {
+      "title": "Jolie, E. A., Lynch, T. F., Geib, P. R., & Adovasio, J. M. 2011, Cordage, Textiles, and the Late Pleistocene Peopling of the Andes, Current Anthropology 52(2): 285–296",
+      "url": "https://doi.org/10.1086/659336"
+    },
+    {
+      "title": "Samorini, G. 2019, The oldest archeological data evidencing the relationship of Homo sapiens with psychoactive plants: A worldwide overview, Journal of Psychedelic Studies 3(2): 63–80",
+      "url": "https://doi.org/10.1556/2054.2019.008"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "tutankhamun-lotus",
+  "name": "Tomb of Tutankhamun: the blue lotus",
+  "altNames": [
+    "KV62",
+    "Tomb of Tutankhamun"
+  ],
+  "country": "Egypt",
+  "countryCode": "818",
+  "region": "Valley of the Kings, Luxor",
+  "lat": 25.7404,
+  "lon": 32.6014,
+  "locationPrecision": "exact",
+  "dateStart": -1323,
+  "dateEnd": -1323,
+  "dateLabel": "c. 1323 BCE",
+  "category": "burial",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Toxicologists and Egyptologists such as David Counsell (2008) dispute whether Nymphaea caerulea functioned as a psychoactive entheogen rather than a symbolic funerary flower and aromatic, citing low alkaloid potency in simple infusions, absent textual accounts of intoxication, and no direct alkaloid residue evidence from KV62.",
+  "summary": "Howard Carter's 1922 excavation of Pharaoh Tutankhamun's tomb (KV62, c. 1323 BCE) uncovered funerary garlands and floral collars containing dried petals of the blue water lily (Nymphaea caerulea), alongside prominent lotus-themed ritual vessels and rebirth sculptures. Because N. caerulea contains aporphine alkaloids such as nuciferine, ethnobotanists have interpreted the plant as an ancient Egyptian ritual intoxicant steeped in wine, though toxicologists and many Egyptologists dispute psychoactive use and regard its role in KV62 as primarily symbolic and aromatic.",
+  "details": [
+    "When Howard Carter opened Tutankhamun's tomb in the Valley of the Kings in November 1922 (unsealing the burial chamber in February 1923 and opening the inner coffins during clearance in 1925), floral wreaths and semicircular collars were found draped over the second and innermost solid-gold coffins, and comparable collars were preserved in the king's nearby embalming cache (KV54, excavated in 1907–1908). Botanical analysis by Percy E. Newberry (published in Carter's 1927 report) and later Kew botanist F. Nigel Hepper identified petals of Nymphaea caerulea (also classified as Nymphaea nouchali var. caerulea) sewn onto papyrus-pith backings alongside olive leaves, cornflowers, willow, and wild celery. KV62 also yielded major lotus-centered artifacts, including the carved calcite 'Lotus Chalice' (Carter no. 014) and a painted wooden head of Tutankhamun emerging from a blue lotus blossom (Carter no. 008).",
+    "Because Nymphaea caerulea contains aporphine alkaloids—notably nuciferine and reported apomorphine, which interact with dopamine and serotonin receptors—researchers such as W. Benson Harer (1985), William Emboden (1989), and Elisabetta Bertol et al. (2004) proposed that ancient Egyptians extracted the flowers in wine or lipid-rich mixtures to produce mild sedation, euphoria, or ritual trance states. Mass-spectrometry analyses reported by UC Berkeley researchers in 2025 confirmed that authentic N. caerulea contains substantially higher nuciferine levels than many commercial substitutes and suggested that oil-infused wine preparations would extract the lipid-soluble alkaloids more effectively than aqueous steeping.",
+    "Other scholars challenge the entheogenic interpretation. In a 2008 toxicological review, David J. Counsell argued that ancient Egyptian medical papyri do not describe hallucinogenic effects from Nymphaea, that alkaloid yields from simple wine infusions are likely too low for pronounced intoxication, and that no direct chemical residue analysis from KV62 vessels confirms psychoactive consumption. In mainstream Egyptology, the flower's daily rhythm of opening at dawn and closing at dusk explains its prominent funerary role in Tutankhamun's tomb as an emblem of solar rebirth, sensory pleasure, and the god Nefertem."
+  ],
+  "findings": [
+    "Dried petals of Nymphaea caerulea identified by Percy Newberry (1927) and F. Nigel Hepper in floral garlands and collars on Tutankhamun's coffins in KV62.",
+    "Three floral broad collars preserving Nymphaea caerulea petals, olive leaves, and cornflowers recovered from Tutankhamun's nearby embalming cache (KV54).",
+    "Calcite Lotus Chalice ('Wishing Cup', Carter no. 014) sculpted as an open white/blue water lily blossom flanked by buds, found in the KV62 antechamber.",
+    "Painted wooden bust of Tutankhamun emerging from a blue lotus blossom (Carter no. 008), evoking the solar rebirth god Nefertem.",
+    "Nuciferine and reported apomorphine in N. caerulea provide the pharmacological basis for the disputed wine-infusion entheogen hypothesis, though direct KV62 residue proof is lacking."
+  ],
+  "plants": [
+    {
+      "common": "Blue lotus (Egyptian blue water lily)",
+      "scientific": "Nymphaea caerulea",
+      "compounds": [
+        "Nuciferine",
+        "Apomorphine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Nymphaea_nouchali_var._caerulea",
+      "image": {
+        "file": "File:Nymphaea caerulea Flower.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Nymphaea_caerulea_Flower.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nymphaea_caerulea_Flower.JPG/960px-Nymphaea_caerulea_Flower.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Nymphaea caerulea (Egyptian blue water lily) in bloom",
+        "credit": "Derek Ramsey (Ram-Man)",
+        "license": "GFDL 1.2"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Floral Collar from Tutankhamun's Embalming Cache MET DP226380.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Floral_Collar_from_Tutankhamun%27s_Embalming_Cache_MET_DP226380.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Floral_Collar_from_Tutankhamun%27s_Embalming_Cache_MET_DP226380.jpg/960px-Floral_Collar_from_Tutankhamun%27s_Embalming_Cache_MET_DP226380.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Preserved funerary floral collar with Nymphaea caerulea petals, olive leaves, and cornflowers from Tutankhamun's embalming cache (KV54, Metropolitan Museum of Art)",
+      "credit": "Metropolitan Museum of Art",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Tutankhamun Treasure in Paris coupe au lotus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun_Treasure_in_Paris_coupe_au_lotus.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Tutankhamun_Treasure_in_Paris_coupe_au_lotus.jpg/960px-Tutankhamun_Treasure_in_Paris_coupe_au_lotus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Calcite Lotus Chalice ('Wishing Cup', Carter no. 014) from the antechamber of KV62",
+      "credit": "Chatsam",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Tutankhamun emerging from lotus flower.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun_emerging_from_lotus_flower.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Tutankhamun_emerging_from_lotus_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Painted wooden head of Tutankhamun emerging from a blue lotus blossom (Carter no. 008), symbolizing solar rebirth",
+      "credit": "Jon Bodsworth",
+      "license": "Copyrighted free use"
+    },
+    {
+      "file": "File:Inside Pharaoh Tutankhamun's tomb, 18th dynasty.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Inside_Pharaoh_Tutankhamun%27s_tomb,_18th_dynasty.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Inside_Pharaoh_Tutankhamun%27s_tomb%2C_18th_dynasty.jpg/960px-Inside_Pharaoh_Tutankhamun%27s_tomb%2C_18th_dynasty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Burial chamber of the Tomb of Tutankhamun (KV62) in the Valley of the Kings",
+      "credit": "EditorfromMars",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Tomb of Tutankhamun",
+      "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+    },
+    {
+      "title": "Nymphaea nouchali var. caerulea",
+      "url": "https://en.wikipedia.org/wiki/Nymphaea_nouchali_var._caerulea"
+    },
+    {
+      "title": "Lotus chalice",
+      "url": "https://en.wikipedia.org/wiki/Lotus_chalice"
+    },
+    {
+      "title": "KV54",
+      "url": "https://en.wikipedia.org/wiki/KV54"
+    }
+  ],
+  "references": [
+    {
+      "title": "Harer 1985, 'Pharmacological and Biological Properties of the Egyptian Lotus', JARCE 22",
+      "url": "https://doi.org/10.2307/40000390"
+    },
+    {
+      "title": "Emboden 1989, 'The Sacred Journey in Dynastic Egypt', Journal of Psychoactive Drugs 21(1)",
+      "url": "https://doi.org/10.1080/02791072.1989.10472144"
+    },
+    {
+      "title": "Bertol et al. 2004, 'Nymphaea Cults in Ancient Egypt and the New World', JRSM 97(2)",
+      "url": "https://doi.org/10.1177/014107680409700214"
+    },
+    {
+      "title": "Counsell 2008, 'Intoxicants in Ancient Egypt? Opium, Nymphea, Coca and Tobacco', in Egyptian Mummies and Modern Science",
+      "url": "https://doi.org/10.1017/cbo9780511499654.014"
+    }
+  ]
+}

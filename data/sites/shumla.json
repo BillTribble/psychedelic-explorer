@@ -1,0 +1,84 @@
+{
+  "id": "shumla",
+  "name": "Shumla Caves",
+  "altNames": [
+    "Shumla Cave No. 5",
+    "41VV113"
+  ],
+  "country": "United States",
+  "countryCode": "840",
+  "region": "Lower Pecos, Texas",
+  "lat": 29.7813,
+  "lon": -101.3976,
+  "locationPrecision": "approximate",
+  "dateStart": -4045,
+  "dateEnd": -3960,
+  "dateLabel": "c. 4045–3960 BCE",
+  "category": "artifact",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Dry rock shelters along the Rio Grande near the mouth of the Pecos River in Val Verde County, Texas, yielded Middle Archaic specimens of peyote (Lophophora williamsii) during 1933 excavations led by George C. Martin for the Witte Museum. Chemical analyses (TLC and GC-MS) positively identified mescaline in samples attributed to Shumla Cave No. 5 (site 41VV113), while AMS radiocarbon dating places them at c. 4045–3960 BCE (earlier dated to 3780–3660 BCE). Subsequent botanical study showed the objects are not intact dried cactus crowns, as long assumed, but manufactured composite effigies fashioned from ground peyote and other plant material.",
+  "details": [
+    "In 1933, George C. Martin directed archaeological excavations at the Shumla Caves complex along the Rio Grande in the Lower Pecos Canyonlands for the Witte Memorial Museum in San Antonio, Texas. The arid limestone shelters preserved extensive perishable organic material, including basketry, cordage, burials, and dried botanical specimens—among them small globular objects from Shumla Cave No. 5 (41VV113) long catalogued as peyote buttons, as well as seeds of the Texas mountain laurel or mescal bean (Sophora secundiflora). Because early excavation records were sparse, exact stratigraphic provenience for individual museum specimens was not documented.",
+    "In 2002 and 2005, Jan G. Bruhn, Hesham R. El-Seedi, Peter A. G. M. De Smet, Olof Beck, and Göran Possnert analysed two specimens from the Witte Museum collection attributed to Shumla Cave No. 5. Alkaloid extraction yielded roughly 2% total alkaloids, and thin-layer chromatography (TLC) and gas chromatography–mass spectrometry (GC-MS) confirmed the presence of mescaline in both samples, though no other peyote alkaloids were detected; their weighted mean radiocarbon age calibrated at 1σ to 3780–3660 BCE. In 2006, Martin Terry, Karen L. Steelman, Thomas P. Guilderson, J. Philip Dering, and Marvin W. Rowe dated three Shumla Cave specimens using acid-base-acid (ABA) pretreatment to remove humic acid contaminants, obtaining three statistically indistinguishable AMS dates (5160 ± 45, 5200 ± 35, and 5210 ± 35 14C BP; weighted mean 5195 ± 20 14C BP), which calibrated at 2σ to 4045–3960 BCE.",
+    "Microscopic and botanical re-examination by Terry et al. (2006) revealed that the Shumla artifacts are not natural, intact dried peyote crowns ('buttons'), but manufactured composite effigies made from ground Lophophora williamsii mixed with non-cactaceous plant matter and shaped into flattened hemispheres. Together, the chemical detection of mescaline and direct Middle Archaic radiocarbon dates provide the earliest direct physical evidence of human preparation and probable ritual or psychoactive use of peyote in North America, roughly contemporary with early Lower Pecos rock art traditions."
+  ],
+  "findings": [
+    "Botanical specimens from Shumla Cave No. 5 (41VV113) excavated in 1933 by George C. Martin and curated at the Witte Museum.",
+    "TLC and GC-MS analysis identified mescaline (from an ~2% alkaloid extract) in two dated specimens (Bruhn et al. 2002; El-Seedi et al. 2005).",
+    "AMS radiocarbon dating with acid-base-acid pretreatment yielded a weighted mean of 5195 ± 20 14C BP, calibrating to 4045–3960 BCE (2σ; Terry et al. 2006), revising an earlier 3780–3660 BCE (1σ) estimate.",
+    "Botanical re-analysis demonstrated the objects are manufactured composite effigies of ground peyote mixed with non-cactus plant tissue rather than intact cactus crowns (Terry et al. 2006)."
+  ],
+  "plants": [
+    {
+      "common": "Peyote",
+      "scientific": "Lophophora williamsii",
+      "compounds": [
+        "Mescaline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peyote",
+      "image": {
+        "file": "File:Peyote Cactus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Peyote_Cactus.jpg/960px-Peyote_Cactus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Peyote (Lophophora williamsii), source of mescaline",
+        "credit": "Gary M. Stolz / U.S. Fish and Wildlife Service",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Peyote",
+      "url": "https://en.wikipedia.org/wiki/Peyote"
+    },
+    {
+      "title": "Mescaline",
+      "url": "https://en.wikipedia.org/wiki/Mescaline"
+    },
+    {
+      "title": "Witte Museum",
+      "url": "https://en.wikipedia.org/wiki/Witte_Museum"
+    },
+    {
+      "title": "Val Verde County, Texas",
+      "url": "https://en.wikipedia.org/wiki/Val_Verde_County,_Texas"
+    }
+  ],
+  "references": [
+    {
+      "title": "Bruhn et al. 2002, The Lancet 359(9320): 1866",
+      "url": "https://doi.org/10.1016/S0140-6736(02)08701-9"
+    },
+    {
+      "title": "El-Seedi et al. 2005, Journal of Ethnopharmacology 101(1–3): 238–242",
+      "url": "https://doi.org/10.1016/j.jep.2005.04.022"
+    },
+    {
+      "title": "Terry et al. 2006, Journal of Archaeological Science 33(7): 1017–1021",
+      "url": "https://doi.org/10.1016/j.jas.2005.11.008"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "kanna",
+  "name": "Kanna in Namaqualand",
+  "altNames": ["Kougoed", "Channa", "Sceletium tortuosum tradition"],
+  "country": "South Africa",
+  "countryCode": "710",
+  "region": "Namaqualand, Northern Cape",
+  "lat": -29.6667,
+  "lon": 17.8833,
+  "locationPrecision": "approximate",
+  "dateStart": 1662,
+  "dateEnd": 2026,
+  "dateLabel": "1662 CE–present (earlier oral tradition)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Indigenous Khoikhoi (including Namaqua) and San peoples across Namaqualand and the Karoo of South Africa have long fermented and chewed the succulent Sceletium tortuosum (kanna or kougoed) for mood elevation, endurance, and analgesia. First recorded in Dutch colonial journals in 1662 and 1685, the tradition has been corroborated by modern phytochemical and pharmacological studies identifying mesembrine-type alkaloids.",
+  "details": [
+    "Written European documentation of kanna begins in 1662, when Dutch East India Company commander Jan van Riebeeck recorded bartering sheep with indigenous groups at the Cape in exchange for kanna, comparing its restorative reputation to ginseng. The earliest detailed field description and botanical illustration come from Governor Simon van der Stel's 1685 expedition north to the Copper Mountains of Namaqualand (around modern Springbok and Okiep), whose journal—illustrated by the apothecary Hendrik Claudius—described Namaqua harvesters collecting the plant on mountain slopes in October, crushing the stems and roots between stones, fermenting them in sewn sheepskins, and chewing the cured material.",
+    "Known in Afrikaans as kougoed ('chewable thing'), the crushed and fermented leaves and stems of Sceletium tortuosum (now treated botanically as Mesembryanthemum tortuosum, alongside closely related Sceletium species) were traditionally chewed with the saliva swallowed, though ethnographic accounts also record taking it as snuff, steeping it in teas or tinctures, and smoking the dried residue—sometimes in combination with Cannabis, as noted by William Paterson in 1789. Khoisan communities in Namaqualand, including rural Kamiesberg settlements such as Paulshoek and Leliefontein, used kanna to relieve thirst, hunger, and fatigue on long journeys, treat toothache and infant colic, and promote social cohesion; Smith et al. (1996) also highlight the shared Khoisan name kanna for both the plant and the eland antelope, a central animal in San trance cosmology.",
+    "Alkaloid chemistry and pharmacology support these traditional accounts while clarifying the plant's classification. Meiring first isolated mesembrine in 1898, and controlled fermentation experiments using HPLC and LC-MS (Patnala and Kanfer 2009) showed that bruising, moisture, and sunlight convert mesembrine into delta-7-mesembrenone while also reducing potentially harmful oxalates (Smith et al. 1996). Cellular and receptor assays (Harvey et al. 2011; Coetzee et al. 2016) demonstrated potent serotonin transporter (SERT) and phosphodiesterase-4 (PDE4) inhibition alongside vesicular monoamine transporter-2 (VMAT2) upregulation and monoamine release, whereas Smith et al. (1996) note there is no evidence Sceletium alkaloids are classic hallucinogens—acting instead as mood-elevating, anxiolytic, and mildly sedative agents. In the 21st century, commercial standardization of kanna extracts led to formal benefit-sharing agreements with the South African San Council and the Namaqualand communities of Paulshoek and Nourivier."
+  ],
+  "findings": [
+    "Jan van Riebeeck's 1662 Cape journal records bartering with indigenous groups for kanna, marking the earliest written European mention.",
+    "Simon van der Stel's 1685 Namaqualand expedition journal and Hendrik Claudius's drawings document Namaqua harvesting, stone-crushing, and sheepskin fermentation of kanna.",
+    "HPLC and LC-MS fermentation studies (Patnala and Kanfer 2009) confirmed transformation of mesembrine into delta-7-mesembrenone under aqueous sunlit conditions and reduction of oxalates.",
+    "Receptor and cellular assays (Harvey et al. 2011; Coetzee et al. 2016) identified SERT and PDE4 inhibition together with VMAT2-mediated monoamine release.",
+    "Ethnobotanical reviews (Smith et al. 1996; Gericke and Viljoen 2008) document enduring Khoikhoi and San medicinal and social use in Namaqualand while distinguishing its anxiolytic mood-elevating effects from classic hallucinogens."
+  ],
+  "plants": [
+    {
+      "common": "Kanna",
+      "scientific": "Sceletium tortuosum",
+      "compounds": ["Mesembrine", "Mesembrenone", "Mesembrenol", "Tortuosamine"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Mesembryanthemum_tortuosum",
+      "image": {
+        "file": "File:Sceletium tortuosum 01102003 Afrique du sud 2.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Sceletium_tortuosum_01102003_Afrique_du_sud_2.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sceletium_tortuosum_01102003_Afrique_du_sud_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Sceletium tortuosum (syn. Mesembryanthemum tortuosum) growing in South Africa",
+        "credit": "H Brisse (upload by Abalg)",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Namaqualand, Goegap 0035.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Namaqualand,_Goegap_0035.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Namaqualand%2C_Goegap_0035.jpg/960px-Namaqualand%2C_Goegap_0035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Succulent Karoo landscape in Goegap Nature Reserve near Springbok, Little Namaqualand, Northern Cape, South Africa",
+      "credit": "Winfried Bruenken (Amrum)",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "File:Mesembryanthemum tortuosum botanical illustration.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Mesembryanthemum_tortuosum_botanical_illustration.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Mesembryanthemum_tortuosum_botanical_illustration.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Botanical illustration of Mesembryanthemum tortuosum by Johann Jakob Dillenius in Hortus Elthamensis (1732)",
+      "credit": "Dillenius Johann Jakob",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Sceletium tortuosum commercial sale.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Sceletium_tortuosum_commercial_sale.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Sceletium_tortuosum_commercial_sale.JPG/960px-Sceletium_tortuosum_commercial_sale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Ground Sceletium tortuosum (kougoed) preparation sold in Cape Town, South Africa (2014)",
+      "credit": "Discott",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Samuel Daniell - Kora-Khokhoi preparing to move - 1805.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Samuel_Daniell_-_Kora-Khokhoi_preparing_to_move_-_1805.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Samuel_Daniell_-_Kora-Khokhoi_preparing_to_move_-_1805.jpg/960px-Samuel_Daniell_-_Kora-Khokhoi_preparing_to_move_-_1805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Korah-Khoikhoi pastoralists dismantling huts to move to new pastures, aquatint by Samuel Daniell (1805)",
+      "credit": "Samuel Daniell",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Namaqualand",
+      "url": "https://en.wikipedia.org/wiki/Namaqualand"
+    },
+    {
+      "title": "Mesembryanthemum tortuosum",
+      "url": "https://en.wikipedia.org/wiki/Mesembryanthemum_tortuosum"
+    },
+    {
+      "title": "Khoekhoe",
+      "url": "https://en.wikipedia.org/wiki/Khoekhoe"
+    },
+    {
+      "title": "Nama people",
+      "url": "https://en.wikipedia.org/wiki/Nama_people"
+    },
+    {
+      "title": "Simon van der Stel",
+      "url": "https://en.wikipedia.org/wiki/Simon_van_der_Stel"
+    }
+  ],
+  "references": [
+    {
+      "title": "Smith et al. 1996, Journal of Ethnopharmacology 50(3): 119–130",
+      "url": "https://doi.org/10.1016/0378-8741(95)01342-3"
+    },
+    {
+      "title": "Gericke & Viljoen 2008, Journal of Ethnopharmacology 119(3): 653–663",
+      "url": "https://doi.org/10.1016/j.jep.2008.07.043"
+    },
+    {
+      "title": "Patnala & Kanfer 2009, Journal of Ethnopharmacology 121(1): 86–91",
+      "url": "https://doi.org/10.1016/j.jep.2008.10.008"
+    },
+    {
+      "title": "Coetzee, López & Smith 2016, Journal of Ethnopharmacology 177: 111–116",
+      "url": "https://doi.org/10.1016/j.jep.2015.11.034"
+    }
+  ]
+}

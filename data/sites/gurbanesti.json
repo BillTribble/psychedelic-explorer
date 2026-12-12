@@ -1,0 +1,108 @@
+{
+  "id": "gurbanesti",
+  "name": "Gurbănești brazier",
+  "altNames": [
+    "Gurbănești kurgan",
+    "Gurbănești Mound II (Grave 12)",
+    "Movilele funerare de la Gurbănești",
+    "Gurbanesti"
+  ],
+  "country": "Romania",
+  "countryCode": "642",
+  "region": "Călărași County (Muntenia)",
+  "lat": 44.3833,
+  "lon": 26.7,
+  "locationPrecision": "approximate",
+  "dateStart": -3100,
+  "dateEnd": -2500,
+  "dateLabel": "c. 3100–2500 BCE",
+  "category": "burial",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "McPartland and Hegman (2018) and other archaeobotanists dispute the 'pipe-cup' brazier and psychoactive-inhalation claim, noting that Rosetti's primary report described an unformed lump of yellow clay ('cuptor-pipă') near the burial rather than a true brazier, and that the charred seeds lack modern morphometric confirmation, direct radiocarbon dating, or cannabinoid residue analysis.",
+  "summary": "Excavations of an Early Bronze Age Yamnaya burial mound at Gurbănești in southern Romania (published by Dinu V. Rosetti in 1959) yielded charred seeds identified as hemp (Cannabis sativa), ash, charcoal, and a lump of yellow clay near an ochre-stained skeleton in Mound II, Grave 12. Later syntheses by István Ecsedy and Andrew Sherratt grouped the find with Eurasian steppe 'pipe-cups' and braziers used for ritual cannabis inhalation, though modern archaeobotanical reviews dispute both the vessel identification and the lack of biomolecular or radiocarbon proof.",
+  "details": [
+    "During interwar excavations in 1937–1938 along the Mostiștea River valley near Gurbănești (Călărași County, Muntenia), Romanian archaeologist Dinu V. Rosetti investigated a group of prehistoric burial mounds (tumuli/kurgans), publishing the results in 1959 in Materiale și Cercetări Arheologice. In Mound II, Grave 12 (Movila II, Mormântul 12)—an ochre-stained pit-grave burial attributed to the Early Bronze Age Yamnaya horizon—excavators recorded charred seeds identified as hemp (Cannabis sativa) alongside ash, charcoal, cord-impressed pottery, and a lump of yellow clay positioned near the deceased's jaw and skull.",
+    "Although older comparative accounts sometimes placed the Gurbănești kurgan horizon around 3500 BCE or, conversely, c. 2000 BCE in pre-calibration chronologies, modern AMS radiocarbon dating of Yamnaya pit-grave burials along the Lower Danube and Muntenia places the regional Yamnaya horizon between c. 3100 and 2500 BCE (Frînculeasa et al. 2015), while the Gurbănești grave and seeds themselves have not been directly radiocarbon-dated. Drawing on István Ecsedy's (1979) comparative survey of Pit-Grave kurgans and North Caucasus footed bowls, Andrew Sherratt (1991, 1995) cited Gurbănești as early steppe evidence of a 'pipe-cup' or brazier for burning cannabis during funerary rituals, linking the practice to Herodotus's later account of Scythian hemp-vapor tents.",
+    "Recent critical reassessments of prehistoric European cannabis claims urge caution against treating Gurbănești as confirmed psychoactive use. McPartland and Hegman (2018) point out that secondary literature conflated a yellow clay lump—speculatively dubbed a cuptor-pipă ('stove-pipe')—with true polypod censers from the North Caucasus, and broader archaeobotanical reviews (Guerra-Doce 2015; Long et al. 2017) note that the Gurbănești find lacks modern morphometric or scanning-electron-microscopy confirmation of the seeds, direct AMS dating, and GC-MS cannabinoid residue analysis."
+  ],
+  "findings": [
+    "Mound II, Grave 12 at Gurbănești contained an ochre-stained pit-grave burial of the Yamnaya (Pit-Grave) horizon excavated by Dinu V. Rosetti in 1937–1938 and published in 1959.",
+    "Charred seeds identified as Cannabis sativa, together with ash and charcoal, were recovered near the cranial and jaw area of the skeleton.",
+    "An adjacent lump of yellow clay—termed a cuptor-pipă ('stove-pipe')—and cord-impressed pottery were interpreted by Ecsedy (1979) and Sherratt (1991) as evidence for ritual cannabis fumigation and hemp fiber use.",
+    "The finds have not undergone modern morphometric seed verification, direct AMS radiocarbon dating, or GC-MS cannabinoid residue testing, leaving the psychoactive 'brazier' interpretation contested."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Botanical illustration of Cannabis sativa (Köhler's Medizinal-Pflanzen, 1887)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Siturile arheologice din zona Gurbanesti - Frasinet.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Siturile_arheologice_din_zona_Gurbanesti_-_Frasinet.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Siturile_arheologice_din_zona_Gurbanesti_-_Frasinet.jpg/960px-Siturile_arheologice_din_zona_Gurbanesti_-_Frasinet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Topographic map of archaeological sites in the Gurbănești–Frăsinet area along the Mostiștea valley (10 m contour intervals)",
+      "credit": "Asybaris01",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Siturile arheologice din zona Cojesti - Gurbanesti.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Siturile_arheologice_din_zona_Cojesti_-_Gurbanesti.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Siturile_arheologice_din_zona_Cojesti_-_Gurbanesti.jpg/960px-Siturile_arheologice_din_zona_Cojesti_-_Gurbanesti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Topographic map of archaeological sites in the Cojești–Gurbănești zone along the Mostiștea valley",
+      "credit": "Asybaris01",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Gurbănești",
+      "url": "https://en.wikipedia.org/wiki/Gurb%C4%83ne%C8%99ti"
+    },
+    {
+      "title": "Yamnaya culture",
+      "url": "https://en.wikipedia.org/wiki/Yamnaya_culture"
+    },
+    {
+      "title": "History of cannabis",
+      "url": "https://en.wikipedia.org/wiki/History_of_cannabis"
+    },
+    {
+      "title": "Andrew Sherratt",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Sherratt"
+    }
+  ],
+  "references": [
+    {
+      "title": "McPartland & Hegman 2018, Vegetation History and Archaeobotany 27(4)",
+      "url": "https://doi.org/10.1007/s00334-017-0646-7"
+    },
+    {
+      "title": "Long et al. 2017, Vegetation History and Archaeobotany 26(2)",
+      "url": "https://doi.org/10.1007/s00334-016-0579-6"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3)",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    },
+    {
+      "title": "Frînculeasa, Preda & Heyd 2015, Praehistorische Zeitschrift 90(1–2)",
+      "url": "https://doi.org/10.1515/pz-2015-0002"
+    }
+  ]
+}

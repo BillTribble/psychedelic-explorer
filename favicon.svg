@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g id="glyph">
+    <circle cx="32" cy="32" r="29" fill="#0E57D0" fill-opacity="0.12" stroke="#0E57D0" stroke-width="2.5"/>
+    <path d="M12 31c0-11 9-19 20-19s20 8 20 19c0 3-2.5 5-5.5 5H17.5C14.5 36 12 34 12 31z" fill="#0E57D0"/>
+    <path d="M27 36h10l2.5 16.5c.3 2-1.2 3.5-3.2 3.5h-8.6c-2 0-3.5-1.5-3.2-3.5L27 36z" fill="#146C2E"/>
+    <circle cx="32" cy="24" r="5" fill="#FFFFFF"/>
+    <circle cx="32" cy="24" r="2.2" fill="#0E57D0"/>
+    <circle cx="21" cy="27" r="2" fill="#FFFFFF" fill-opacity="0.85"/>
+    <circle cx="43" cy="27" r="2" fill="#FFFFFF" fill-opacity="0.85"/>
+  </g>
+</svg>

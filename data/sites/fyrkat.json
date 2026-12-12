@@ -1,0 +1,119 @@
+{
+  "id": "fyrkat",
+  "name": "Fyrkat völva grave",
+  "altNames": [
+    "Fyrkat Grave 4",
+    "King Harald's völva"
+  ],
+  "country": "Denmark",
+  "countryCode": "208",
+  "region": "Northern Jutland",
+  "lat": 56.6233,
+  "lon": 9.7706,
+  "locationPrecision": "exact",
+  "dateStart": 975,
+  "dateEnd": 985,
+  "dateLabel": "c. 980 CE",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Excavated in 1954–1955 just outside the Viking Age ring fortress of Fyrkat near Hobro in northern Jutland, Denmark, Grave 4 contained the lavishly furnished late-10th-century burial of a high-status woman dated to c. 980 CE. Alongside exotic imports, a bronze-fitted iron staff, and a silver chair-shaped pendant, archaeobotanical analysis identified several hundred seeds of black henbane (Hyoscyamus niger) from a small belt pouch. Archaeologists widely interpret the burial as that of a völva (Norse seeress) who may have used the tropane-alkaloid-rich seeds to induce trance states in seiðr rituals.",
+  "details": [
+    "The Fyrkat ring fortress, constructed during the reign of Harald Bluetooth around 980 CE (contemporaneous with the dendrochronologically dated fortress at Trelleborg of 980–981 CE), was excavated between 1950 and 1958 under C. G. Schultz. In a cemetery of roughly 30 inhumation graves situated immediately outside the fortress ramparts and excavated in 1954–1955 (published by Else Roesdahl in 1977), Grave 4 stood out as the wealthiest burial. Although acidic soil destroyed the skeleton, the woman had been interred inside the body of a horse-drawn wagon, wearing blue and red wool garments embroidered with gold and silver thread, silver toe rings (otherwise unknown in Scandinavian Viking Age graves), Gotlandic box brooches, and two bronze bowls from Central Asia.",
+    "At the woman's waist, excavators recovered a concentrated heap of several hundred black henbane (Hyoscyamus niger) seeds, interpreted as the contents of a decayed fur or leather belt pouch. Associated objects included a fragmented iron rod with bronze fittings (interpreted as a völva's ritual staff), a silver chair-shaped pendant symbolizing a seeress's high seat, owl pellets and small animal and bird bones inside a box brooch, and white lead near the belt buckle. Later multidisciplinary studies by Peter Pentz, Maria Panum Baastrup, Sabine Karg, and Ulla Mannering (2009), Karg et al. (2014), and Pentz (2023) reassessed the botanical remains, textiles, and ritual gear within late Viking Age elite networks.",
+    "Black henbane contains potent anticholinergic tropane alkaloids, principally hyoscyamine and scopolamine, capable of producing delirium, vivid hallucinations, and sensations of flight. Scholars such as Neil Price, Peter Pentz, and Leszek Gardeła interpret the co-occurrence of the henbane pouch, iron-and-bronze staff, and amulets as material evidence for a ritual specialist practicing seiðr. Because organic preparations do not preserve directly, the precise mode of use remains inferred—researchers suggest the seeds may have been cast onto hot coals for inhalation or blended with animal fat (also detected in the grave) and white lead into a topical salve, while noting that henbane also served medicinal analgesic functions in medieval Europe."
+  ],
+  "findings": [
+    "Several hundred black henbane (Hyoscyamus niger) seeds recovered at the waist from a decayed fur or leather belt pouch.",
+    "Wagon-body inhumation dated to c. 980 CE containing gold-threaded garments, unique silver toe rings, and two Central Asian bronze bowls.",
+    "Fragmented iron rod with bronze fittings interpreted as a völva ritual staff, accompanied by a silver chair-shaped pendant.",
+    "Gotlandic box brooch holding owl pellets and small vertebrate bones, alongside traces of animal fat and white lead."
+  ],
+  "plants": [
+    {
+      "common": "Black henbane",
+      "scientific": "Hyoscyamus niger",
+      "compounds": [
+        "Hyoscyamine",
+        "Scopolamine",
+        "Tropane alkaloids"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyoscyamus_niger",
+      "image": {
+        "file": "File:Hyoscyamus niger - Köhler–s Medizinal-Pflanzen-073.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-073.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Hyoscyamus_niger_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Botanical illustration of black henbane (Hyoscyamus niger) from Köhler's Medizinal-Pflanzen (1887)",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Fyrkat vinkingeborgen.Panorama.ajb.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fyrkat_vinkingeborgen.Panorama.ajb.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fyrkat_vinkingeborgen.Panorama.ajb.jpg/960px-Fyrkat_vinkingeborgen.Panorama.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Panoramic view of the Fyrkat Viking Age ring fortress earthworks near Hobro, Denmark",
+      "credit": "Ajepbah",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Hobro - Fyrkat - Vikingeborgen 04 ies.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hobro_-_Fyrkat_-_Vikingeborgen_04_ies.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hobro_-_Fyrkat_-_Vikingeborgen_04_ies.jpg/960px-Hobro_-_Fyrkat_-_Vikingeborgen_04_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Rampart and marked longhouse outlines inside the Fyrkat ring fortress",
+      "credit": "Frank Vincentz",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Fyrkat vikingeborgen.3.ajb.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fyrkat_vikingeborgen.3.ajb.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Fyrkat_vikingeborgen.3.ajb.jpg/960px-Fyrkat_vikingeborgen.3.ajb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Longhouse post-hole markers inside the Fyrkat Viking ring fortress",
+      "credit": "Ajepbah",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Fyrkat - langhus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fyrkat_-_langhus.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fyrkat_-_langhus.jpg/960px-Fyrkat_-_langhus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Reconstructed Viking Age longhouse outside the Fyrkat ramparts",
+      "credit": "Martin8381",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Fyrkat",
+      "url": "https://en.wikipedia.org/wiki/Fyrkat"
+    },
+    {
+      "title": "Seeress (Germanic)",
+      "url": "https://en.wikipedia.org/wiki/Seeress_(Germanic)"
+    },
+    {
+      "title": "Seiðr",
+      "url": "https://en.wikipedia.org/wiki/Sei%C3%B0r"
+    },
+    {
+      "title": "Hyoscyamus niger",
+      "url": "https://en.wikipedia.org/wiki/Hyoscyamus_niger"
+    }
+  ],
+  "references": [
+    {
+      "title": "Pentz 2023, The Norse Sorceress (Oxbow Books)",
+      "url": "https://doi.org/10.2307/jj.5699282.29"
+    },
+    {
+      "title": "Gardeła 2023, The Norse Sorceress (Oxbow Books)",
+      "url": "https://doi.org/10.2307/jj.5699282.35"
+    },
+    {
+      "title": "Karg et al. 2014, Danish Journal of Archaeology 3(1)",
+      "url": "https://doi.org/10.1080/21662282.2014.994280"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "tassili",
+  "name": "Tassili n'Ajjer 'mushroom shaman' (Matalem-Amazar)",
+  "altNames": [
+    "Matalem-Amazar mushroom figure",
+    "Tin-Taharin",
+    "Tin-Tazarift mushroom dancers",
+    "In-Aouanrhat"
+  ],
+  "country": "Algeria",
+  "countryCode": "012",
+  "region": "Tassili n'Ajjer (Illizi Province)",
+  "lat": 25.5,
+  "lon": 9.0,
+  "locationPrecision": "approximate",
+  "dateStart": -7050,
+  "dateEnd": -5050,
+  "dateLabel": "c. 7050–5050 BCE (9,000–7,000 BP)",
+  "category": "rock-art",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Mainstream archaeologists and rock-art specialists (e.g., Jean-Loïc Le Quellec) dispute Giorgio Samorini and Terence McKenna's interpretation of these Round Head motifs as psychoactive mushrooms, citing the lack of fungal residue or direct pigment dates, alternative readings as vegetal motifs, arrows, body ornamentation, or abstract symbols, and reliance on stylized redrawings with confused site attributions (Matalem-Amazar vs. Tin-Taharin).",
+  "summary": "Prehistoric 'Round Head' rock paintings on the Tassili n'Ajjer sandstone plateau in southeastern Algeria include masked anthropomorphic figures and dancing scenes that ethnobotanists Giorgio Samorini and Terence McKenna interpreted as depictions of psychoactive mushroom rituals dating to c. 9,000–7,000 BP. Mainstream Saharan rock-art specialists largely reject this reading as speculative projection onto ambiguous Early Holocene iconography.",
+  "details": [
+    "French ethnographer Henri Lhote led major expeditions in the 1950s to copy and document the prehistoric rock art of Tassili n'Ajjer, followed in the early 1960s by photographer Jean-Dominique Lajoux, who published plates of Round Head figures from Tin-Tazarift, In-Aouanrhat, and a site labeled Matalem-Amazar. In 1992, Italian ethnobotanist Giorgio Samorini proposed that several of these paintings—most famously a masked figure whose limbs and outline sprout club- or cap-shaped forms, and a row of masked dancers at Tin-Tazarift holding similar objects connected by double lines to their heads—represent ritual use of hallucinogenic mushrooms. Terence McKenna popularized the 'bee-faced mushroom shaman' motif in Food of the Gods (1992), illustrated by Kathleen Harrison's redrawing.",
+    "Neither the pigments nor the purported mushroom motifs have been directly radiocarbon-dated, as inorganic mineral ochres generally lack datable carbon binders. Age estimates instead rely on stylistic stratigraphy, paleoenvironmental correlation with the Early Holocene African Humid Period ('Green Sahara'), radiocarbon dates from excavated occupation layers in adjacent Central Saharan shelters (such as Tin Torha, Tin Hanakaten, and Uan Afuda), and Optically Stimulated Luminescence (OSL) dating by Mercier et al. (2012) of Quaternary sediments associated with Tassili Round Head parietal art, which places the classical Round Head horizon around 10,000–7,000 BP.",
+    "Mycologist Gastón Guzmán (2012) noted that if the Tassili motifs do depict psychoactive fungi, the North African species Psilocybe mairei (described from Algeria and Morocco) is a plausible biological candidate during a wetter Holocene Sahara. However, rock-art specialists such as Jean-Loïc Le Quellec, Christian Dupuy, and Bernard Fouilleux—as well as ethnomycologist Brian Akers and colleagues (2011)—argue that the Tassili forms lack diagnostic fungal anatomy, have been distorted in popular line redrawings, and could equally depict arrows, vegetal forms, animal horns, or abstract ritual ornament; Dupuy and Fouilleux (2007) also showed that the figure widely cited as 'Matalem-Amazar' actually originates from the Tin-Taharin shelter in Tassili Edjerit."
+  ],
+  "findings": [
+    "Masked anthropomorphic figure (c. 0.8 m tall, attributed to Matalem-Amazar / Tin-Taharin) outlined and studded with stalked, cap-like appendages interpreted by Samorini as fungi.",
+    "Polychrome Round Head panel at Tin-Tazarift showing a line of masked, horned figures holding mushroom-shaped objects connected by parallel lines to their heads.",
+    "Similar Round Head masked figures with cap-like appendages documented by Lhote and Samorini at In-Aouanrhat and Tin-Abouteka.",
+    "No direct pigment radiocarbon dates or physical fungal residues have been recovered; OSL sediment dating (Mercier et al. 2012) and regional shelter radiocarbon dates place the Round Head phase in the Early Holocene (c. 9,500–7,000 BP).",
+    "Re-documentation of Tin-Taharin by Dupuy and Fouilleux (2007) clarified site misattributions stemming from Lajoux's 1960s captions and separated original rock pigments from modern interpretive redrawings."
+  ],
+  "plants": [
+    {
+      "common": "Psilocybin mushroom",
+      "scientific": "Psilocybe mairei",
+      "compounds": [
+        "psilocybin",
+        "psilocin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_mairei",
+      "image": {
+        "file": "File:Psilocybe semilanceata 6514.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Psilocybe_semilanceata_6514.jpg/960px-Psilocybe_semilanceata_6514.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Psilocybe semilanceata fruit bodies (lead image of genus Psilocybe on Wikipedia; no Commons photograph of North African Psilocybe mairei is available)",
+        "credit": "Arp",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Tassili mushroom man Matalem-Amazar.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Tassili_mushroom_man_Matalem-Amazar.png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tassili_mushroom_man_Matalem-Amazar.png/960px-Tassili_mushroom_man_Matalem-Amazar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Modern redrawing (after Guzmán 2012, Fig. 37) of the masked 'mushroom figure' traditionally attributed to Matalem-Amazar (reattributed to Tin-Taharin)",
+      "credit": "Public domain redrawing after Guzmán 2012",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Tassili mushroom man.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Tassili_mushroom_man.png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tassili_mushroom_man.png/960px-Tassili_mushroom_man.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Modern redrawing (after Guzmán 2012, Fig. 34) of the Tin-Tazarift Round Head masked dancers holding mushroom-shaped objects",
+      "credit": "Public domain redrawing after Guzmán 2012",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Grand dieu du Sefar 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_dieu_du_Sefar_01.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Grand_dieu_du_Sefar_01.jpg/960px-Grand_dieu_du_Sefar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "In-situ Round Head rock painting ('Great God of Sefar') on sandstone at Sefar, Tassili n'Ajjer, illustrating the regional Round Head style",
+      "credit": "IssamBarhoumi",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:La Cité de Séfar.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Cit%C3%A9_de_S%C3%A9far.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/La_Cit%C3%A9_de_S%C3%A9far.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Eroded sandstone shelters at Sefar in Tassili n'Ajjer National Park, southeastern Algeria",
+      "credit": "Oussama Hamdi",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Tassili n'Ajjer",
+      "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+    },
+    {
+      "title": "Round Head Period",
+      "url": "https://en.wikipedia.org/wiki/Round_Head_Period"
+    },
+    {
+      "title": "Psilocybe mairei",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe_mairei"
+    },
+    {
+      "title": "Psilocybe",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe"
+    }
+  ],
+  "references": [
+    {
+      "title": "Guzmán 2012, Acta Botánica Mexicana 100: 79–106",
+      "url": "https://doi.org/10.21829/abm100.2012.32"
+    },
+    {
+      "title": "Mercier et al. 2012, Quaternary Geochronology 10: 367–373",
+      "url": "https://doi.org/10.1016/j.quageo.2011.11.010"
+    },
+    {
+      "title": "Akers et al. 2011, Economic Botany 65(2): 121–128",
+      "url": "https://doi.org/10.1007/s12231-011-9152-5"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "chavin",
+  "name": "Chavín de Huántar",
+  "altNames": ["Chavín", "Chavín de Huántar Ceremonial Center"],
+  "country": "Peru",
+  "countryCode": "604",
+  "region": "Ancash",
+  "lat": -9.5928,
+  "lon": -77.1785,
+  "locationPrecision": "exact",
+  "dateStart": -1200,
+  "dateEnd": -500,
+  "dateLabel": "c. 1200–500 BCE",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Chavín de Huántar, a major Formative Period ceremonial center in Peru's northern highlands, preserves both stone iconography of the mescaline-rich San Pedro cactus and direct archaeological residues of psychoactive plant snuffs. In the sunken Circular Plaza, a carved granite stela uncovered in 1972 depicts an anthropomorphic fanged figure holding a ribbed San Pedro cactus, while projecting temple tenon heads are widely interpreted as showing physiological reactions to hallucinogenic snuff. In 2025, microbotanical and chemical analyses of 23 bone tubes from a sealed underground gallery confirmed direct traces of vilca (Anadenanthera colubrina) and wild tobacco (Nicotiana) inhalation at the site.",
+  "details": [
+    "Located at 3,180 m elevation in the Conchucos Valley of Ancash, Peru, Chavín de Huántar served as a pan-regional pilgrimage and ritual center during the Middle–Late Formative Period (c. 1200–500 BCE, based on radiocarbon dating of structural seams and sealed architectural contexts by Silvia Rodriguez Kembel and John W. Rick). During excavations in the sunken Circular Plaza in 1972, Peruvian archaeologist Luis Guillermo Lumbreras uncovered in situ a carved granite relief stela known as the 'Cactus Bearer' (Portador del Cactus), depicting a fanged, serpent-haired anthropomorphic being gripping a four-ribbed columnar San Pedro cactus (Echinopsis pachanoi).",
+    "Iconographic analyses by Alana Cordy-Collins, Constantino Manuel Torres, and Richard L. Burger linked Chavín sculpture to two distinct entheogenic traditions: oral consumption of San Pedro cactus decoctions and nasal inhalation of tryptamine-rich snuffs. Scholars have interpreted the temple's carved stone tenon heads (cabezas clavas)—several of which depict human-to-feline or raptor transformation accompanied by streams of mucus emerging from the nostrils—as artistic representations of the physical side effects of inhaling Anadenanthera (vilca) snuff, complemented by miniature bone spoons, spatulas, and stone mortars recovered from the complex.",
+    "Direct biomolecular confirmation arrived in 2025 when John W. Rick, Verónica S. Lema, Daniel A. Contreras, and colleagues reported independent microbotanical (starch grain) and chemical (mass spectrometry) residue analyses of 23 artifacts—primarily hollowed animal and bird bone tubes—excavated from sealed deposits inside an underground gallery. The study identified residues of vilca (Anadenanthera colubrina, containing bufotenine and DMT) alongside nicotine from wild Nicotiana species, providing the northernmost direct evidence of vilca and tobacco inhalation in the pre-Hispanic Andes and supporting models in which ritual specialists used restricted, acoustically dramatic subterranean chambers to cultivate altered states and reinforce social hierarchy."
+  ],
+  "findings": [
+    "In situ granite 'Cactus Bearer' stela in the Circular Plaza (excavated by Luis Guillermo Lumbreras, 1972) depicting a fanged supernatural figure holding a ribbed San Pedro cactus (Echinopsis pachanoi).",
+    "Carved stone tenon heads (cabezas clavas) showing feline/avian transformation and nasal mucus streams, interpreted by Burger (2011) and Torres (2008) as physiological signs of vilca snuff inhalation.",
+    "Bone snuff tubes, miniature spoons, spatulas, and stone mortars typical of Andean hallucinogenic snuff kits recovered from temple contexts.",
+    "Direct chemical and microbotanical identification (Rick et al. 2025) of vilca (Anadenanthera, with bufotenine and DMT) and wild tobacco (Nicotiana, nicotine) residues inside 23 bone inhaler artifacts from a sealed underground gallery.",
+    "Radiocarbon-dated architectural sequences (c. 1200–500 BCE) linking entheogenic rituals to restricted subterranean galleries and elite ceremonial authority."
+  ],
+  "plants": [
+    {
+      "common": "San Pedro cactus",
+      "scientific": "Echinopsis pachanoi",
+      "compounds": ["Mescaline"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi",
+      "image": {
+        "file": "File:Starr 070320-5799 Echinopsis pachanoi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_070320-5799_Echinopsis_pachanoi.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Starr_070320-5799_Echinopsis_pachanoi.jpg/960px-Starr_070320-5799_Echinopsis_pachanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Columnar San Pedro cactus (Echinopsis pachanoi)",
+        "credit": "Forest & Kim Starr",
+        "license": "CC BY 3.0"
+      }
+    },
+    {
+      "common": "Vilca",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": ["Bufotenine", "DMT"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Anadenanthera colubrina tree, source of psychoactive vilca seeds",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "common": "Wild tobacco",
+      "scientific": "Nicotiana sp.",
+      "compounds": ["Nicotine"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicotiana",
+      "image": {
+        "file": "File:Tabak 9290019.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Tabak_9290019.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tabak_9290019.JPG/960px-Tabak_9290019.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Nicotiana (tobacco) plant in flower",
+        "credit": "Jom / Joachim Müllerchen",
+        "license": "CC BY 2.5"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Estela del portador del cactus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Estela_del_portador_del_cactus.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Estela_del_portador_del_cactus.jpg/960px-Estela_del_portador_del_cactus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Carved granite 'Cactus Bearer' stela in the Circular Plaza depicting a fanged figure holding a San Pedro cactus",
+      "credit": "Carlo Brescia",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Cabeza clava de felino en el Museo nacional Chavín.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cabeza_clava_de_felino_en_el_Museo_nacional_Chav%C3%ADn.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cabeza_clava_de_felino_en_el_Museo_nacional_Chav%C3%ADn.jpg/960px-Cabeza_clava_de_felino_en_el_Museo_nacional_Chav%C3%ADn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Feline-transformed stone tenon head (cabeza clava) at the Museo Nacional Chavín",
+      "credit": "Cbrescia",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Chavin circular plaza cyark.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chavin_circular_plaza_cyark.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Chavin_circular_plaza_cyark.jpg/960px-Chavin_circular_plaza_cyark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The sunken Circular Plaza at Chavín de Huántar, setting of the Cactus Bearer and processional reliefs",
+      "credit": "CyArk",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Chavín de Huántar - 51149086708.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg/960px-Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Monumental stone temple complex at Chavín de Huántar in Ancash, Peru",
+      "credit": "Apollo",
+      "license": "CC BY 2.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Chavín de Huántar",
+      "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+    },
+    {
+      "title": "Chavín culture",
+      "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_culture"
+    },
+    {
+      "title": "Echinopsis pachanoi (San Pedro cactus)",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi"
+    },
+    {
+      "title": "Anadenanthera colubrina (Vilca)",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina"
+    }
+  ],
+  "references": [
+    {
+      "title": "Rick et al. 2025, Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru, PNAS 122(19)",
+      "url": "https://doi.org/10.1073/pnas.2425125122"
+    },
+    {
+      "title": "Burger 2011, What kind of hallucinogenic snuff was used at Chavín de Huántar?, Ñawpa Pacha 31(2)",
+      "url": "https://doi.org/10.1179/naw.2011.31.2.123"
+    },
+    {
+      "title": "Torres 2008, Chavín's Psychoactive Pharmacopoeia: The Iconographic Evidence (UCLA Cotsen)",
+      "url": "https://doi.org/10.2307/j.ctvdmwx21.15"
+    }
+  ]
+}

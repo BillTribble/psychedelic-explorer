@@ -1,0 +1,129 @@
+{
+  "id": "san-pedro-atacama",
+  "name": "San Pedro de Atacama snuff trays",
+  "altNames": [
+    "Tabletas de rapé de San Pedro de Atacama",
+    "Atacama psychotropic complex",
+    "Solcor-3, Quitor, and Coyo Oriente cemeteries"
+  ],
+  "country": "Chile",
+  "countryCode": "152",
+  "region": "Antofagasta (Atacama Desert)",
+  "lat": -22.9167,
+  "lon": -68.2,
+  "locationPrecision": "exact",
+  "dateStart": 300,
+  "dateEnd": 1000,
+  "dateLabel": "c. 300–1000 CE",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Pre-Hispanic oasis cemeteries in San Pedro de Atacama, northern Chile, have yielded over 500 carved wooden snuff trays and complete inhalation kits deposited in roughly one-fifth of excavated tombs. GC-MS analysis of preserved snuff powder from Solcor-3 Tomb 112 (radiocarbon dated c. 780 CE) identified bufotenine, DMT, and 5-MeO-DMT from imported Anadenanthera colubrina seeds.",
+  "details": [
+    "Beginning in the 1950s, Belgian Jesuit archaeologist Gustavo Le Paige, followed by Chilean and international researchers including Agustín Llagostera, María Antonietta Costa, and Constantino Manuel Torres, excavated thousands of hyperarid burials across the San Pedro de Atacama oases (notably Quitor 5, Quitor 6, Solcor-3, and Coyo Oriente). A systematic review of Le Paige's records cataloged 522 snuff trays (tabletas de rapé) across 20 cemeteries containing 2,574 tombs—roughly 20% of burials, predominantly adult males. Complete kits typically paired a carved hardwood tray with a bird-bone or wooden inhaling tube, miniature spatula, textile bag, and leather pouches containing mineral or plant powders.",
+    "In 1991, Torres, David B. Repke, Kelvin Chan, Dennis McKenna, Llagostera, and Richard Evans Schultes analyzed preserved snuff powder samples from leather pouches in Solcor-3 Tomb 112 (radiocarbon dated to 1170 ± 60 BP, calibrated c. 780 CE) using gas chromatography–mass spectrometry (GC-MS). The analyses detected bufotenine (5-OH-DMT), N,N-dimethyltryptamine (DMT), and 5-MeO-DMT, identifying seeds of Anadenanthera colubrina (var. cebil, known as vilca or cebil) as the botanical source. Because A. colubrina grows east of the Andes rather than in the hyperarid Atacama Desert, its presence demonstrates long-distance trans-Andean exchange.",
+    "While stylistic comparisons with Tiwanaku iconography placed the peak of the Atacama snuffing complex in the Middle Period (c. 300–1000 CE), Pascale Richardin, Catherine Lavier, and Helena Horta (2015) obtained direct AMS radiocarbon dates on wooden snuff trays in the Gustavo Le Paige Museum collection, yielding calibrated 2σ spans from 125–335 CE (Quitor 6) through the Middle Period florescence (426–1013 CE) and into the Late Intermediate Period (1299–1399 CE). Separately, Javier Echeverría and Hermann M. Niemeyer (2013) used GC-MS to test hair from 56 San Pedro de Atacama mummies (c. 100 BCE–1450 CE), detecting nicotine in 35 individuals across social strata without finding tryptamines in hair—indicating widespread tobacco use alongside a more specialized or rapidly metabolized ritual use of Anadenanthera snuffs."
+  ],
+  "findings": [
+    "522 wooden snuff trays cataloged in Le Paige's records across 20 cemeteries (2,574 tombs), including 127 kits at Quitor 6, 67 at Quitor 5, 73 at Coyo Oriente, and 39 at Solcor-3.",
+    "GC-MS analysis of snuff powder from Solcor-3 Tomb 112 (1170 ± 60 BP, cal. c. 780 CE) confirmed bufotenine, DMT, and 5-MeO-DMT from Anadenanthera colubrina seeds.",
+    "Direct AMS radiocarbon dating of wooden trays established a continuous tradition spanning from 125–335 CE (Quitor 6) through the Middle Period Tiwanaku-interaction peak (c. 300–1000 CE) to 1299–1399 CE.",
+    "Trays display both local San Pedro styles and Tiwanaku-related iconography (such as masked figures, raptors, and trophy heads), interpreted as reflecting shamanic transformation and elite regional networks.",
+    "GC-MS analysis of 56 mummy hair samples found nicotine in 62.5% of individuals across all social ranks, demonstrating concurrent, non-elite tobacco consumption."
+  ],
+  "plants": [
+    {
+      "common": "Vilca / Cebil",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": [
+        "bufotenine",
+        "DMT",
+        "5-MeO-DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Anadenanthera colubrina tree; roasted and pulverized seeds of A. colubrina var. cebil from east of the Andes supplied the bufotenine-rich snuff",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Snuff tablet 4th–8th century.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuff_tablet_4th%E2%80%938th_century.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Snuff_tablet_4th%E2%80%938th_century.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Carved wooden snuff tablet (4th–8th century CE) attributed to the Atacama culture and presumed from the San Pedro de Atacama area, showing a crouching creature holding a trophy head (Metropolitan Museum of Art)",
+      "credit": "Cultura Atacama (Metropolitan Museum of Art)",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Snuff tablet 4th–8th century back.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snuff_tablet_4th%E2%80%938th_century_back.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Snuff_tablet_4th%E2%80%938th_century_back.jpg/960px-Snuff_tablet_4th%E2%80%938th_century_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Reverse view of the 4th–8th century CE Atacama wooden snuff tablet showing the shallow rectangular cavity used to hold and prepare psychoactive snuff powder (Metropolitan Museum of Art)",
+      "credit": "Cultura Atacama (Metropolitan Museum of Art)",
+      "license": "CC0"
+    },
+    {
+      "file": "File:San-Pedro-de-Atacama R-P-Gustavo Le Paige Museum.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:San-Pedro-de-Atacama_R-P-Gustavo_Le_Paige_Museum.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/San-Pedro-de-Atacama_R-P-Gustavo_Le_Paige_Museum.JPG/960px-San-Pedro-de-Atacama_R-P-Gustavo_Le_Paige_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "R. P. Gustavo Le Paige Archaeological Museum in San Pedro de Atacama, which houses the primary collection of excavated Atacama snuff trays and burial kits",
+      "credit": "Pierre cb",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:San Pedro de Atacama oasis.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:San_Pedro_de_Atacama_oasis.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/San_Pedro_de_Atacama_oasis.jpg/960px-San_Pedro_de_Atacama_oasis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Overview of the San Pedro de Atacama oasis at the edge of the Atacama salar, where hyperarid conditions preserved wooden snuff kits, textiles, and powders",
+      "credit": "Pierre cb",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "San Pedro de Atacama",
+      "url": "https://en.wikipedia.org/wiki/San_Pedro_de_Atacama"
+    },
+    {
+      "title": "Snuff tray",
+      "url": "https://en.wikipedia.org/wiki/Snuff_tray"
+    },
+    {
+      "title": "Anadenanthera colubrina",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina"
+    },
+    {
+      "title": "R. P. Gustavo Le Paige Archaeological Museum",
+      "url": "https://en.wikipedia.org/wiki/R._P._Gustavo_Le_Paige_Archaeological_Museum"
+    },
+    {
+      "title": "Tiwanaku",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    }
+  ],
+  "references": [
+    {
+      "title": "Torres et al. 1991, Current Anthropology 32(5): 640–649 (Snuff Powders from Pre-Hispanic San Pedro de Atacama)",
+      "url": "https://doi.org/10.1086/204014"
+    },
+    {
+      "title": "Richardin, Lavier & Horta 2015, Radiocarbon 57(5): 775–784 (Radiocarbon Dating of Atacama Snuff Trays)",
+      "url": "https://doi.org/10.2458/azu_rc.57.18318"
+    },
+    {
+      "title": "Echeverría & Niemeyer 2013, Journal of Archaeological Science 40(10): 3561–3568 (Nicotine in the hair of mummies from San Pedro de Atacama)",
+      "url": "https://doi.org/10.1016/j.jas.2013.04.030"
+    },
+    {
+      "title": "Llagostera, Torres & Costa 1988, Estudios Atacameños 9: 61–98 (El complejo psicotrópico en Solcor-3)",
+      "url": "https://doi.org/10.22199/S07181043.1988.0009.00004"
+    }
+  ]
+}

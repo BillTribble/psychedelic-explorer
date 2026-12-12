@@ -1,0 +1,122 @@
+{
+  "id": "pituri",
+  "name": "Pituri trade (Mulligan River)",
+  "altNames": [
+    "Pitcheri",
+    "Pitchuri",
+    "Bedgery",
+    "Pedgery",
+    "Mulligan River pituri"
+  ],
+  "country": "Australia",
+  "countryCode": "036",
+  "region": "Mulligan River / Channel Country, Queensland",
+  "lat": -24.9625,
+  "lon": 138.5861,
+  "locationPrecision": "approximate",
+  "dateStart": 1861,
+  "dateEnd": 1920,
+  "dateLabel": "1861–c. 1920 CE (pre-colonial origins)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Aboriginal groups along the Mulligan River in south-western Queensland's Channel Country harvested, cured, and traded the nicotine-rich shrub Duboisia hopwoodii—known as pituri—across an exchange network spanning roughly half a million square kilometres of inland Australia. First recorded in writing by explorer William John Wills in May 1861 and later studied by Joseph Bancroft, Walter Roth, and Pamela Watson, cured Mulligan River pituri was mixed with alkaline wood ash and chewed as a stimulant and hunger suppressant. Although written accounts date from the late nineteenth century, archaeological radiocarbon dates from adjacent Channel Country quarry and settlement sites indicate that the wider trade corridors functioned for millennia before European colonisation.",
+  "details": [
+    "The primary harvesting grounds for high-potency pituri lay in the parallel red sand dunes west of the Mulligan River along the north-eastern edge of the Simpson Desert (spanning parts of present-day Carlo, Ethabuka, and Cravens Peak / Pilungah). Traditional custodians—including Wangkamadla, Pitta Pitta, and neighboring Channel Country peoples such as the Mithaka—harvested Duboisia hopwoodii foliage and cured it in heated sand pits to preserve alkaloid strength before packing the dried material into tightly woven, semi-lunar plant-fibre bags. Chewed with alkaline wood ash (commonly from Acacia, Grevillea, or Eucalyptus species) to liberate free-base nicotine, pituri relieved fatigue, thirst, and hunger and facilitated social and diplomatic exchange.",
+    "European written documentation began on 7 May 1861 when William John Wills of the Burke and Wills expedition recorded Aboriginal people on Cooper Creek sharing 'bedgery or pedgery', noting its strong intoxicating effects even in small amounts; botanist Ferdinand von Mueller named the species Anthocercis hopwoodii in 1861 and reclassified it as Duboisia hopwoodii in 1877. Brisbane physician Joseph Bancroft initiated pharmacological testing in 1872, explorer William Hodgkinson visited the Mulligan River pituri country in 1876, and ethnographer Walter E. Roth detailed its curing, bagging, and trade routes in 1897. Pamela Watson (1983) later mapped the exchange network across roughly 500,000 km² of Queensland, South Australia, New South Wales, and the Northern Territory—where pituri moved alongside red ochre, stone axes, grindstones, and shell ornaments—while ecological field transects by Silcock, Tischler, and Smith (2012) estimated approximately 36,000 mature shrubs west of the Mulligan River and showed that 1,450–1,740 plants per year could sustain the reported 2,500–3,000 kg annual trade before the network contracted around 1900–1920 following drought, pastoral expansion, and displacement.",
+    "Pharmacological and ethnobotanical studies resolved two early sources of confusion in the literature. First, chemical assays (Watson et al. 1983, reviewed in Ratsch et al. 2010) showed that whereas D. hopwoodii populations elsewhere in arid Australia often carry toxic levels of nornicotine—sometimes used to stupefy emus at waterholes—Mulligan River foliage is unusually rich in nicotine with low nornicotine, and unlike its commercial sister species (D. myoporoides and D. leichhardtii) its chewed leaf preparations act primarily via pyridine alkaloids rather than tropane deliriants. Second, twentieth-century researchers clarified that 'pituri' was frequently applied as a blanket term by European observers, whereas across much of Central Australia people chewed local native tobaccos (Nicotiana gossei, N. excelsior, and N. rosulata) rather than traded Mulligan River D. hopwoodii. Direct organic pituri remains have not been radiocarbon-dated from prehistoric contexts, but collaborative archaeological and radiocarbon investigations in neighbouring Mithaka Country (Westaway et al. 2021) show that intensive grindstone quarrying and structured Channel Country exchange systems operated at least 2,000–3,000 years ago."
+  ],
+  "findings": [
+    "William John Wills's 7 May 1861 journal entry provides the earliest written European record of Aboriginal people on Cooper Creek sharing 'bedgery or pedgery' chewed for its stimulating and intoxicating effects.",
+    "Ethnographic accounts (Bancroft 1872–1879; Roth 1897) and museum collections document harvesting of Duboisia hopwoodii west of the Mulligan River, curing in heated sand pits, transport in tightly woven semi-lunar fibre bags, and preparation with alkaline wood ash.",
+    "Phytochemical analyses (Watson et al. 1983, reviewed in Ratsch et al. 2010) demonstrate that Mulligan River D. hopwoodii foliage is high in nicotine and low in nornicotine, explaining why this localized population was prized over toxic high-nornicotine stands elsewhere.",
+    "Field transect surveys west of the Mulligan River (Silcock et al. 2012) estimated roughly 36,000 mature D. hopwoodii plants, showing that harvesting 1,450–1,740 plants annually could sustainably yield the 2,500–3,000 kg historical trade volume.",
+    "Radiocarbon-dated hearths, timber structures, and silcrete quarries in adjacent Mithaka Country (Westaway et al. 2021) establish that Channel Country long-distance trade networks operated for at least 2,000–3,000 years before European contact."
+  ],
+  "plants": [
+    {
+      "common": "Pituri",
+      "scientific": "Duboisia hopwoodii",
+      "compounds": [
+        "Nicotine",
+        "Nornicotine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Duboisia_hopwoodii",
+      "image": {
+        "file": "File:Duboisia hopwoodii.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Duboisia_hopwoodii.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Duboisia_hopwoodii.jpg/960px-Duboisia_hopwoodii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Duboisia hopwoodii shrub, the botanical source of Mulligan River pituri",
+        "credit": "Mark Marathon",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Simpson Desert approaching Bedourie, 2016.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Simpson_Desert_approaching_Bedourie,_2016.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Simpson_Desert_approaching_Bedourie%2C_2016.jpg/960px-Simpson_Desert_approaching_Bedourie%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Arid dunes of the eastern Simpson Desert near Bedourie, adjacent to the Mulligan River pituri harvesting grounds",
+      "credit": "Derek Barry",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "File:Parallel Dunes of Munga-Thirri–Simpson Desert (50952731586).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Parallel_Dunes_of_Munga-Thirri%E2%80%93Simpson_Desert_(50952731586).png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Parallel_Dunes_of_Munga-Thirri%E2%80%93Simpson_Desert_%2850952731586%29.png/960px-Parallel_Dunes_of_Munga-Thirri%E2%80%93Simpson_Desert_%2850952731586%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Sentinel-2 satellite view of parallel north–south sand dunes in Munga-Thirri–Simpson Desert near the Mulligan River, habitat of Duboisia hopwoodii",
+      "credit": "Sentinel Hub",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Georgina River flooding near Bedourie, 2016.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Georgina_River_flooding_near_Bedourie,_2016.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Georgina_River_flooding_near_Bedourie%2C_2016.jpg/960px-Georgina_River_flooding_near_Bedourie%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Georgina River floodwaters near Bedourie, part of the Georgina–Mulligan–Eyre Creek Channel Country trade corridor",
+      "credit": "Derek Barry",
+      "license": "CC BY 2.5"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Pituri",
+      "url": "https://en.wikipedia.org/wiki/Pituri"
+    },
+    {
+      "title": "Mulligan River",
+      "url": "https://en.wikipedia.org/wiki/Mulligan_River"
+    },
+    {
+      "title": "Duboisia hopwoodii",
+      "url": "https://en.wikipedia.org/wiki/Duboisia_hopwoodii"
+    },
+    {
+      "title": "Channel Country",
+      "url": "https://en.wikipedia.org/wiki/Channel_Country"
+    },
+    {
+      "title": "Simpson Desert",
+      "url": "https://en.wikipedia.org/wiki/Simpson_Desert"
+    }
+  ],
+  "references": [
+    {
+      "title": "Watson, Luanratana & Griffin 1983, J. Ethnopharmacol. 8(3)",
+      "url": "https://doi.org/10.1016/0378-8741(83)90067-3"
+    },
+    {
+      "title": "Ratsch, Steadman & Bogossian 2010, J. Ethnobiol. Ethnomed. 6:26",
+      "url": "https://doi.org/10.1186/1746-4269-6-26"
+    },
+    {
+      "title": "Silcock, Tischler & Smith 2012, Ethnobot. Res. Appl. 10:037–044",
+      "url": "https://ethnobotanyjournal.org/index.php/era/article/view/589"
+    },
+    {
+      "title": "Westaway et al. 2021, Antiquity 95(382)",
+      "url": "https://doi.org/10.15184/aqy.2021.31"
+    }
+  ]
+}

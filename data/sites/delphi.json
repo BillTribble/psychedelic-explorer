@@ -1,0 +1,151 @@
+{
+  "id": "delphi",
+  "name": "Oracle of Delphi",
+  "altNames": [
+    "Pythia",
+    "Sanctuary of Apollo at Delphi",
+    "Temple of Apollo at Delphi"
+  ],
+  "country": "Greece",
+  "countryCode": "300",
+  "region": "Phocis (Mount Parnassus)",
+  "lat": 38.4822,
+  "lon": 22.5011,
+  "locationPrecision": "exact",
+  "dateStart": -800,
+  "dateEnd": 390,
+  "dateLabel": "c. 800 BCE–390 CE",
+  "category": "textual",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Geochemists and toxicologists (Etiope et al. 2006; Foster and Lehoux 2007) argue that Delphi's fault gases could not have held intoxicating concentrations of ethylene, Harissis (2014) notes that bay laurel (Laurus nobilis) is not hallucinogenic, and classicists such as Fontenrose (1978) and Maurizio (1995) argue that ancient sources depict the Pythia speaking coherently rather than in a drugged frenzy.",
+  "summary": "The Sanctuary of Apollo at Delphi served as the seat of the Pythia, the high priestess and foremost oracle of the classical Greek world from at least the eighth century BCE until Emperor Theodosius I closed the temple around 390 CE. Later classical writers described the Pythia inhaling sweet-smelling vapours (pneuma) and holding or chewing laurel leaves inside the temple's sunken adyton, sparking modern geological and toxicological proposals involving fault-line hydrocarbon gases or toxic plants, all of which remain actively contested.",
+  "details": [
+    "Archaeological evidence indicates cult activity at Delphi on the southwestern slope of Mount Parnassus by the eighth century BCE (with Mycenaean traditions reaching back to c. 1400 BCE), and the surviving ruins belong primarily to the fourth-century BCE Doric Temple of Apollo. Beginning in 1892, French School at Athens excavations led by Théophile Homolle—and later campaigns in 1938 under Robert Demangel and Pierre Amandry—found no cavernous cleft beneath the temple's inner sanctuary (adyton). Consequently, early and mid-twentieth-century classicists such as Adolphe Paul Oppé (1904) and Pierre Amandry (1950) dismissed Roman-era accounts of intoxicating chasm vapours in Diodorus Siculus, Strabo, and Plutarch as literary invention.",
+    "Between the 1980s and 2001, geologist Jelle Zeilinga de Boer, archaeologist John R. Hale, geochemist Jeffrey P. Chanton, and toxicologist Henry A. Spiller re-examined the sanctuary and identified two intersecting tectonic faults—the Kerna and Delphic faults—cutting through organic-rich bituminous limestone beneath the adyton. Gas-chromatographic analyses of travertine deposits and water from the nearby Kerna spring detected trace light hydrocarbons, including methane, ethane, and 0.3 parts per million of ethylene (de Boer, Hale & Chanton 2001). Because ethylene has a sweet odour and acts as an anaesthetic at higher concentrations, the team proposed that seismic activity released gas into the enclosed adyton to induce the Pythia's trance (Spiller, Hale & de Boer 2002).",
+    "Subsequent geochemical and historical evaluations challenged this mechanism. Etiope et al. (2006) confirmed active thermogenic methane, ethane, and carbon dioxide emissions along Delphi's faults but concluded that local geological processes cannot produce intoxicating levels of ethylene, suggesting instead oxygen depletion from CO2 and methane or aromatic benzene traces dissolved in groundwater. Foster and Lehoux (2007) argued on toxicological and textual grounds against intoxicating ethylene concentrations and found the alternative benzene hypothesis unproven, while Harissis (2014) noted that sweet bay laurel (Laurus nobilis) lacks hallucinogenic alkaloids and proposed that ancient references to daphne ('laurel') chewed or burned in the adyton may instead refer to toxic oleander (Nerium oleander). Classicists including Joseph Fontenrose and Lisa Maurizio further argue that classical-period sources depict the Pythia speaking intelligibly rather than raving under pharmacological intoxication."
+  ],
+  "findings": [
+    "Late Hellenistic and Roman texts (Diodorus Siculus, Strabo, Plutarch, Lucian) describe subterranean pneuma (vapours) and sacred laurel leaves (daphne) in the adyton of the Temple of Apollo.",
+    "Geological mapping identified the intersecting Kerna and Delphic faults directly beneath the Temple of Apollo cutting through bituminous limestone with travertine spring deposits (de Boer, Hale & Chanton 2001).",
+    "Water samples from the Kerna spring yielded 0.3 ppm dissolved ethylene alongside methane and ethane, interpreted by de Boer et al. (2001) as evidence for ancient intoxicating gas emissions.",
+    "Independent gas-flux and groundwater reappraisal confirmed thermogenic CH4, C2H6, and CO2 seepage along the faults but found ethylene too scarce to cause anaesthesia, proposing CO2/CH4 hypoxia or trace benzene instead (Etiope et al. 2006).",
+    "Toxicological review noted that Laurus nobilis essential oils (dominated by 1,8-cineole) do not induce delirium, prompting an alternative proposal identifying Delphic daphne with cardiotoxic Nerium oleander (Harissis 2014)."
+  ],
+  "plants": [
+    {
+      "common": "Bay laurel",
+      "scientific": "Laurus nobilis",
+      "compounds": [
+        "1,8-cineole (eucalyptol)",
+        "methyleugenol",
+        "linalool"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Laurus_nobilis",
+      "image": {
+        "file": "File:Starr-071024-0195-Laurus nobilis-leaves-Enchanting Floral Gardens of Kula-Maui (24867859296).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr-071024-0195-Laurus_nobilis-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_(24867859296).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Starr-071024-0195-Laurus_nobilis-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_%2824867859296%29.jpg/960px-Starr-071024-0195-Laurus_nobilis-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_%2824867859296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Foliage of bay laurel (Laurus nobilis), the traditional plant associated with Apollo's sanctuary at Delphi",
+        "credit": "Forest and Kim Starr",
+        "license": "CC BY 3.0 us"
+      }
+    },
+    {
+      "common": "Oleander",
+      "scientific": "Nerium oleander",
+      "compounds": [
+        "oleandrin",
+        "odoroside",
+        "adigoside"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Nerium",
+      "image": {
+        "file": "File:Nerium oleander flowers leaves.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_flowers_leaves.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Nerium_oleander_flowers_leaves.jpg/960px-Nerium_oleander_flowers_leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowers and leaves of oleander (Nerium oleander), proposed as an alternative identification for toxic Delphic 'laurel'",
+        "credit": "Alvesgaspar",
+        "license": "CC BY 2.5"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Delphi Temple of Apollo.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Delphi_Temple_of_Apollo.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Delphi_Temple_of_Apollo.jpg/960px-Delphi_Temple_of_Apollo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Ruins of the fourth-century BCE Temple of Apollo at Delphi, whose sunken adyton housed the Pythia",
+      "credit": "Skyring",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Oracle of Delphi, red-figure kylix, 440-430 BC, Kodros Painter, Berlin F 2538, 141668.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Oracle_of_Delphi,_red-figure_kylix,_440-430_BC,_Kodros_Painter,_Berlin_F_2538,_141668.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Oracle_of_Delphi%2C_red-figure_kylix%2C_440-430_BC%2C_Kodros_Painter%2C_Berlin_F_2538%2C_141668.jpg/960px-Oracle_of_Delphi%2C_red-figure_kylix%2C_440-430_BC%2C_Kodros_Painter%2C_Berlin_F_2538%2C_141668.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Attic red-figure kylix by the Kodros Painter (c. 440–430 BCE) showing the Pythia/Themis seated on the tripod holding a laurel sprig and phiale",
+      "credit": "Zde",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Omphalos, AM of Delphi, 201424x.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Omphalos,_AM_of_Delphi,_201424x.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Omphalos%2C_AM_of_Delphi%2C_201424x.jpg/960px-Omphalos%2C_AM_of_Delphi%2C_201424x.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Marble omphalos ('navel of the Earth') in the Delphi Archaeological Museum, reproducing the stone once kept inside the adyton",
+      "credit": "Zde",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Archaeological Site of Delphi by Joy of Museums.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Delphi_by_Joy_of_Museums.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Archaeological_Site_of_Delphi_by_Joy_of_Museums.jpg/960px-Archaeological_Site_of_Delphi_by_Joy_of_Museums.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Overview of the Sanctuary of Apollo at Delphi on the southwestern slope of Mount Parnassus",
+      "credit": "Joyofmuseums",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Delphi",
+      "url": "https://en.wikipedia.org/wiki/Delphi"
+    },
+    {
+      "title": "Pythia",
+      "url": "https://en.wikipedia.org/wiki/Pythia"
+    },
+    {
+      "title": "Temple of Apollo (Delphi)",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Delphi)"
+    },
+    {
+      "title": "Laurus nobilis",
+      "url": "https://en.wikipedia.org/wiki/Laurus_nobilis"
+    },
+    {
+      "title": "Nerium",
+      "url": "https://en.wikipedia.org/wiki/Nerium"
+    },
+    {
+      "title": "Ethylene",
+      "url": "https://en.wikipedia.org/wiki/Ethylene"
+    }
+  ],
+  "references": [
+    {
+      "title": "de Boer, J. Z., Hale, J. R., & Chanton, J. (2001). New evidence for the geological origins of the ancient Delphic oracle (Greece). Geology, 29(8), 707–710.",
+      "url": "https://doi.org/10.1130/0091-7613(2001)029%3C0707:NEFTGO%3E2.0.CO;2"
+    },
+    {
+      "title": "Etiope, G., Papatheodorou, G., Christodoulou, D., Geraga, M., & Favali, P. (2006). The geological links of the ancient Delphic Oracle (Greece): A reappraisal of natural gas occurrence and origin. Geology, 34(10), 821–824.",
+      "url": "https://doi.org/10.1130/G22824.1"
+    },
+    {
+      "title": "Foster, J., & Lehoux, D. (2007). The Delphic Oracle and the ethylene-intoxication hypothesis. Clinical Toxicology, 45(1), 85–89.",
+      "url": "https://doi.org/10.1080/15563650601120800"
+    },
+    {
+      "title": "Harissis, H. V. (2014). A bittersweet story: the true nature of the laurel of the Oracle of Delphi. Perspectives in Biology and Medicine, 57(3), 351–360.",
+      "url": "https://doi.org/10.1353/pbm.2014.0032"
+    }
+  ]
+}

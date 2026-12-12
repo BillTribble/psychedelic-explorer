@@ -1,0 +1,112 @@
+{
+  "id": "shennong",
+  "name": "Shennong Bencao Jing",
+  "altNames": [
+    "Shennong Bencaojing",
+    "Divine Farmer's Classic of Materia Medica",
+    "Shen-nung Pen-ts'ao Ching",
+    "神農本草經"
+  ],
+  "country": "China",
+  "countryCode": "156",
+  "region": "Henan (Eastern Han China)",
+  "lat": 34.6197,
+  "lon": 112.454,
+  "locationPrecision": "approximate",
+  "dateStart": 100,
+  "dateEnd": 220,
+  "dateLabel": "c. 100–220 CE",
+  "category": "textual",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "China's earliest surviving pharmacopoeia, compiled during the Eastern Han dynasty (c. 1st–2nd century CE) and traditionally attributed to the mythical Divine Farmer Shennong, documents the psychoactive effects of cannabis flowering tops (mafen). The text warns that excessive consumption causes one to 'see demons and run about frenetically,' while prolonged use enables spirit communication and lightens the body.",
+  "details": [
+    "The Shennong Bencao Jing (Divine Farmer's Classic of Materia Medica) is a compilation of earlier oral and written pharmacological traditions organized into 365 entries across three grades during the Eastern Han dynasty (25–220 CE, commonly dated to the 1st–2nd century CE or c. 200 CE). Although the original Han text is lost, its contents were preserved through quoted strata in later compendia, notably Tao Hongjing's Bencao Jing Jizhu (c. 500 CE) and the Song-dynasty Zhenglei Bencao.",
+    "Listed among the 120 'upper-grade' (shangpin) substances, the entry for mafen (麻蕡, cannabis female inflorescences and fruit clusters) records a clear dose-dependent psychoactive profile: taking too much 'causes one to see demons and run about frenetically' (duo shi ling ren jian gui kuang zou), whereas protracted ingestion 'enables one to communicate with the spirit light and lightens the body' (jiu fu tong shenming qingshen). Sinologists and pharmacologists (including Hui-Lin Li, Joseph Needham, Mia Touw, and E. Joseph Brand & Zhongzhen Zhao) interpret this passage as an explicit early record of cannabinoid intoxication from THC-rich floral material.",
+    "Subsequent Daoist and medical commentaries, beginning with Tao Hongjing's Mingyi Bielu, noted that while mafen (and mabo, 麻勃) was rarely prescribed in routine medicine by the 6th century CE, ritual specialists (shujia) combined cannabis flowers with ginseng to induce visionary states and preternatural foresight. Modern pharmacognostic analyses also highlight centuries of terminological debate among later Chinese commentators over the exact anatomical distinction between psychoactive mafen/mabo (inflorescences and bracts) and non-psychoactive huomaren (hulled seeds)."
+  ],
+  "findings": [
+    "Classifies mafen (麻蕡, cannabis female flowering tops/fruits) among 120 upper-grade (shangpin) drugs in China's earliest extant materia medica, compiled c. 100–220 CE.",
+    "Records that excessive consumption makes one 'see demons and throw oneself about like a maniac' (多食令人見鬼狂走), consistent with acute THC-induced delirium and visual hallucinations.",
+    "States that long-term consumption allows one to 'communicate with the spirit light' (通神明) and 'lightens the body' (輕身), linking cannabis to early Daoist visionary and longevity practices.",
+    "Transmitted via Tao Hongjing's c. 500 CE Bencao Jing Jizhu and Song-dynasty Zhenglei Bencao alongside commentary that shujia practitioners used cannabis flowers with ginseng for divinatory visions."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg",
+        "caption": "Botanical illustration of Cannabis sativa showing flowering male and seed-bearing female plants (Köhler's Medizinal-Pflanzen, 1887)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Zhenglei daguan bencao.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Zhenglei_daguan_bencao.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Zhenglei_daguan_bencao.png",
+      "caption": "Page from the Song-dynasty Daguan Bencao (Zhenglei Bencao), a primary compendium preserving the lost text of the Shennong Bencao Jing",
+      "credit": "Tang Shenwei, Ai Sheng",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Shennong2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shennong2.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Shennong2.jpg",
+      "caption": "Han-dynasty mural depiction of Shennong, the mythical culture hero to whom the Shennong Bencao Jing is attributed",
+      "credit": "Han dynasty mural painting",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Shennong attributed to Sesshu (Okayama Prefectural Museum of Art).jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shennong_attributed_to_Sesshu_(Okayama_Prefectural_Museum_of_Art).jpeg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shennong_attributed_to_Sesshu_%28Okayama_Prefectural_Museum_of_Art%29.jpeg/960px-Shennong_attributed_to_Sesshu_%28Okayama_Prefectural_Museum_of_Art%29.jpeg",
+      "caption": "Portrait of Shennong tasting medicinal herbs, attributed to Sesshū Tōyō (Okayama Prefectural Museum of Art)",
+      "credit": "Attributed to Sesshū Tōyō",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Shennong Bencaojing",
+      "url": "https://en.wikipedia.org/wiki/Shennong_Bencaojing"
+    },
+    {
+      "title": "Cannabis in China",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_China"
+    },
+    {
+      "title": "Shennong",
+      "url": "https://en.wikipedia.org/wiki/Shennong"
+    },
+    {
+      "title": "Tao Hongjing",
+      "url": "https://en.wikipedia.org/wiki/Tao_Hongjing"
+    }
+  ],
+  "references": [
+    {
+      "title": "Brand & Zhao 2017, Frontiers in Pharmacology 8:108",
+      "url": "https://doi.org/10.3389/fphar.2017.00108"
+    },
+    {
+      "title": "Touw 1981, Journal of Psychoactive Drugs 13(1)",
+      "url": "https://doi.org/10.1080/02791072.1981.10471447"
+    },
+    {
+      "title": "Li 1974, Economic Botany 28(4):437–448",
+      "url": "https://doi.org/10.1007/BF02862859"
+    }
+  ]
+}

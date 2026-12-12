@@ -1,0 +1,137 @@
+{
+  "id": "nino-korin",
+  "name": "Niño Korin medicine bundle",
+  "altNames": [
+    "Niño Corín",
+    "Nino Korin",
+    "Callijicho"
+  ],
+  "country": "Bolivia",
+  "countryCode": "068",
+  "region": "Bautista Saavedra Province, La Paz",
+  "lat": -15.1592,
+  "lon": -68.9861,
+  "locationPrecision": "approximate",
+  "dateStart": 355,
+  "dateEnd": 1120,
+  "dateLabel": "c. 355–1120 CE (plant bundles c. 355–375 CE)",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "In 1970, a pre-Columbian funerary assemblage associated with the Tiwanaku cultural sphere and ancestral Kallawaya healing traditions was recovered from a tomb near Niño Korin in Bolivia's Bautista Saavedra Province. The bundle preserved flattened Ilex guayusa leaves containing caffeine, Nicotiana (tobacco) remains containing nicotine, carved wooden snuff trays, inhalation tubes, and miniature enema syringes, with radiocarbon dates on organic materials beginning c. 355–375 CE. While the snuff trays are interpreted in Andean archaeology as implements for inhaling tryptamine-bearing Anadenanthera (vilca) snuffs containing bufotenine, direct chemical confirmation at Niño Korin itself was published for caffeine and nicotine.",
+  "details": [
+    "In June 1970, grave looters opened a funerary shelter associated with Callijicho near the community of Niño Korin (~3,500 m elevation, northeast of Charazani) in the Kallawaya region of La Paz Department, Bolivia. Swedish ethnographer S. Henry Wassén examined finds from one Niño Korin burial at the National Museum of Archaeology in La Paz and purchased roughly 80 objects from a reported second burial for the Gothenburg Ethnographical Museum (later Sweden's National Museums of World Culture, catalog prefix 1970.19). Wassén published the multidisciplinary monograph A Medicine-Man's Implements and Plants in a Tiahuanacoid Tomb in Highland Bolivia (Etnologiska Studier 32, 1972). In 2026, following collaborative provenance and labeling reassessments (including work with historian Carmen Beatriz Loza and Kallawaya specialist Walter Alvarez Quispe), the collection was repatriated to Bolivia.",
+    "Four radiocarbon determinations on organic materials from the collection yielded dates of c. 355 ± 200 CE, 375 ± 100 CE, 755 CE, and 1120 CE, with methodological commentary by Eskil Hultin (1972) and museum catalog records assigning key textiles to the Tiwanaku period (c. 600–1000 CE). Harvard ethnobotanist Richard Evans Schultes (1972) identified bundled, flattened leaves from the tomb as Ilex guayusa, and pharmacologists Bo Holmstedt and Jan-Erik Lindgren (1972) confirmed the preservation of caffeine in those ancient leaves using thin-layer chromatography and gas chromatography–mass spectrometry (GC-MS). Botanist Wolmar E. Bondeson (1972) identified Nicotiana stem and leaf fragments inside a skin pouch, and Jan G. Bruhn, Holmstedt, Lindgren, and Wassén (1976) chemically confirmed nicotine by GC-MS.",
+    "Beyond plant remains, the kit contained four carved wooden snuff trays (tabletas), cane and bone inhalation tubes, wooden spatulas, bamboo containers, a woven wiphala-patterned pouch (1970.19.0022, noted in museum records as containing coca leaves), and miniature clyster/enema syringes—the latter examined alongside South American snuffing practices by Wassén (1972) and Peter A. G. M. de Smet (1985). Because Ilex guayusa is native to the Amazonian foothills rather than the high Andes, its presence demonstrates long-distance highland–lowland exchange by the mid-first millennium CE. In Andean archaeology, Tiwanaku-style snuff trays and tubes are widely interpreted as paraphernalia for inhaling bufotenine-rich Anadenanthera colubrina (vilca/cebil) snuffs, though published chemical assays of the Niño Korin specimens themselves isolated caffeine and nicotine rather than bufotenine."
+  ],
+  "findings": [
+    "Four radiocarbon dates on organic materials from the collection span c. 355–1120 CE (c. 355 ± 200 CE, 375 ± 100 CE, 755 CE, and 1120 CE), with plant bundles centered in the late 4th century CE.",
+    "Flattened bundles of Ilex guayusa leaves were identified botanically (Schultes 1972) and confirmed to retain caffeine via TLC and GC-MS (Holmstedt & Lindgren 1972).",
+    "Nicotiana (tobacco) fragments in a skin pouch were identified botanically (Bondeson 1972) and confirmed to contain nicotine via GC-MS (Bruhn et al. 1976).",
+    "Grave goods included four carved wooden snuff trays, inhalation tubes, wooden spatulas, bamboo containers, miniature enema syringes, and a wiphala-patterned textile pouch.",
+    "The snuffing equipment is interpreted by analogy with regional Tiwanaku assemblages as used for Anadenanthera colubrina (bufotenine) snuff, although bufotenine was not directly isolated in the published Niño Korin chemical analyses."
+  ],
+  "plants": [
+    {
+      "common": "Guayusa",
+      "scientific": "Ilex guayusa",
+      "compounds": [
+        "Caffeine",
+        "Theobromine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ilex_guayusa",
+      "image": {
+        "file": "File:View of Ilex guayusa from above.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Ilex_guayusa_from_above.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/View_of_Ilex_guayusa_from_above.jpg/960px-View_of_Ilex_guayusa_from_above.jpg",
+        "caption": "Foliage of Ilex guayusa, the Amazonian caffeinated holly whose dried leaf bundles were preserved in the Niño Korin tomb.",
+        "credit": "Anna Premo",
+        "license": "FAL"
+      }
+    },
+    {
+      "common": "Tobacco",
+      "scientific": "Nicotiana spp.",
+      "compounds": [
+        "Nicotine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicotiana",
+      "image": {
+        "file": "File:Tabak 9290019.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Tabak_9290019.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tabak_9290019.JPG/960px-Tabak_9290019.JPG",
+        "caption": "Nicotiana plant; archaeological tobacco fragments from a Niño Korin leather pouch tested positive for nicotine.",
+        "credit": "Jom / Joachim Müllerchen",
+        "license": "CC BY 2.5"
+      }
+    },
+    {
+      "common": "Vilca (cebil)",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": [
+        "Bufotenine",
+        "DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg",
+        "caption": "Anadenanthera colubrina tree; its seeds are the primary source of bufotenine-containing Andean snuffs associated with Tiwanaku snuff trays.",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Väska i wiphala-mönster.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4ska_i_wiphala-m%C3%B6nster.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/V%C3%A4ska_i_wiphala-m%C3%B6nster.jpg/960px-V%C3%A4ska_i_wiphala-m%C3%B6nster.jpg",
+      "caption": "Woven pouch with wiphala pattern from the Niño Korin (Callijicho) burial assemblage, Bolivia (Världskulturmuseet, Gothenburg, inv. 1970.19.0022).",
+      "credit": "Beatrice Törnros, Statens museer för världskultur",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Niño Corin (Swedish Wikipedia)",
+      "url": "https://sv.wikipedia.org/wiki/Ni%C3%B1o_Corin"
+    },
+    {
+      "title": "Ilex guayusa",
+      "url": "https://en.wikipedia.org/wiki/Ilex_guayusa"
+    },
+    {
+      "title": "Kallawaya",
+      "url": "https://en.wikipedia.org/wiki/Kallawaya"
+    },
+    {
+      "title": "Tiwanaku",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "title": "Anadenanthera colubrina",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina"
+    }
+  ],
+  "references": [
+    {
+      "title": "Holmstedt & Bruhn 1983, Journal of Ethnopharmacology 8(3): 251–256",
+      "url": "https://doi.org/10.1016/0378-8741(83)90062-4"
+    },
+    {
+      "title": "Schultes 1986 (review of De Smet, Ritual Enemas and Snuffs in the Americas), Journal of Ethnopharmacology 16(2–3)",
+      "url": "https://doi.org/10.1016/0378-8741(86)90096-6"
+    },
+    {
+      "title": "Niemeyer, Salazar & Horta Tricallotis 2015, Latin American Antiquity 26(1): 120–136",
+      "url": "https://doi.org/10.7183/1045-6635.26.1.120"
+    },
+    {
+      "title": "National Museums of World Culture (Världskulturmuseet), Niño Korin object 1970.19.0022",
+      "url": "https://collections.smvk.se/carlotta-vkm/web/object/42955"
+    }
+  ]
+}

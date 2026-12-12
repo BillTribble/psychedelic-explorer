@@ -1,0 +1,147 @@
+{
+  "id": "pazyryk",
+  "name": "Pazyryk burials",
+  "altNames": [
+    "Pazyryk kurgans",
+    "Pazyryk Barrow 2",
+    "Pazyryk Valley tombs"
+  ],
+  "country": "Russia",
+  "countryCode": "643",
+  "region": "Ulagan District, Altai Republic",
+  "lat": 50.7464,
+  "lon": 88.0725,
+  "locationPrecision": "exact",
+  "dateStart": -328,
+  "dateEnd": -275,
+  "dateLabel": "c. 300 BCE",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Frozen Iron Age Scythian-Saka kurgan tombs in the Altai Mountains of southern Siberia, excavated by Sergei Rudenko in the late 1940s. In Kurgan 2 (c. 300 BCE), permafrost preserved two complete fumigation kits—bronze and copper censers holding fire-cracked stones and charred cannabis seeds beneath six-pole tent frames, alongside a leather flask of unburnt seeds—offering close archaeological corroboration of Herodotus's account of Scythian hemp-vapour purification rites.",
+  "details": [
+    "The Pazyryk Valley cemetery consists of monumental boulder-capped burial mounds (kurgans) whose timber chambers froze in antiquity after meltwater seeped inside and formed permanent ice lenses. Excavating Kurgan 2 in 1947–1948, Soviet archaeologist Sergei I. Rudenko recovered two complete inhalation apparatuses from the looted double burial of an elite man and woman: a footed bronze censer and a two-handled copper vessel with birch-bark-wrapped grips, each filled with fire-fractured stones and carbonized Cannabis sativa seeds (achenes).",
+    "Above each vessel lay a collapsed framework of six wooden poles (a hexapod) tied at the top to support a small felt or leather canopy, and attached to one stand was a leather flask containing uncharred cannabis seeds. Rudenko's botanical analyses also identified imported coriander (Coriandrum sativum) and yellow sweet clover (Melilotus officinalis) seeds in the burial, while later excavations on the nearby Ukok Plateau by Natalya Polosmak in 1993 likewise recovered coriander in stone dishes.",
+    "Although Rudenko initially assigned the tombs to the 5th century BCE on stylistic grounds, high-resolution AMS radiocarbon dating combined with dendrochronological wiggle-matching of larch chamber timbers by Irka Hajdas and colleagues (2004) anchored Kurgan 2 to 300 +25/−28 BCE, placing the main Pazyryk barrows in the late 4th to 3rd centuries BCE. Scholars note that cannabis seeds themselves contain negligible cannabinoids and that direct GC–MS residue testing has not yet been published for the Kurgan 2 censers (unlike the c. 500 BCE wooden braziers from Jirzankal in the Pamirs); however, the burnt seeds are widely interpreted as the surviving macrobotanical fraction of resinous flowering tops cast onto hot stones.",
+    "The Pazyryk Kurgan 2 assemblage closely matches Herodotus's 5th-century BCE account (Histories 4.73–75) of Scythian mourners erecting small felt-covered pole tents and throwing hemp seeds onto red-hot stones to inhale the resulting vapour during post-burial purification. Aromatic plants such as imported coriander may have supplemented the smoke or helped mask decomposition odours during multi-stage funerary rites."
+  ],
+  "findings": [
+    "Two smoking apparatuses in Kurgan 2: a footed bronze censer and a birch-bark-handled copper vessel holding fire-cracked stones and charred Cannabis sativa seeds",
+    "Two six-pole wooden hexapod frames designed to support small felt- or leather-covered inhalation tents over the censers",
+    "Leather flask attached to one tent frame containing uncharred cannabis seeds",
+    "Seeds of imported coriander (Coriandrum sativum) and sweet clover (Melilotus officinalis) recovered from the tomb",
+    "AMS radiocarbon wiggle-matching of Kurgan 2 larch timbers places construction at c. 300 BCE (300 +25/−28 BCE)"
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD",
+        "CBN"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cannabis sativa botanical illustration from Köhler's Medizinal-Pflanzen",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Coriander",
+      "scientific": "Coriandrum sativum",
+      "compounds": [
+        "linalool",
+        "alpha-pinene"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Coriander",
+      "image": {
+        "file": "File:Coriandrum sativum - Köhler–s Medizinal-Pflanzen-193.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Coriandrum sativum botanical illustration from Köhler's Medizinal-Pflanzen",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:PazyrykMounds 013 6483.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:PazyrykMounds_013_6483.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/PazyrykMounds_013_6483.jpg/960px-PazyrykMounds_013_6483.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Pazyryk kurgan mounds in the Altai Republic, Russia",
+      "credit": "Ludvig14",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Pazyryk-2 man, back and left arm (circa 300 BCE).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pazyryk-2_man,_back_and_left_arm_(circa_300_BCE).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pazyryk-2_man%2C_back_and_left_arm_%28circa_300_BCE%29.jpg/960px-Pazyryk-2_man%2C_back_and_left_arm_%28circa_300_BCE%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Tattooed skin of the male individual buried in Pazyryk Kurgan 2 (c. 300 BCE)",
+      "credit": "State Hermitage Museum",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Pazyryk kurgan.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pazyryk_kurgan.svg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Pazyryk_kurgan.svg/960px-Pazyryk_kurgan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Cross-section diagram of Pazyryk Kurgan 5 showing the boulder cairn and timber burial chamber",
+      "credit": "user:Schreiber",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Hermitage Museum - 2015 Dec - IMG 2127 (r26).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hermitage_Museum_-_2015_Dec_-_IMG_2127_(r26).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hermitage_Museum_-_2015_Dec_-_IMG_2127_%28r26%29.jpg/960px-Hermitage_Museum_-_2015_Dec_-_IMG_2127_%28r26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Pazyryk burial artifacts on display in Hall 26 of the State Hermitage Museum, St. Petersburg",
+      "credit": "Poudou99",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Pazyryk burials",
+      "url": "https://en.wikipedia.org/wiki/Pazyryk_burials"
+    },
+    {
+      "title": "Pazyryk culture",
+      "url": "https://en.wikipedia.org/wiki/Pazyryk_culture"
+    },
+    {
+      "title": "Entheogenic use of cannabis",
+      "url": "https://en.wikipedia.org/wiki/Entheogenic_use_of_cannabis"
+    },
+    {
+      "title": "Cannabis",
+      "url": "https://en.wikipedia.org/wiki/Cannabis"
+    },
+    {
+      "title": "Herodotus",
+      "url": "https://en.wikipedia.org/wiki/Herodotus"
+    }
+  ],
+  "references": [
+    {
+      "title": "Hajdas, Bonani, Slusarenko & Seifert 2004, 'Chronology of Pazyryk 2 and Ulandryk 4 Kurgans Based on High Resolution Radiocarbon Dating and Dendrochronology', in Impact of the Environment on the Human Migration in Eurasia",
+      "url": "https://doi.org/10.1007/1-4020-2656-0_9"
+    },
+    {
+      "title": "Merlin 2003, 'Archaeological Evidence for the Tradition of Psychoactive Plant Use in the Old World', Economic Botany 57(3): 295–323",
+      "url": "https://doi.org/10.1663/0013-0001(2003)057[0295:AEFTTO]2.0.CO;2"
+    },
+    {
+      "title": "Long, Wagner, Demske, Leipe & Tarasov 2017, 'Cannabis in Eurasia: origin of human use and Bronze Age trans-continental connections', Vegetation History and Archaeobotany 26(2): 245–258",
+      "url": "https://doi.org/10.1007/s00334-016-0579-6"
+    },
+    {
+      "title": "Ren et al. 2019, 'The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs', Science Advances 5(6)",
+      "url": "https://doi.org/10.1126/sciadv.aaw1391"
+    }
+  ]
+}

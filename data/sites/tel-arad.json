@@ -1,0 +1,140 @@
+{
+  "id": "tel-arad",
+  "name": "Tel Arad shrine",
+  "altNames": [
+    "Arad fortress shrine",
+    "Judahite shrine at Tel Arad"
+  ],
+  "country": "Israel",
+  "countryCode": "376",
+  "region": "Negev",
+  "lat": 31.2811,
+  "lon": 35.1261,
+  "locationPrecision": "exact",
+  "dateStart": -760,
+  "dateEnd": -715,
+  "dateLabel": "c. 760–715 BCE",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Gas chromatography–mass spectrometry (GC-MS) analysis of organic crusts on two Iron Age II limestone altars from the Judahite fortress shrine at Tel Arad identified burnt cannabis cannabinoids on the smaller altar and frankincense resin on the larger altar. Dating to Strata X–IX (c. 760–715 BCE), the finds represent the earliest physical evidence of psychoactive cannabis use in an ancient Judahite cultic context.",
+  "details": [
+    "The Judahite shrine inside the upper fortress at Tel Arad, located in the Beersheba–Arad Valley of the northern Negev, was excavated by Yohanan Aharoni beginning in 1962. Subsequent stratigraphic and ceramic reassessment by Ze'ev Herzog dated the active lifespan of the temple to Strata X–IX (c. 760–715 BCE), before it was deliberately dismantled and buried prior to Stratum VIII—an event often linked by scholars to the cult-centralizing reforms attributed to King Hezekiah. At the entrance to the inner sanctum (debir, or holy of holies), excavators uncovered two carved limestone cuboid altars lying on their sides, each preserving solidified dark organic material on its upper surface.",
+    "In 2020, Eran Arie, Baruch Rosen, and Dvory Namdar reported the results of organic residue analysis conducted independently at two laboratories (at the Hebrew University of Jerusalem and the Technion) using gas chromatography–mass spectrometry (GC-MS). Samples from the smaller altar (c. 40 cm high, with a 20 × 20 cm top) yielded Δ9-tetrahydrocannabinol (THC), cannabidiol (CBD), and cannabinol (CBN), together with cannabis-related terpenes and terpenoids as well as biomarkers of animal dung. Samples from the larger altar (c. 50–52 cm high, with a 30 × 30 cm top) contained characteristic frankincense triterpenes—including boswellic acid and norursatriene—mixed with animal fat indicators such as cholesterol, androstene, and testosterone.",
+    "The investigators interpreted the animal dung on the smaller altar as a low-temperature fuel matrix intended to smolder cannabis inflorescences gently and release psychoactive vapors, while the animal fat on the larger altar facilitated the evaporation of frankincense resin. Because cannabis leaves virtually no trace in conventional archaeobotanical macro-remains from Iron Age Judah, the dual-altar pairing provides rare direct evidence that mind-altering cannabis smoke accompanied imported South Arabian frankincense in sanctuary ritual. Scholars continue to debate whether the Arad shrine's practices reflect wider state-sanctioned Judahite temple worship (including Jerusalem) or localized cultic customs at a southern border fortress."
+  ],
+  "findings": [
+    "Two stratified limestone cuboid altars (Strata X–IX, c. 760–715 BCE) excavated in 1962 at the entrance to the Tel Arad shrine's inner sanctum (debir) retained charred organic crusts.",
+    "Independent GC-MS analyses at two laboratories detected THC, CBD, CBN, and terpenoids on the smaller altar (c. 40 cm tall), mixed with animal dung biomarkers.",
+    "GC-MS analysis of the larger altar (c. 50–52 cm tall) identified boswellic acid and norursatriene indicative of frankincense resin, mixed with animal fat.",
+    "Interpreted as the first direct archaeological evidence for psychoactive cannabis burning in Kingdom of Judah cultic practice and early long-distance trade in South Arabian frankincense."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD",
+        "CBN"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Botanical illustration of Cannabis sativa (male flowering and female seed-bearing stems) from Köhler's Medizinal-Pflanzen",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Frankincense",
+      "scientific": "Boswellia spp.",
+      "compounds": [
+        "Boswellic acid",
+        "Norursatriene"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Frankincense",
+      "image": {
+        "file": "File:Frankincense 2005-12-31.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Frankincense_2005-12-31.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frankincense_2005-12-31.jpg/960px-Frankincense_2005-12-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dried frankincense (Boswellia) resin tears",
+        "credit": "snotch",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Holy of Holies from the sanctuary at Arad.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Holy_of_Holies_from_the_sanctuary_at_Arad.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Holy_of_Holies_from_the_sanctuary_at_Arad.jpg/960px-Holy_of_Holies_from_the_sanctuary_at_Arad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Original Holy of Holies (debir) from the Tel Arad sanctuary with the two limestone incense altars and standing stone (maṣṣēbah), Israel Museum, Jerusalem",
+      "credit": "Yair Haklai",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Tel Arad 280321 01 Temple Dvir.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tel_Arad_280321_01_Temple_Dvir.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tel_Arad_280321_01_Temple_Dvir.jpg/960px-Tel_Arad_280321_01_Temple_Dvir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "In-situ reconstruction of the Holy of Holies inside the Tel Arad fortress shrine with replicas of the two limestone altars and standing stone",
+      "credit": "Oren Rozen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Tel Arad 280321 03 Temple.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tel_Arad_280321_03_Temple.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tel_Arad_280321_03_Temple.jpg/960px-Tel_Arad_280321_03_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Courtyard and sacrificial altar of the Judahite temple inside the upper fortress at Tel Arad, with the Holy of Holies to the left",
+      "credit": "Oren Rozen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Tel arad fortress.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Tel_arad_fortress.JPG",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tel_arad_fortress.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Aerial view of the Iron Age Judahite fortress mound at Tel Arad in the northern Negev",
+      "credit": "Wikimedia Commons (Public domain)",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Tel Arad",
+      "url": "https://en.wikipedia.org/wiki/Tel_Arad"
+    },
+    {
+      "title": "Entheogenic use of cannabis",
+      "url": "https://en.wikipedia.org/wiki/Entheogenic_use_of_cannabis"
+    },
+    {
+      "title": "Cannabis and Judaism",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_and_Judaism"
+    },
+    {
+      "title": "Cannabis",
+      "url": "https://en.wikipedia.org/wiki/Cannabis"
+    },
+    {
+      "title": "Frankincense",
+      "url": "https://en.wikipedia.org/wiki/Frankincense"
+    }
+  ],
+  "references": [
+    {
+      "title": "Arie, E., Rosen, B., & Namdar, D. (2020). Cannabis and Frankincense at the Judahite Shrine of Arad. Tel Aviv 47(1): 5–28",
+      "url": "https://doi.org/10.1080/03344355.2020.1732046"
+    },
+    {
+      "title": "Herzog, Z. (2002). The Fortress Mound at Tel Arad: An Interim Report. Tel Aviv 29(1): 3–109",
+      "url": "https://doi.org/10.1179/tav.2002.2002.1.3"
+    },
+    {
+      "title": "Herzog, Z., Aharoni, M., Rainey, A. F., & Moshkovitz, S. (1984). The Israelite Fortress at Arad. BASOR 254: 1–34",
+      "url": "https://doi.org/10.2307/1357030"
+    }
+  ]
+}

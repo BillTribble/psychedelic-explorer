@@ -1,0 +1,140 @@
+{
+  "id": "cova-des-carritx",
+  "name": "Cova des Càrritx",
+  "altNames": [
+    "Es Càrritx",
+    "Cueva des Càrritx"
+  ],
+  "country": "Spain",
+  "countryCode": "724",
+  "region": "Menorca, Balearic Islands",
+  "lat": 39.9711,
+  "lon": 3.9643,
+  "locationPrecision": "exact",
+  "dateStart": -1100,
+  "dateEnd": -800,
+  "dateLabel": "c. 1100–800 BCE",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Cova des Càrritx (Es Càrritx) is a Bronze Age collective burial and ritual cave in the Barranc d'Algendar ravine on Menorca, Spain, discovered intact in 1995 behind a collapsed rockfall. In 2023, UHPLC-HRMS toxicological analysis of dyed, sealed human hair locks from a hidden inner chamber (Chamber 5) detected the plant alkaloids ephedrine, atropine, and scopolamine. These findings represent the earliest direct chemical evidence of multi-drug plant consumption in prehistoric Europe, dating to the Late Bronze Age (c. 1100–800 BCE).",
+  "details": [
+    "Discovered intact in 1995 by speleologists Pere Arnau and Josep Márquez in the Barranc d'Algendar (Ciutadella, Menorca), Cova des Càrritx extends roughly 230 meters into the cliffside and was excavated by a team from the Autonomous University of Barcelona (ASOME—Vicente Lull, Rafael Micó, Cristina Rihuete-Herrada, and Roberto Risch, published in 1999). Its outer area (Chamber 1) served as a collective funerary space between roughly 1450/1400 and 800 cal BCE, holding the remains of around 210 individuals. Deeper inside, a small concealed compartment (Chamber 5) yielded a ritual deposit sealed around 800 cal BCE containing bronze objects, organic vessels, and ten cylindrical wooden and bovid-horn containers—some decorated with concentric circles—holding locks of human hair up to 13 cm long that had been combed, cut, and dyed red with botanical pigments such as madder (Rubia spp.).",
+    "In 2023, Elisa Guerra-Doce and colleagues analyzed strands of preserved human hair from Chamber 5 using ultra-high-performance liquid chromatography coupled with high-resolution mass spectrometry (UHPLC-HRMS). The hair sample directly tested for alkaloids had an AMS radiocarbon date of 2585 ± 40 BP (OxA-8263), calibrating primarily to the late ninth and early eighth centuries BCE, alongside earlier hair-container dates of 2935 ± 45 BP (OxA-7235) and 2820 ± 50 BP (Beta-125220). Mass spectrometry detected three plant alkaloids incorporated into the hair matrix: atropine (mean 8.9 pg/mg), scopolamine (mean 437 pg/mg), and ephedrine (mean 330 pg/mg). Because Chamber 5 remained sealed for nearly three millennia and the compounds were bound within the hair shaft—indicating repeated ingestion over months prior to cutting—external modern contamination was ruled out.",
+    "The detected alkaloids point to the combined use of a central nervous system stimulant (ephedrine) from joint pine (Ephedra fragilis) and deliriant tropane alkaloids (atropine and scopolamine) from nightshade species (Solanaceae) such as autumn mandrake (Mandragora autumnalis), white henbane (Hyoscyamus albus), or thorn apple (Datura stramonium), though atropine and scopolamine cannot distinguish among those nightshade taxa on their own and the pre-Columbian Old World status of Datura stramonium is debated botanically. Because only a small number of hair tubes were hidden in Chamber 5 compared with the roughly 210 individuals interred in Chamber 1, the authors interpret the consumption and curation of these potent, potentially toxic plants as restricted to ritual specialists or shamans during funerary ceremonies, and suggest the concentric circle motifs carved on the containers may allude to pupil dilation or altered visual states. Commentators have also noted the possibility of therapeutic administration alongside ritual use, though the specific alkaloid mixture does not closely match the dental abscesses and joint pathologies observed in the skeletal assemblage."
+  ],
+  "findings": [
+    "Collective burial cave in Menorca containing remains of roughly 210 individuals in Chamber 1 (c. 1450–800 cal BCE), sealed off by rockfall shortly after abandonment.",
+    "Concealed Chamber 5 deposit (sealed c. 800 cal BCE) yielded ten wooden and bovid-horn containers holding combed, red-dyed human hair locks.",
+    "AMS radiocarbon dates on hair locks from Chamber 5 span 2935 ± 45 BP (OxA-7235), 2820 ± 50 BP (Beta-125220), and 2585 ± 40 BP (OxA-8263, the lock chemically tested).",
+    "UHPLC-HRMS analysis (Guerra-Doce et al. 2023) quantified atropine (8.9 pg/mg), scopolamine (437 pg/mg), and ephedrine (330 pg/mg) inside the hair matrix.",
+    "Provides the earliest direct biochemical evidence of multiple psychoactive and stimulant plant consumption in prehistoric Europe."
+  ],
+  "plants": [
+    {
+      "common": "Joint pine",
+      "scientific": "Ephedra fragilis",
+      "compounds": [
+        "ephedrine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephedra_fragilis",
+      "image": {
+        "file": "File:Ephedra fragilis 3.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Ephedra_fragilis_3.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ephedra_fragilis_3.JPG/960px-Ephedra_fragilis_3.JPG",
+        "caption": "Joint pine (Ephedra fragilis), native Mediterranean source of ephedrine",
+        "credit": "User:falconaumanni",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Autumn mandrake",
+      "scientific": "Mandragora autumnalis",
+      "compounds": [
+        "atropine",
+        "scopolamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Mandragora_autumnalis",
+      "image": {
+        "file": "File:Duda.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Duda.JPG",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Duda.JPG",
+        "caption": "Mandragora autumnalis, Mediterranean nightshade containing tropane alkaloids",
+        "credit": "שומבלע",
+        "license": "CC BY-SA 2.5"
+      }
+    },
+    {
+      "common": "White henbane",
+      "scientific": "Hyoscyamus albus",
+      "compounds": [
+        "atropine",
+        "scopolamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyoscyamus_albus",
+      "image": {
+        "file": "File:Hyoscyamus albus habitus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_albus_habitus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Hyoscyamus_albus_habitus.jpg/960px-Hyoscyamus_albus_habitus.jpg",
+        "caption": "White henbane (Hyoscyamus albus), Mediterranean solanaceous source of atropine and scopolamine",
+        "credit": "Denis Barthel",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Thorn apple",
+      "scientific": "Datura stramonium",
+      "compounds": [
+        "atropine",
+        "scopolamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Datura_stramonium",
+      "image": {
+        "file": "File:Datura stramonium 2 (2005 07 07).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_2_(2005_07_07).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Datura_stramonium_2_%282005_07_07%29.jpg/960px-Datura_stramonium_2_%282005_07_07%29.jpg",
+        "caption": "Thorn apple (Datura stramonium), tropane-alkaloid-bearing nightshade listed among candidate sources",
+        "credit": "Taka",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Cova des Càrritx (Catalan Wikipedia)",
+      "url": "https://ca.wikipedia.org/wiki/Cova_des_C%C3%A0rritx"
+    },
+    {
+      "title": "Cueva des Càrritx (Spanish Wikipedia)",
+      "url": "https://es.wikipedia.org/wiki/Cueva_des_C%C3%A0rritx"
+    },
+    {
+      "title": "Talaiotic culture",
+      "url": "https://en.wikipedia.org/wiki/Talaiotic_culture"
+    },
+    {
+      "title": "Ephedra fragilis",
+      "url": "https://en.wikipedia.org/wiki/Ephedra_fragilis"
+    },
+    {
+      "title": "Mandragora autumnalis",
+      "url": "https://en.wikipedia.org/wiki/Mandragora_autumnalis"
+    },
+    {
+      "title": "Hyoscyamus albus",
+      "url": "https://en.wikipedia.org/wiki/Hyoscyamus_albus"
+    }
+  ],
+  "references": [
+    {
+      "title": "Guerra-Doce et al. 2023, Scientific Reports 13:4782 (DOI)",
+      "url": "https://doi.org/10.1038/s41598-023-31064-2"
+    },
+    {
+      "title": "Guerra-Doce et al. 2023, PubMed Central (open access full text)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10079862/"
+    }
+  ]
+}

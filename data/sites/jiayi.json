@@ -1,0 +1,60 @@
+{
+  "id": "jiayi",
+  "name": "Jiayi cemetery",
+  "altNames": ["Jiayi graveyard", "Jiayi Mudi", "加依墓地"],
+  "country": "China",
+  "countryCode": "156",
+  "region": "Turpan Basin, Xinjiang",
+  "lat": 42.9200,
+  "lon": 89.1700,
+  "locationPrecision": "approximate",
+  "dateStart": -790,
+  "dateEnd": -520,
+  "dateLabel": "c. 790–520 BCE (c. 2800–2400 BP)",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "At the Subeixi-culture Jiayi cemetery in Xinjiang's Turpan Basin, archaeologists uncovered Tomb M231, where an adult man was buried on a wooden bed beneath 13 nearly whole female Cannabis plants arranged diagonally as a shroud. Radiocarbon-dated to c. 790–520 BCE, the desiccated plants retained immature achenes and glandular trichomes, and GC-MS analysis later confirmed preserved cannabinoids (CBN, CBD, and CBL). Researchers interpret the burial as evidence of local cannabis cultivation for ritual, funerary, or medicinal—and potentially psychoactive—purposes rather than textile fiber.",
+  "details": [
+    "Discovered in 2011 and excavated during rescue fieldwork in late 2013 and early 2014 by the Xinjiang Institute of Cultural Relics and Archaeology and Academia Turfanica, Jiayi cemetery comprises roughly 240 tombs of the Iron Age Subeixi culture (c. 2800–2400 BP). In Tomb M231, radiocarbon-dated to c. 790–520 BCE, an adult male aged roughly 35 years with Western Eurasian cranial features lay supine on a wooden bed with a reed pillow beneath his head. Thirteen nearly complete female Cannabis plants (c. 49–90 cm long) were arranged diagonally across his body like a shroud, with their root ends placed beneath his pelvis and their flowering tops extending across his chest, past his chin, and along the left side of his face.",
+    "In a 2016 archaeobotanical study, Hongen Jiang, Long Wang, Mark D. Merlin, Robert C. Clarke, and colleagues showed that the plants were harvested fresh in late summer and preserved intact by the hyper-arid Turpan climate, bearing immature achenes and abundant resin-secreting glandular trichomes on the female inflorescences, with no hemp cloth or cordage present in the grave. In 2019, Meng Ren and colleagues analyzed a desiccated cannabis sample from Jiayi Tomb M231 by gas chromatography–mass spectrometry (GC-MS) as a chemical reference for their Pamir study, identifying cannabinol (CBN, the oxidative degradation product of THC), cannabidiol (CBD), and cannabicyclol (CBL).",
+    "Because the whole plants were placed fresh rather than processed for bast fiber or oilseeds, Jiang et al. (2016) interpreted the shroud as evidence of local cultivation for ritual, medicinal, or psychoactive funerary use, paralleling the roughly contemporary cannabis cache at nearby Yanghai Tombs. At the same time, Ren et al. (2019) observed that the co-occurrence of CBN and CBD in the Jiayi sample contrasts with the CBD-free, higher-THC residues burned in wooden braziers at Jirzankal, and no combustion braziers were found in Tomb M231—leaving open whether the Jiayi plants represent an unspecialized or dual-purpose population used symbolically, medicinally, or psychoactively in mortuary ritual."
+  ],
+  "findings": [
+    "Tomb M231 (c. 790–520 BCE) held an adult male (~35 years old) on a wooden bed with a reed pillow, covered diagonally by 13 nearly whole female Cannabis plants (49–90 cm long) placed like a burial shroud.",
+    "Desiccated female inflorescences retained immature achenes and abundant glandular trichomes, indicating local late-summer harvest, while no hemp textiles or ropes were present in the burial (Jiang et al. 2016).",
+    "GC-MS analysis of a Jiayi Tomb M231 sample detected preserved cannabinol (CBN, an oxidative metabolite of THC), cannabidiol (CBD), and cannabicyclol (CBL) (Ren et al. 2019).",
+    "The presence of both CBN and CBD—and the absence of smoking braziers in the tomb—contrasts with the CBD-absent, higher-THC burnt residues at Jirzankal, supporting ritual or medicinal funerary interpretation without direct evidence of inhalation."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": ["THC", "CBD", "CBN", "CBL"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis_sativa",
+      "image": {
+        "file": "File:Cannabis sativa 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cannabis_sativa_2.jpg/960px-Cannabis_sativa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering female Cannabis sativa plant",
+        "credit": "Thayne Tuason",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    { "title": "Subeshi culture", "url": "https://en.wikipedia.org/wiki/Subeshi_culture" },
+    { "title": "Entheogenic use of cannabis", "url": "https://en.wikipedia.org/wiki/Entheogenic_use_of_cannabis" },
+    { "title": "History of cannabis", "url": "https://en.wikipedia.org/wiki/History_of_cannabis" },
+    { "title": "Cannabis", "url": "https://en.wikipedia.org/wiki/Cannabis" },
+    { "title": "Turpan", "url": "https://en.wikipedia.org/wiki/Turpan" }
+  ],
+  "references": [
+    { "title": "Jiang et al. 2016, Economic Botany 70(3): 213–221", "url": "https://doi.org/10.1007/s12231-016-9351-1" },
+    { "title": "Ren et al. 2019, Science Advances 5(6): eaaw1391", "url": "https://doi.org/10.1126/sciadv.aaw1391" },
+    { "title": "Dal Martello et al. 2024, Vegetation History and Archaeobotany 33(4): 503–518", "url": "https://doi.org/10.1007/s00334-023-00966-6" },
+    { "title": "Sun et al. 2025, Journal of Archaeological Science: Reports 61: 104878", "url": "https://doi.org/10.1016/j.jasrep.2024.104878" }
+  ]
+}

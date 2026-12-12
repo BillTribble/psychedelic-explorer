@@ -1,0 +1,135 @@
+{
+  "id": "kava",
+  "name": "Kava in Vanuatu and the Pacific",
+  "altNames": [
+    "Piper methysticum",
+    "Malok (Vanuatu)",
+    "Yaqona (Fiji)",
+    "ʻAva (Samoa)",
+    "ʻAwa (Hawaiʻi)",
+    "Sakau (Pohnpei)"
+  ],
+  "country": "Vanuatu",
+  "countryCode": "548",
+  "region": "Northern Vanuatu and Oceania",
+  "lat": -15.1667,
+  "lon": 168.1667,
+  "locationPrecision": "approximate",
+  "dateStart": -1050,
+  "dateEnd": 2026,
+  "dateLabel": "c. 1050 BCE (3,000 BP) – present",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Kava (Piper methysticum) is a psychoactive Pacific crop whose sterile, clonally propagated cultivars were domesticated from wild Piper wichmannii in northern Vanuatu around 3,000 years ago. Carried across Remote Oceania by Lapita and later Polynesian and Micronesian voyagers, its water-extracted roots remain central to ritual, political, and social life in Vanuatu's nakamals and throughout the Pacific.",
+  "details": [
+    "Botanical, phytochemical, and isozyme surveys pioneered by Vincent Lebot, Joël Lévesque, Mallikarjuna Aradhya, and Richard Manshardt (1989–1992) established that Piper methysticum does not exist in the wild and consists entirely of sterile cultivars propagated from stem cuttings of the wild Melanesian pepper Piper wichmannii. Northern Vanuatu—particularly islands such as Maewo, Ambae, Pentecost, and Espiritu Santo—exhibits the greatest morphological, genetic, and kavalactone chemotypic diversity of kava anywhere in the Pacific, identifying it as the primary center of domestication.",
+    "Because soft root crops rarely survive in tropical open-air deposits, no direct macrobotanical or residue remains of kava have yet been identified in Lapita-era strata; the c. 3,000–2,500 BP horizon is inferred by aligning botanical diversity with the radiocarbon-dated Lapita settlement of Vanuatu (c. 3,000–2,500 cal BP at sites such as Teouma on Efate) and historical linguistics. John Lynch (2002) reconstructed Proto-Oceanic *kawaR ('bitter/potent root') and showed how diverse vernacular names in northern Vanuatu reflect deep local antiquity, whereas earlier anthropological distributional studies (e.g., Ron Brunton 1989) explored western Melanesian origins before genetic data resolved the Vanuatu center. The earliest European written accounts date to Dutch navigators Willem Schouten and Jacob Le Maire in northern Tonga and Futuna (1616) and Captain James Cook and naturalist Georg Forster in Vanuatu and Tonga (1774), with Forster formally naming Piper methysticum.",
+    "Traditional preparation uses fresh or dried roots ground, pounded, or chewed and cold-infused in water or coconut milk before straining through plant fibers into a communal bowl. Six major kavalactones—kavain, dihydrokavain, methysticin, dihydromethysticin, yangonin, and desmethoxyyangonin—account for roughly 96% of the root's pharmacological activity, acting on GABAA receptors, voltage-gated sodium and calcium channels, monoamine uptake, and MAO-B to produce calm, muscle relaxation, and mild oral anesthesia without significant cognitive impairment or physical addiction. In Vanuatu's village nakamals (traditional meeting houses) and across Fiji, Samoa, Tonga, and Micronesia, ceremonial kava drinking mediates ancestral communication, diplomacy, dispute settlement, and community solidarity."
+  ],
+  "findings": [
+    "Isozyme and kavalactone chemotype mapping (Lebot et al. 1989, 1991) links all sterile Piper methysticum cultivars to wild Piper wichmannii, with peak diversity in northern Vanuatu.",
+    "Historical-linguistic reconstruction (Lynch 2002) traces Proto-Polynesian *kava to Proto-Oceanic *kawaR ('bitter/potent root'), consistent with domestication in northern Vanuatu c. 3,000–2,500 BP during the Lapita expansion.",
+    "No direct archaeological macrobotanical remains or vessel residues of kava have been recovered from Lapita sites; prehistoric chronology relies on botanical, genetic, linguistic, and settlement evidence.",
+    "Earliest European ethnographic documentation occurs in 1616 CE (Le Maire and Schouten in Tonga/Futuna) and 1774 CE in Vanuatu (Cook and Georg Forster).",
+    "Six kavalactones concentrated in the lateral and crown roots drive the beverage's anxiolytic, muscle-relaxant, and mildly sedative psychoactive effects."
+  ],
+  "plants": [
+    {
+      "common": "Kava",
+      "scientific": "Piper methysticum",
+      "compounds": [
+        "Kavain",
+        "Dihydrokavain",
+        "Methysticin",
+        "Dihydromethysticin",
+        "Yangonin",
+        "Desmethoxyyangonin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Kava",
+      "image": {
+        "file": "File:Starr 070515-7054 Piper methysticum.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_070515-7054_Piper_methysticum.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Starr_070515-7054_Piper_methysticum.jpg/960px-Starr_070515-7054_Piper_methysticum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kava (Piper methysticum) foliage, Hoomaluhia Botanical Garden, Oahu",
+        "credit": "Forest & Kim Starr",
+        "license": "CC BY 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Stone ground kava.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stone_ground_kava.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Stone_ground_kava.jpg/960px-Stone_ground_kava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Traditional hand-grinding of fresh kava root on a sharpened stone in Pentecost Island, Vanuatu",
+      "credit": "mike hawkins",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Lighting the Nakamal Lamp (Imagicity 291).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lighting_the_Nakamal_Lamp_(Imagicity_291).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Lighting_the_Nakamal_Lamp_%28Imagicity_291%29.jpg/960px-Lighting_the_Nakamal_Lamp_%28Imagicity_291%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Lighting a kerosene lamp at a nakamal, the traditional Vanuatu meeting place where kava is prepared and drunk",
+      "credit": "Graham Crumb",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Kava Bowl LACMA M.2008.66.41.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kava_Bowl_LACMA_M.2008.66.41.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Kava_Bowl_LACMA_M.2008.66.41.jpg/960px-Kava_Bowl_LACMA_M.2008.66.41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Carved wooden kava bowl (tanoa yaqona) from Fiji, c. 1900 (Los Angeles County Museum of Art)",
+      "credit": "Los Angeles County Museum of Art",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Kava bowl and cup - Samoa 1900 - AJ Tattersall.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kava_bowl_and_cup_-_Samoa_1900_-_AJ_Tattersall.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Kava_bowl_and_cup_-_Samoa_1900_-_AJ_Tattersall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Samoan tanoa kava bowl and coconut-shell cup, photographed c. 1900",
+      "credit": "Alfred John Tattersall (1861–1951)",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Kava",
+      "url": "https://en.wikipedia.org/wiki/Kava"
+    },
+    {
+      "title": "Nakamal",
+      "url": "https://en.wikipedia.org/wiki/Nakamal"
+    },
+    {
+      "title": "Kava culture",
+      "url": "https://en.wikipedia.org/wiki/Kava_culture"
+    },
+    {
+      "title": "Lapita culture",
+      "url": "https://en.wikipedia.org/wiki/Lapita_culture"
+    },
+    {
+      "title": "Vanuatu",
+      "url": "https://en.wikipedia.org/wiki/Vanuatu"
+    }
+  ],
+  "references": [
+    {
+      "title": "Lebot, Merlin & Lindstrom 1992, Kava: The Pacific Drug (Yale University Press)",
+      "url": "https://doi.org/10.2307/j.ctt211qwxb"
+    },
+    {
+      "title": "Lynch 2002, Potent Roots and the Origin of Kava, Oceanic Linguistics 41(2): 493–513",
+      "url": "https://doi.org/10.1353/ol.2002.0010"
+    },
+    {
+      "title": "Lebot, Aradhya & Manshardt 1991, Geographic Survey of Genetic Variation in Kava, Pacific Science 45(2): 169–185",
+      "url": "https://hdl.handle.net/10125/518"
+    },
+    {
+      "title": "Singh 1992, Kava: an overview, Journal of Ethnopharmacology 37(1): 13–45",
+      "url": "https://doi.org/10.1016/0378-8741(92)90003-a"
+    }
+  ]
+}

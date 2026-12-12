@@ -1,0 +1,133 @@
+{
+  "id": "cueva-murcielagos",
+  "name": "Cueva de los Murciélagos (Albuñol)",
+  "altNames": [
+    "Cave of the Bats (Albuñol)",
+    "Cueva de los Murciélagos de Albuñol"
+  ],
+  "country": "Spain",
+  "countryCode": "724",
+  "region": "Granada, Andalusia",
+  "lat": 36.8072,
+  "lon": -3.1870,
+  "locationPrecision": "exact",
+  "dateStart": -5200,
+  "dateEnd": -4200,
+  "dateLabel": "c. 5200–4200 BCE",
+  "category": "burial",
+  "evidence": "moderate",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Cueva de los Murciélagos near Albuñol (Granada, southern Spain) is a karst burial cave whose dry microclimate preserved desiccated human remains alongside woven esparto-grass baskets, sandals, and plant offerings. During 19th-century mining and subsequent investigation by Manuel de Góngora y Martínez (1868), small esparto bags containing dried opium poppy (Papaver somniferum) capsules and locks of human hair were recovered with collective burials. Direct AMS radiocarbon dating of the cave's perishable artifacts places its Mesolithic basketry back to c. 7500 cal BCE and its Neolithic burial and footwear assemblage to c. 5200–4200 cal BCE.",
+  "details": [
+    "In 1857, miners extracting galena and guano in the Barranco de las Angosturas near Albuñol broke into a deep cave chamber containing up to 68 partially mummified human burials, some arranged in a semicircle around a central individual wearing a gold diadem. Historian and archaeologist Manuel de Góngora y Martínez visited the disturbed site, interviewed the miners, and rescued surviving grave goods, publishing his findings in Antigüedades prehistóricas de Andalucía (1868). Among the artifacts transferred to the Museo Arqueológico Nacional (MAN) in Madrid were small woven esparto-grass (Stipa tenacissima) pouches and baskets containing locks of human hair alongside dried seed capsules and seeds of opium poppy (Papaver somniferum), later cataloged archaeobotanically by Emil Neuweiler (1935).",
+    "Because of the gold diadem and metal-age analogies, 19th- and early 20th-century scholars long assigned the burials to the Chalcolithic or Bronze Age (c. 2500 BCE). Direct radiocarbon dating later pushed the assemblage far earlier: Carmen Cacho Quesada et al. (1996) dated a coiled esparto basket fragment (CSIC-1132) to 5861 ± 48 BP, and in 2023 Francisco Martínez-Sevilla et al. published 14 AMS radiocarbon dates across 76 perishable objects in Science Advances. Their Bayesian chronology revealed two main prehistoric phases: Mesolithic hunter-gatherer basketry dated to c. 7500–7100 cal BCE, and a Neolithic burial, sandal, and wooden-tool assemblage spanning c. 5200–4200 cal BCE.",
+    "Prehistorians such as Elisa Guerra-Doce and Mark D. Merlin have interpreted the deliberate enclosure of whole opium poppy capsules with locks of hair in funerary baskets as a ritual viaticum—symbolic or pharmacological provisions associated with sleep, death, pain relief, or altered consciousness—though medicinal or oilseed uses are also plausible. Caution remains warranted regarding exact intra-site provenance because the 1857 mining disturbance destroyed primary stratigraphy, the poppy capsules themselves have not undergone direct AMS dating or alkaloid testing, and modern sediment sampling of remaining late Neolithic layers (Peralta-Gómez et al. 2025) did not recover new Papaver remains. The site should also be distinguished from the homonymous Cueva de los Murciélagos in Zuheros (Córdoba), which separately yielded Early Neolithic Papaver somniferum seeds."
+  ],
+  "findings": [
+    "Collective burial context of up to 68 desiccated individuals accompanied by esparto-grass (Stipa tenacissima) baskets, sandals, wooden tools, and a gold diadem, documented by Manuel de Góngora y Martínez (1868).",
+    "Dried opium poppy (Papaver somniferum) capsules and seeds recovered inside small esparto-grass bags alongside locks of human hair, conserved at the Museo Arqueológico Nacional (Madrid).",
+    "Early botanical identification of the Albuñol opium poppy remains by Emil Neuweiler (1935), cited as one of the oldest physical records of P. somniferum in western Europe.",
+    "AMS radiocarbon redating of 76 perishable artifacts (Martínez-Sevilla et al. 2023) separated Mesolithic basketry (c. 7500–7100 cal BCE) from the Neolithic burial and footwear assemblage (c. 5200–4200 cal BCE), expanding on Cacho et al. (1996) (CSIC-1132: 5861 ± 48 BP).",
+    "Interpreted as a ritual funerary viaticum or medicinal grave offering, though the 19th-century mining disturbance precludes direct stratigraphic association and the capsules themselves await direct AMS dating."
+  ],
+  "plants": [
+    {
+      "common": "Opium poppy",
+      "scientific": "Papaver somniferum",
+      "compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine",
+        "Papaverine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+      "image": {
+        "file": "File:Papaver somniferum flowers.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Opium poppy (Papaver somniferum) flowers and developing seed capsule",
+        "credit": "tanja niggendijker from apeldoorn, the netherlands",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Cestillos de esparto (29319999262).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cestillos_de_esparto_(29319999262).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cestillos_de_esparto_%2829319999262%29.jpg/960px-Cestillos_de_esparto_%2829319999262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Small woven esparto-grass baskets (cestillos) from Cueva de los Murciélagos (Albuñol), Museo Arqueológico Nacional, Madrid",
+      "credit": "Ángel M. Felicísimo from Mérida, España",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Cestos procedentes de la Cueva de los Murciélagos, Albuñol. Museo Arqueológico Nacional de España.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cestos_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos,_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Cestos_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos%2C_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg/960px-Cestos_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos%2C_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Woven esparto-grass baskets (inv. 579–582, 585) recovered from Cueva de los Murciélagos (Albuñol), Museo Arqueológico Nacional, Madrid",
+      "credit": "Dorieo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Sandalias procedentes de la Cueva de los Murciélagos, Albuñol. Museo Arqueológico Nacional de España.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sandalias_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos,_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sandalias_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos%2C_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg/960px-Sandalias_procedentes_de_la_Cueva_de_los_Murci%C3%A9lagos%2C_Albu%C3%B1ol._Museo_Arqueol%C3%B3gico_Nacional_de_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Esparto-grass sandals (inv. 595–596) from the Neolithic burial assemblage at Cueva de los Murciélagos (Albuñol), Museo Arqueológico Nacional, Madrid",
+      "credit": "Dorieo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Vista General de la Entrada Cueva de los Murciélagos de Albuñol.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vista_General_de_la_Entrada_Cueva_de_los_Murci%C3%A9lagos_de_Albu%C3%B1ol.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Vista_General_de_la_Entrada_Cueva_de_los_Murci%C3%A9lagos_de_Albu%C3%B1ol.jpg/960px-Vista_General_de_la_Entrada_Cueva_de_los_Murci%C3%A9lagos_de_Albu%C3%B1ol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Entrance of Cueva de los Murciélagos in the Barranco de las Angosturas, Albuñol, Granada",
+      "credit": "Loscast",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Albuñol (English Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Albu%C3%B1ol"
+    },
+    {
+      "title": "Albuñol (Spanish Wikipedia, Cueva de los Murciélagos)",
+      "url": "https://es.wikipedia.org/wiki/Albu%C3%B1ol"
+    },
+    {
+      "title": "Esparto",
+      "url": "https://en.wikipedia.org/wiki/Esparto"
+    },
+    {
+      "title": "Papaver somniferum",
+      "url": "https://en.wikipedia.org/wiki/Papaver_somniferum"
+    },
+    {
+      "title": "Opium",
+      "url": "https://en.wikipedia.org/wiki/Opium"
+    },
+    {
+      "title": "Neolithic Europe",
+      "url": "https://en.wikipedia.org/wiki/Neolithic_Europe"
+    }
+  ],
+  "references": [
+    {
+      "title": "Martínez-Sevilla et al. 2023, Science Advances 9(39) — Earliest basketry in southern Europe (Cueva de los Murciélagos, Albuñol)",
+      "url": "https://doi.org/10.1126/sciadv.adi3055"
+    },
+    {
+      "title": "Salavert et al. 2020, Scientific Reports 10 — Direct dating reveals the early history of opium poppy in western Europe",
+      "url": "https://doi.org/10.1038/s41598-020-76924-3"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3) — The Origins of Inebriation in Prehistoric Eurasia",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    },
+    {
+      "title": "Peralta-Gómez, Peña-Chocarro & Martínez-Sevilla 2025, Munibe Monographs — Carpological remains from Cueva de los Murciélagos de Albuñol",
+      "url": "https://doi.org/10.21630/mmaas.2025.3.30"
+    }
+  ]
+}

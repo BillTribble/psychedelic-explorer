@@ -1,0 +1,126 @@
+{
+  "id": "iboga",
+  "name": "Iboga and Bwiti",
+  "altNames": [
+    "Bwiti iboga tradition",
+    "Eboga",
+    "Tabernanthe iboga ritual complex"
+  ],
+  "country": "Gabon",
+  "countryCode": "266",
+  "region": "Ngounié / Ogooué River basin (Mimongo)",
+  "lat": -1.6195,
+  "lon": 11.6068,
+  "locationPrecision": "approximate",
+  "dateStart": 1861,
+  "dateEnd": 2026,
+  "dateLabel": "1861 CE–present (pre-colonial roots)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Bwiti is an initiatory and healing spiritual tradition of central-southern and northern Gabon centered on the ritual consumption of Tabernanthe iboga root bark, which contains the psychoactive indole alkaloid ibogaine. First documented in European written sources in 1861–1862, the practice originated among forest-dwelling groups such as the Mitsogho, Apindji, and Punu before spreading widely and being syncretized by the Fang.",
+  "details": [
+    "Ethnographic research—most extensively by anthropologist James W. Fernandez (1982; Fernandez and Fernandez, 2001)—traces the ritual use of Tabernanthe iboga (locally called iboga or eboga) to central-southern Gabonese forest peoples, particularly the Mitsogho, Apindji, Sango, and Punu of the Ngounié and Ogooué basins, with local oral histories often attributing the earliest discovery of the root's effects to forest hunter-gatherer groups (Babongo). During the late 19th and early 20th centuries, the tradition diffused northward and was adopted by the Fang, giving rise to syncretic forms of Bwiti that integrate ancestor veneration, animism, and Christian elements; Bwiti is recognized as one of the official religions of Gabon.",
+    "Archival research by Giorgio Samorini (2024, 2025) and ethnobotanical reviews by Harrison G. Pope Jr. (1969) identify the earliest known European written reference to Bwiti in 1861 and to iboga in 1862, when French naval surgeon Marie-Théophile Griffon du Bellay documented the plant's stimulant and ritual uses in Gabon and brought specimens to Europe. French botanist Henri Ernest Baillon formally described Tabernanthe iboga in 1889, and the principal alkaloid ibogaine was isolated in 1901 (reviewed by Alper, 2001), alongside related monoterpene indole alkaloids including ibogamine, tabernanthine, and voacangine. Confirmed pre-colonial archaeological evidence remains absent: archaeologist Richard Oslisly reported possible T. iboga charcoal identified by anthracologist Hugues Doutrelepont at the Okanda-6 site in the Lopé region (c. 3,000–2,000 BP), but Doutrelepont died before formal results could be published (Samorini, 2025).",
+    "In Bwiti initiation rites, initiates ingest large quantities of scraped or powdered T. iboga root bark inside a communal ceremonial house under the supervision of ritual specialists, accompanied by all-night music and vigil. High doses induce prolonged dreamlike, visionary, and dissociative experiences interpreted within the tradition as contact with ancestors and spiritual rebirth into the community, whereas low doses are traditionally chewed as a stimulant to stave off fatigue and hunger."
+  ],
+  "findings": [
+    "Earliest surviving European written records mention Bwiti in 1861 and Tabernanthe iboga in 1862, following expeditions in Gabon by Marie-Théophile Griffon du Bellay and Paul Du Chaillu.",
+    "Formal botanical description of Tabernanthe iboga published by Henri Baillon in 1889 from Gabonese material; ibogaine isolated in 1901 and subsequently studied for its complex neuropharmacology (Alper, 2001).",
+    "Ethnographic fieldwork among the Mitsogho, Apindji, Punu, and Fang documents high-dose iboga root-bark ingestion in Bwiti initiation ceremonies and low-dose stimulant use (Pope, 1969; Fernandez and Fernandez, 2001).",
+    "Ritual material culture from the Ngounié and Ogooué regions includes carved figurative temple posts, association masks, reliquary guardian figures, and communal ceremonial houses.",
+    "Pre-colonial antiquity rests on oral tradition rather than published archaeological data; an unpublished anthracological identification of possible T. iboga wood at Okanda-6 (Lopé, c. 3,000–2,000 BP) remains unconfirmed in peer-reviewed literature (Samorini, 2025)."
+  ],
+  "plants": [
+    {
+      "common": "Iboga",
+      "scientific": "Tabernanthe iboga",
+      "compounds": [
+        "Ibogaine",
+        "Ibogamine",
+        "Tabernanthine",
+        "Voacangine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Tabernanthe_iboga",
+      "image": {
+        "file": "File:Tabernanthe iboga MS 4098.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tabernanthe_iboga_MS_4098.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tabernanthe_iboga_MS_4098.jpg/960px-Tabernanthe_iboga_MS_4098.jpg",
+        "caption": "Tabernanthe iboga shrub (Apocynaceae), Limbe Botanical Garden, Cameroon",
+        "credit": "Marco Schmidt",
+        "license": "CC BY-SA 2.5"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Mimongo-case-bwiti.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mimongo-case-bwiti.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Mimongo-case-bwiti.jpg",
+      "caption": "Bwiti ceremonial house (case bwiti) in Mimongo, Ngounié Province, Gabon",
+      "credit": "Vincent.vaquin",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Post, Tsogo or Sango peoples, Gabon, Early to mid-20th century, Wood, pigment, cloth (2923624102).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Post,_Tsogo_or_Sango_peoples,_Gabon,_Early_to_mid-20th_century,_Wood,_pigment,_cloth_(2923624102).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Post%2C_Tsogo_or_Sango_peoples%2C_Gabon%2C_Early_to_mid-20th_century%2C_Wood%2C_pigment%2C_cloth_%282923624102%29.jpg",
+      "caption": "Carved figurative temple post from a Bwiti ceremonial house, Tsogo or Sango peoples, Gabon (early to mid-20th century, National Museum of African Art)",
+      "credit": "Cliff",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Mask for Bwiti association, Ndzebi or Sango peoples, Bend of the Ogowe River, Gabon, 1800s to early 1900s, wood, plant fiber, cotton string - Fowler Museum - University of California, Los Angeles - DSC02482.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mask_for_Bwiti_association,_Ndzebi_or_Sango_peoples,_Bend_of_the_Ogowe_River,_Gabon,_1800s_to_early_1900s,_wood,_plant_fiber,_cotton_string_-_Fowler_Museum_-_University_of_California,_Los_Angeles_-_DSC02482.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Mask_for_Bwiti_association%2C_Ndzebi_or_Sango_peoples%2C_Bend_of_the_Ogowe_River%2C_Gabon%2C_1800s_to_early_1900s%2C_wood%2C_plant_fiber%2C_cotton_string_-_Fowler_Museum_-_University_of_California%2C_Los_Angeles_-_DSC02482.jpg/960px-thumbnail.jpg",
+      "caption": "Mask for the Bwiti association, Ndzebi or Sango peoples, Ogooué River bend, Gabon (19th to early 20th century, Fowler Museum at UCLA)",
+      "credit": "Daderot",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Tabernanthe iboga bark pieces.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tabernanthe_iboga_bark_pieces.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Tabernanthe_iboga_bark_pieces.jpg/960px-Tabernanthe_iboga_bark_pieces.jpg",
+      "caption": "Dried root bark pieces of Tabernanthe iboga prepared for consumption",
+      "credit": "Kim Gjerstad",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Bwiti",
+      "url": "https://en.wikipedia.org/wiki/Bwiti"
+    },
+    {
+      "title": "Tabernanthe iboga",
+      "url": "https://en.wikipedia.org/wiki/Tabernanthe_iboga"
+    },
+    {
+      "title": "Ibogaine",
+      "url": "https://en.wikipedia.org/wiki/Ibogaine"
+    },
+    {
+      "title": "Fang people",
+      "url": "https://en.wikipedia.org/wiki/Fang_people"
+    },
+    {
+      "title": "Mimongo",
+      "url": "https://en.wikipedia.org/wiki/Mimongo"
+    }
+  ],
+  "references": [
+    {
+      "title": "Fernandez & Fernandez 2001, The Alkaloids: Chemistry and Biology 56: 235–247",
+      "url": "https://doi.org/10.1016/S0099-9598(01)56017-4"
+    },
+    {
+      "title": "Pope 1969, Economic Botany 23(2): 174–184",
+      "url": "https://doi.org/10.1007/BF02860623"
+    },
+    {
+      "title": "Alper 2001, The Alkaloids: Chemistry and Biology 56: 1–38",
+      "url": "https://doi.org/10.1016/S0099-9598(01)56005-8"
+    }
+  ]
+}

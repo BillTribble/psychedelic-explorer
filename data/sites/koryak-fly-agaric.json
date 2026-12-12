@@ -1,0 +1,135 @@
+{
+  "id": "koryak-fly-agaric",
+  "name": "Koryak fly-agaric use (Kamchatka)",
+  "altNames": [
+    "Kamchatka fly-agaric tradition",
+    "Wapaq use among the Koryak"
+  ],
+  "country": "Russia",
+  "countryCode": "643",
+  "region": "Kamchatka Krai (Koryakia)",
+  "lat": 59.0833,
+  "lon": 159.9333,
+  "locationPrecision": "approximate",
+  "dateStart": 1730,
+  "dateEnd": 1908,
+  "dateLabel": "1730–1908 CE (ethnographic record)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Indigenous Koryak peoples of northern Kamchatka used dried fly-agaric mushrooms (Amanita muscaria, known in Koryak as wapaq) for visionary, shamanic, and social intoxication. Documented by European and Russian observers from 1730 through early twentieth-century fieldwork, the tradition is especially noted for its mythological personification of mushroom spirits and the recycling of psychoactive metabolites through urine.",
+  "details": [
+    "The earliest published European account of fly-agaric use among the Koryak appeared in 1730 in Philip Johan von Strahlenberg's Das Nord- und östliche Theil von Europa und Asia, compiled after his years as a Swedish prisoner of war in Siberia. (Earlier seventeenth-century Siberian memoirs, such as Adam Kamieński-Dłużyk's c. 1672 account published in 1874, described western Siberian Ob-Ugric peoples rather than Kamchatka Koryaks.) Detailed firsthand observations from Kamchatka followed during the Second Kamchatka Expedition by Russian explorer-naturalist Stepan Krasheninnikov (fieldwork 1737–1741; Opisanie zemli Kamchatki, 1755) and German naturalist Georg Wilhelm Steller (fieldwork 1740–1744; Beschreibung von dem Lande Kamtschatka, 1774).",
+    "According to Krasheninnikov, Steller, and later ethnographers, Koryaks sun- or hearth-dried Amanita muscaria caps before ingestion, rolling dried pieces to swallow whole or steeping them in an infusion made with fireweed (Epilobium angustifolium). Drying partially converts ibotenic acid into the more potent, less emetic GABA_A agonist muscimol, which is excreted active in human urine. Because A. muscaria was scarce in northern tundra zones and traded for furs, Strahlenberg, Krasheninnikov, and Steller all recorded that consumers collected and drank the urine of intoxicated individuals to extend or share its effects; Steller also reported Koryaks waiting for fly-agaric-intoxicated reindeer to sober up before slaughter to avoid secondary intoxication from the meat.",
+    "Systematic ethnographic fieldwork by Waldemar Jochelson during the Jesup North Pacific Expedition (1900–1901; The Koryak, 1905–1908) documented the cosmology of wapaq, including myths in which the supreme deity Vahiyinin spat upon the earth so culture hero Big Raven (Quikinn'aqu) could gain strength from the mushroom to return a stranded whale to the sea. Users described visions guided by small anthropomorphic mushroom spirits, employing the fungus for divination, healing, and endurance before traditional consumption declined sharply in the twentieth century. While later ethnomycologists such as R. Gordon Wasson drew heavily on Koryak ethnography in broader theories—such as identifying Vedic Soma with A. muscaria—that remain contested, and archaeological evidence for prehistoric fly-agaric use in Kamchatka is lacking due to fungal perishability, the historic Koryak ethnographic practice itself is solidly established."
+  ],
+  "findings": [
+    "Philip Johan von Strahlenberg (1730) published the earliest Western account naming the Koryak as users of dried fly-agaric (mukhomor) and describing the consumption of intoxicated users' urine.",
+    "Stepan Krasheninnikov (1755) documented Koryak preparation methods—swallowing rolled dried caps or steeping them in fireweed (Epilobium angustifolium) wort—and tiered dosing.",
+    "Georg Wilhelm Steller (1774) corroborated urine-recycling practices in Kamchatka and observed reindeer foraging on A. muscaria, noting Koryaks avoided eating meat from intoxicated animals until the effects wore off.",
+    "Waldemar Jochelson (1905–1908) recorded Koryak terminology (wapaq), anthropomorphic mushroom-spirit beliefs, and the Big Raven / Vahiyinin origin myth during the 1900–1901 Jesup North Pacific Expedition.",
+    "Pharmacological studies confirm that drying Amanita muscaria decarboxylates ibotenic acid to muscimol, which passes into urine largely unmetabolized and accounts for the potency of recycled urine."
+  ],
+  "plants": [
+    {
+      "common": "Fly agaric",
+      "scientific": "Amanita muscaria",
+      "compounds": [
+        "Muscimol",
+        "Ibotenic acid"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+      "image": {
+        "file": "File:Amanita muscaria Aberystwyth 2023.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amanita_muscaria_Aberystwyth_2023.jpg/960px-Amanita_muscaria_Aberystwyth_2023.jpg",
+        "caption": "Amanita muscaria fruiting bodies at various growth stages",
+        "credit": "Kieran Roy Powell",
+        "license": "CC BY 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Koryak shaman woman.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Koryak_shaman_woman.jpeg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Koryak_shaman_woman.jpeg",
+      "caption": "Koryak shaman woman photographed by Waldemar Jochelson during the Jesup North Pacific Expedition (1900–1901)",
+      "credit": "Vladimir Jochelson",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Koryak drum.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Koryak_drum.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Koryak_drum.jpg/960px-Koryak_drum.jpg",
+      "caption": "Koryak shaman's drum with drumstick",
+      "credit": "Rudolf Weber",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Map of Kamchatka 1755.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Map_of_Kamchatka_1755.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Map_of_Kamchatka_1755.jpg/960px-Map_of_Kamchatka_1755.jpg",
+      "caption": "Map of Kamchatka from Stepan Krasheninnikov's Opisanie zemli Kamchatki (1755)",
+      "credit": "С. П. Крашенинников",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Koryak ceremony of starting the New Fire.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Koryak_ceremony_of_starting_the_New_Fire.jpeg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Koryak_ceremony_of_starting_the_New_Fire.jpeg",
+      "caption": "Koryak men at the ceremony of starting the New Fire",
+      "credit": "Rudolf Weber",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Koryaks",
+      "url": "https://en.wikipedia.org/wiki/Koryaks"
+    },
+    {
+      "title": "Amanita muscaria",
+      "url": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+    },
+    {
+      "title": "Kamchatka Peninsula",
+      "url": "https://en.wikipedia.org/wiki/Kamchatka_Peninsula"
+    },
+    {
+      "title": "Stepan Krasheninnikov",
+      "url": "https://en.wikipedia.org/wiki/Stepan_Krasheninnikov"
+    },
+    {
+      "title": "Georg Wilhelm Steller",
+      "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Steller"
+    },
+    {
+      "title": "Waldemar Jochelson",
+      "url": "https://en.wikipedia.org/wiki/Waldemar_Jochelson"
+    },
+    {
+      "title": "Philip Johan von Strahlenberg",
+      "url": "https://en.wikipedia.org/wiki/Philip_Johan_von_Strahlenberg"
+    }
+  ],
+  "references": [
+    {
+      "title": "Jochelson, W. (1905–1908). The Koryak. Memoirs of the American Museum of Natural History, Vol. 10 (Jesup North Pacific Expedition, Vol. 6)",
+      "url": "https://hdl.handle.net/2246/27"
+    },
+    {
+      "title": "Saar, M. (1991). Ethnomycological data from Siberia and North-East Asia on the effect of Amanita muscaria. Journal of Ethnopharmacology 31(2): 157–173",
+      "url": "https://doi.org/10.1016/0378-8741(91)90002-U"
+    },
+    {
+      "title": "Nyberg, H. (1992). Religious use of hallucinogenic fungi: A comparison between Siberian and Mesoamerican cultures. Karstenia 32(2): 71–80",
+      "url": "https://karstenia.fi/religious-use-of-hallucinogenic-fungi-a-comparison-between-siberian-and-mesoamerican-cultures/"
+    },
+    {
+      "title": "Michelot, D. & Melendez-Howell, L. M. (2003). Amanita muscaria: chemistry, biology, toxicology, and ethnomycology. Mycological Research 107(2): 131–146",
+      "url": "https://doi.org/10.1017/S0953756203007305"
+    }
+  ]
+}

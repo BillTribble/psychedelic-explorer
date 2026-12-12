@@ -1,0 +1,116 @@
+{
+  "id": "moche",
+  "name": "Moche San Pedro iconography",
+  "altNames": ["Huacas de Moche", "Huaca de la Luna", "Mochica"],
+  "country": "Peru",
+  "countryCode": "604",
+  "region": "Moche Valley, La Libertad",
+  "lat": -8.135,
+  "lon": -78.9914,
+  "locationPrecision": "approximate",
+  "dateStart": 100,
+  "dateEnd": 800,
+  "dateLabel": "c. 100–800 CE",
+  "category": "artifact",
+  "evidence": "moderate",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Moche ceramics from northern coastal Peru depict ribbed columnar cacti and hooded female ritual specialists holding sliced cactus stems widely interpreted as the mescaline-containing San Pedro cactus (Echinopsis pachanoi). Excavated examples from residential and funerary contexts near Huaca de la Luna, alongside museum vessels in the Museo Larco and The Metropolitan Museum of Art, are linked through ethnoarchaeological comparison to northern Peruvian curandero healing traditions. Because direct chemical residues of mescaline have not been recovered from Moche contexts, the evidence rests on iconographic and ethnographic inference.",
+  "details": [
+    "Flourishing along the desert river valleys of northern Peru from roughly 100 to 800 CE (with Bayesian modeling of reliable radiocarbon dates by Michele L. Koons and Bridget A. Alex placing the broader Moche horizon at cal. 200–900 CE and occupation at the Southern Moche capital of Huacas de Moche into cal. 850–900 CE), Moche artisans produced naturalistic stirrup-spout vessels portraying ritual flora and healing figures. During August 2001 excavations in the urban residential sector at the foot of Huaca de la Luna, archaeologist Santiago Uceda recovered Moche III–IV sculptural ceramics from funerary contexts (including Tombs 7 and 10) depicting hooded women with ritual paraphernalia, complementing similar vessels preserved in the Museo Larco in Lima and Early-to-Middle Moche cactus-shaped bottles at The Metropolitan Museum of Art.",
+    "Pioneering ethnoarchaeological studies by Marlene Dobkin de Ríos (1977) and Douglas Sharon and Christopher B. Donnan (1977) identified the multi-ribbed columnar cacti and star-shaped stem sections on Moche pottery as the psychoactive San Pedro cactus (Echinopsis pachanoi, formerly Trichocereus pachanoi). Subsequent analysis by Bonnie Glass-Coffin, Douglas Sharon, and Santiago Uceda (2004) interpreted hooded female figures—sometimes carrying rattle boxes (cajas), children, or owl-like traits alongside a San Pedro slice—as ancient curanderas (healers and midwives), suggesting long-term continuity between pre-Hispanic north-coastal curing rituals and contemporary Andean mesa practices. Other Moche vessels pair cactus motifs with coastal hills and Scutalus land snails, symbolizing ecological ties between the arid coast and the Andean foothills where San Pedro grows.",
+    "Although the presence of San Pedro imagery in Moche art is broadly accepted in Andean archaeology, scholars note important methodological limits. No direct chemical or archaeobotanical traces of mescaline have been confirmed inside Moche vessels or human remains, and stylistic abstraction can leave room for botanical overlap with other native Peruvian columnar cacti. Art historian Sarahh Scher (2021) and archaeologist Jeffrey Quilter have also cautioned against projecting modern curandero ethnography uncritically onto ancient Moche imagery, emphasizing instead how these 'achumera' motifs encode gendered status, social hierarchy, and state ritual—distinct from other debated Moche plant symbols such as the comma-shaped ulluchu fruit seen in sacrifice scenes."
+  ],
+  "findings": [
+    "Moche I–IV stirrup-spout ceramic vessels sculpted in columnar cactus form or painted with ribbed cactus motifs (e.g., Met Museum 64.228.13, 1st century BCE–2nd century CE, and 65.266.88, 3rd–5th century CE).",
+    "Moche III–IV sculptural vessels depicting hooded female healers (curanderas / achumeras) holding sliced stems interpreted as San Pedro cactus (Echinopsis pachanoi), including comparative pieces in the Museo Larco and related burials excavated by Santiago Uceda in 2001 at Huaca de la Luna.",
+    "Iconographic pairing of columnar cacti with coastal hill settings, owl attributes, and Scutalus land snails interpreted by ethnoarchaeologists as shamanic transformation and highland–coastal ritual exchange.",
+    "Bayesian radiocarbon chronology (Koons & Alex 2014) anchoring the Moche horizon to cal. 200–900 CE and Huacas de Moche occupation through cal. 850–900 CE; no direct mescaline residue analysis has yet been confirmed from Moche artifacts."
+  ],
+  "plants": [
+    {
+      "common": "San Pedro cactus",
+      "scientific": "Echinopsis pachanoi",
+      "compounds": ["Mescaline"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi",
+      "image": {
+        "file": "File:Starr 070320-5799 Echinopsis pachanoi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_070320-5799_Echinopsis_pachanoi.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Starr_070320-5799_Echinopsis_pachanoi.jpg/960px-Starr_070320-5799_Echinopsis_pachanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Columnar San Pedro cactus (Echinopsis pachanoi)",
+        "credit": "Forest & Kim Starr",
+        "license": "CC BY 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Fig. 5 – Mujer encapuchada con niño, caja y San Pedro en la mano.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fig._5_%E2%80%93_Mujer_encapuchada_con_ni%C3%B1o,_caja_y_San_Pedro_en_la_mano.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fig._5_%E2%80%93_Mujer_encapuchada_con_ni%C3%B1o%2C_caja_y_San_Pedro_en_la_mano.jpg/960px-Fig._5_%E2%80%93_Mujer_encapuchada_con_ni%C3%B1o%2C_caja_y_San_Pedro_en_la_mano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Moche ceramic vessel (Museo Larco) showing a hooded female healer holding a child, a rattle box (caja), and a cut section of San Pedro cactus",
+      "credit": "Douglas Sharon & Bonnie Glass-Coffin (2004)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Stirrup Spout Bottle in Cactus Form MET 64.228.13.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stirrup_Spout_Bottle_in_Cactus_Form_MET_64.228.13.jpeg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Stirrup_Spout_Bottle_in_Cactus_Form_MET_64.228.13.jpeg/960px-Stirrup_Spout_Bottle_in_Cactus_Form_MET_64.228.13.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Early Moche stirrup-spout bottle sculpted in columnar cactus form (1st century BCE–2nd century CE, The Metropolitan Museum of Art)",
+      "credit": "The Metropolitan Museum of Art",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Stirrup Spout Bottle with Painted Cactus Forms MET 65.266.88.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stirrup_Spout_Bottle_with_Painted_Cactus_Forms_MET_65.266.88.jpeg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Stirrup_Spout_Bottle_with_Painted_Cactus_Forms_MET_65.266.88.jpeg/960px-Stirrup_Spout_Bottle_with_Painted_Cactus_Forms_MET_65.266.88.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Moche stirrup-spout bottle with painted columnar cactus motifs (3rd–5th century CE, The Metropolitan Museum of Art)",
+      "credit": "The Metropolitan Museum of Art",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Huaca de la Luna - Août 2007.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Huaca_de_la_Luna_-_Ao%C3%BBt_2007.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Huaca_de_la_Luna_-_Ao%C3%BBt_2007.jpg/960px-Huaca_de_la_Luna_-_Ao%C3%BBt_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Painted adobe facade at Huaca de la Luna (Huacas de Moche), ceremonial center of the Southern Moche heartland",
+      "credit": "Martin St-Amant (S23678)",
+      "license": "CC BY 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Moche culture",
+      "url": "https://en.wikipedia.org/wiki/Moche_culture"
+    },
+    {
+      "title": "Huaca de la Luna",
+      "url": "https://en.wikipedia.org/wiki/Huaca_de_la_Luna"
+    },
+    {
+      "title": "Echinopsis pachanoi (San Pedro cactus)",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi"
+    },
+    {
+      "title": "Larco Museum",
+      "url": "https://en.wikipedia.org/wiki/Larco_Museum"
+    }
+  ],
+  "references": [
+    {
+      "title": "Glass-Coffin, Sharon & Uceda 2004, Curanderas a la sombra de la Huaca de la Luna, Bulletin de l'Institut français d'études andines 33(1)",
+      "url": "https://doi.org/10.4000/bifea.5815"
+    },
+    {
+      "title": "Scher 2021, The Achumera: Gender, Status, and the San Pedro Cactus in Moche Ceramic Motifs and Iconography (Andean Foodways, Springer)",
+      "url": "https://doi.org/10.1007/978-3-030-51629-1_9"
+    },
+    {
+      "title": "Dobkin de Ríos 1977, Plant Hallucinogens and the Religion of the Mochica: An Ancient Peruvian People, Economic Botany 31(2)",
+      "url": "https://doi.org/10.1007/BF02866590"
+    },
+    {
+      "title": "Koons & Alex 2014, Revised Moche Chronology Based on Bayesian Models of Reliable Radiocarbon Dates, Radiocarbon 56(3)",
+      "url": "https://doi.org/10.2458/56.16919"
+    }
+  ]
+}

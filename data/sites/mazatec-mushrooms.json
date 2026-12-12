@@ -1,0 +1,162 @@
+{
+  "id": "mazatec-mushrooms",
+  "name": "Mazatec mushroom velada (Huautla de Jiménez)",
+  "altNames": [
+    "Huautla de Jiménez mushroom veladas",
+    "Nti' si'tho' ceremonies"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Sierra Mazateca, Oaxaca",
+  "lat": 18.1314,
+  "lon": -96.8408,
+  "locationPrecision": "approximate",
+  "dateStart": 1936,
+  "dateEnd": 2026,
+  "dateLabel": "1936 CE–present (earliest ethnographic documentation)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "In the cloud-forest highlands around Huautla de Jiménez in Oaxaca's Sierra Mazateca, Mazatec chjota chijne (wise ones and healers) conduct nocturnal mushroom ceremonies called veladas using wild Psilocybe fungi for divination and curing. Documented in Huautla in 1936–1938 by Robert J. Weitlaner, Jean Bassett Johnson, Richard Evans Schultes, and Blas Pablo Reko—and later publicized after R. Gordon Wasson participated in a 1955 velada led by María Sabina—the tradition directly prompted Roger Heim's taxonomic work and Albert Hofmann's 1958 isolation of psilocybin and psilocin.",
+  "details": [
+    "In the Mazatec highlands of northern Oaxaca, sacred psilocybin mushrooms—referred to in Mazatec as nti' si'tho' (\"little things that sprout\")—are ingested during a nocturnal healing and divination vigil known as a velada. Conducted in darkness or by candlelight with copal incense, ritual cleansing (limpia), and chanted prayers that weave Indigenous Mazatec cosmology with Roman Catholic invocations, the ceremony is led by a specialist sabia or sabio to diagnose illness, locate lost people or objects, and commune with the sacred.",
+    "Modern scientific documentation in Huautla de Jiménez began in 1936, when ethnologist Robert J. Weitlaner recorded living ritual mushroom use there and collected early samples. In July 1938, anthropologist Jean Bassett Johnson and companions became the first outsiders to witness and publish a full ethnographic account of a velada (Etnologiska Studier, 1939), working contemporaneously with Harvard botanist Richard Evans Schultes and physician Blas Pablo Reko, whose voucher specimens (published by Schultes in 1939–1940) helped confirm the fungal identity of the teonanácatl described in 16th-century colonial Mexican chronicles.",
+    "In June 1955, banker and amateur ethnomycologist R. Gordon Wasson and photographer Allan Richardson ingested sacred mushrooms in a velada conducted by Mazatec sabia María Sabina Magdalena García (1894–1985), followed by Valentina Pavlovna Wasson and further collecting with French mycologist Roger Heim. Heim taxonomically identified collected species including Psilocybe mexicana, Psilocybe caerulescens, and Psilocybe zapotecorum, and Sandoz chemist Albert Hofmann isolated and named psilocybin and psilocin from cultivated P. mexicana specimens in 1958.",
+    "Subsequent field surveys by Mexican mycologist Gastón Guzmán established Oaxaca as a major center of neurotropic Psilocybe diversity, with wild highland species such as P. caerulescens (\"derrumbe\") and P. mexicana central to traditional Mazatec practice (in contrast to lowland P. cubensis, often marketed under Mazatec-themed names today). Anthropological studies (including Faudree 2015) also document how Wasson's 1957 Life magazine essay and subsequent disclosure of María Sabina's name triggered an influx of outsiders in the 1960s–1970s, local backlash against Sabina, and continuing debate over cultural appropriation and entheogenic tourism in Huautla."
+  ],
+  "findings": [
+    "Earliest Huautla ethnographic record (1936–1938): Robert J. Weitlaner documented living mushroom use in Huautla de Jiménez in 1936, and Jean Bassett Johnson observed and described a complete velada on July 16–17, 1938.",
+    "Botanical identification of teonanácatl (1938–1940): Richard Evans Schultes and Blas Pablo Reko collected dried Mazatec specimens in Huautla, linking the living tradition to 16th-century Nahua and Oaxacan colonial accounts.",
+    "1955 velada and 1958 chemical isolation: Spores and specimens gathered following R. Gordon Wasson's 1955 participation with María Sabina enabled Roger Heim to classify Psilocybe mexicana and Albert Hofmann to isolate psilocybin and psilocin.",
+    "Primary highland species: Field and mycological studies identify wild Psilocybe caerulescens, Psilocybe mexicana, and Psilocybe zapotecorum among the primary psilocybin-containing mushrooms used in Sierra Mazateca veladas.",
+    "Syncretic ritual structure: The documented Huautla velada combines nocturnal chanting, copal purification, and Indigenous Mazatec spiritual concepts with Christian prayers and saintly invocations."
+  ],
+  "plants": [
+    {
+      "common": "Landslide mushroom",
+      "scientific": "Psilocybe caerulescens",
+      "compounds": [
+        "psilocybin",
+        "psilocin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_caerulescens",
+      "image": {
+        "file": "File:Psilocybe.caerulescens.Colima.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe.caerulescens.Colima.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Psilocybe.caerulescens.Colima.jpg/960px-Psilocybe.caerulescens.Colima.jpg",
+        "caption": "Psilocybe caerulescens fruiting bodies photographed in Jalisco, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Mexican psilocybe (teonanácatl)",
+      "scientific": "Psilocybe mexicana",
+      "compounds": [
+        "psilocybin",
+        "psilocin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_mexicana",
+      "image": {
+        "file": "File:Psilocybe mexicana Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_mexicana_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Psilocybe_mexicana_Veracruz.jpg/960px-Psilocybe_mexicana_Veracruz.jpg",
+        "caption": "Psilocybe mexicana photographed in Veracruz, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Zapotec psilocybe",
+      "scientific": "Psilocybe zapotecorum",
+      "compounds": [
+        "psilocybin",
+        "psilocin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_zapotecorum",
+      "image": {
+        "file": "File:Psilocybe zapotecorum Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_zapotecorum_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Psilocybe_zapotecorum_Veracruz.jpg/960px-Psilocybe_zapotecorum_Veracruz.jpg",
+        "caption": "Psilocybe zapotecorum photographed in Veracruz, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Sabina002.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sabina002.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sabina002.jpg",
+      "caption": "Portrait of Mazatec sabia María Sabina (c. 1894–1985) of Huautla de Jiménez, Oaxaca",
+      "credit": "Juan Carlos Rangel (photograph by Don Juan Peralta)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Limpia en Huautla.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Limpia_en_Huautla.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Limpia_en_Huautla.jpg/960px-Limpia_en_Huautla.jpg",
+      "caption": "Mazatec healer preparing a ritual limpia (cleansing) in Huautla de Jiménez, Oaxaca",
+      "credit": "EfrenDelRosal",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Incienso en la Limpia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Incienso_en_la_Limpia.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Incienso_en_la_Limpia.jpg/960px-Incienso_en_la_Limpia.jpg",
+      "caption": "Copal incense burning during a ritual limpia in Huautla de Jiménez, Oaxaca",
+      "credit": "EfrenDelRosal",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Sierra mazateca.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Sierra_mazateca.png",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sierra_mazateca.png",
+      "caption": "Map of the Sierra Mazateca region in northern Oaxaca, Mexico",
+      "credit": "Maunus",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "María Sabina",
+      "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Sabina"
+    },
+    {
+      "title": "Huautla de Jiménez",
+      "url": "https://en.wikipedia.org/wiki/Huautla_de_Jim%C3%A9nez"
+    },
+    {
+      "title": "Mazatec",
+      "url": "https://en.wikipedia.org/wiki/Mazatec"
+    },
+    {
+      "title": "R. Gordon Wasson",
+      "url": "https://en.wikipedia.org/wiki/R._Gordon_Wasson"
+    },
+    {
+      "title": "Psilocybin mushroom",
+      "url": "https://en.wikipedia.org/wiki/Psilocybin_mushroom"
+    }
+  ],
+  "references": [
+    {
+      "title": "Schultes 1940, American Anthropologist 42(3): Teonanacatl: The Narcotic Mushroom of the Aztecs",
+      "url": "https://doi.org/10.1525/aa.1940.42.3.02a00040"
+    },
+    {
+      "title": "Hofmann et al. 1958, Experientia 14(3): Psilocybin, ein psychotroper Wirkstoff aus dem mexikanischen Rauschpilz Psilocybe mexicana Heim",
+      "url": "https://doi.org/10.1007/BF02159243"
+    },
+    {
+      "title": "Guzmán 2008, Economic Botany 62(3): Hallucinogenic Mushrooms in Mexico: An Overview",
+      "url": "https://doi.org/10.1007/s12231-008-9033-8"
+    },
+    {
+      "title": "Faudree 2015, Comparative Studies in Society and History 57(3): Tales from the Land of Magic Plants",
+      "url": "https://doi.org/10.1017/S0010417515000304"
+    }
+  ]
+}

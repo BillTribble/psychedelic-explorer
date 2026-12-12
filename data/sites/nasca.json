@@ -1,0 +1,118 @@
+{
+  "id": "nasca",
+  "name": "Nazca San Pedro iconography",
+  "altNames": [
+    "Nasca San Pedro iconography",
+    "Cahuachi",
+    "Rio Grande de Nazca"
+  ],
+  "country": "Peru",
+  "countryCode": "604",
+  "region": "Ica Region (Rio Grande de Nazca drainage)",
+  "lat": -14.8186,
+  "lon": -75.1167,
+  "locationPrecision": "approximate",
+  "dateStart": -100,
+  "dateEnd": 700,
+  "dateLabel": "c. 100 BCE–700 CE",
+  "category": "artifact",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Polychrome ceramics of the ancient Nasca (Nazca) culture on Peru's arid southern coast depict stylized columnar cacti and multi-pointed star motifs interpreted as cross-sections of the psychoactive San Pedro cactus (Echinopsis pachanoi). Iconographic studies by Marlene Dobkin de Rios, Mercedes Cárdenas, and Donald A. Proulx link these motifs to shamanic transformation, ritual drinking, music, and trophy-head ceremonies centered on pilgrimage hubs such as Cahuachi. In 2022, LC-MS/MS hair toxicology on mummified remains from Cahuachi and nearby valleys detected mescaline in a child trophy head, providing direct biochemical evidence of San Pedro consumption in Nasca ritual life.",
+  "details": [
+    "The Nasca culture flourished in the river valleys of the Rio Grande de Nazca drainage and Ica Valley on Peru's southern coast during the Early Intermediate Period (c. 100 BCE–700 CE), with its main ceremonial and pilgrimage center at Cahuachi excavated extensively by Helaine Silverman and Giuseppe Orefici. In 1980, Marlene Dobkin de Rios and Mercedes Cárdenas analyzed Nasca polychrome pottery and argued that regional ritual leaders used psychoactive and stimulant flora—principally the San Pedro cactus (Echinopsis pachanoi, formerly Trichocereus pachanoi), coca (Erythroxylum coca), and Datura—within shamanic ceremonies. Donald A. Proulx's catalog of Nasca ceramic iconography (2006) subsequently documented columnar cactus motifs and star-shaped cross-sections on double-spout-and-bridge bottles, bowls, and ceramic drums.",
+    "Iconographic identification rests on visual parallels with E. pachanoi, whose sliced stems display six to eight ribs with spine-bearing areoles, echoed in Nasca ceramic motifs such as the seven-pointed star markings painted on the cheeks of the transformed ritual figure on Museo Larco's Nasca shaman drum (ML013683). Because many museum vessels lack excavated context and boiled cactus preparations rarely leave preserved ceramic residues, researchers long noted the limits of iconography alone. In 2022, Dagmara M. Socha, Marzena Sykutera, and Giuseppe Orefici used liquid chromatography–tandem mass spectrometry (LC-MS/MS) to analyze hair from 22 individuals, including four trophy heads, dating from the Early Intermediate Period in the Nazca drainage (including Cahuachi, c. 100 BCE–450 CE) to the Late Intermediate Period in the Yauca Valley (c. 900–1476 CE), identifying mescaline in a child trophy head alongside coca alkaloids and harmine/harmaline (from Banisteriopsis caapi) in other burials.",
+    "Because Echinopsis pachanoi is native to higher-altitude Andean valleys (around 2,000–3,000 m above sea level) rather than the hyper-arid southern coast, both its recurring ceramic depictions and the mescaline detected at Cahuachi point to long-distance exchange or pilgrimage networks connecting coast and highlands. In Nasca visual culture, cactus motifs frequently accompany panpipe musicians, storage jars, flying composite beings, and trophy-head imagery, suggesting that San Pedro preparations were embedded in communal rites tied to water, agricultural fertility, and ritual sacrifice rather than solitary trance alone. Art historians also caution that geometric radiating motifs in Nasca pottery can be polysemous, evoking celestial stars or blossoms alongside sliced cactus stems."
+  ],
+  "findings": [
+    "Stylized columnar cacti and 6- to 8-pointed cross-section motifs interpreted as San Pedro cactus (Echinopsis pachanoi) appear on Nasca polychrome double-spout-and-bridge bottles, bowls, and effigy drums.",
+    "Dobkin de Rios and Cárdenas (1980) and Proulx (2006) documented cactus iconography alongside ritual specialists, panpipe players, drinking vessels, and composite supernatural figures across Nasca ceramic phases.",
+    "Museo Larco's Nasca ceramic shaman drum (ML013683) features a transformed figure painted with seven-pointed star motifs on its cheeks interpreted as San Pedro cactus cross-sections.",
+    "LC-MS/MS hair toxicology by Socha, Sykutera, and Orefici (2022) on 22 Nasca-region individuals—including four trophy heads from Cahuachi and nearby valleys—detected mescaline in a child trophy head, confirming pre-mortem San Pedro ingestion."
+  ],
+  "plants": [
+    {
+      "common": "San Pedro cactus",
+      "scientific": "Echinopsis pachanoi",
+      "compounds": [
+        "Mescaline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi",
+      "image": {
+        "file": "File:Starr 070320-5799 Echinopsis pachanoi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Starr_070320-5799_Echinopsis_pachanoi.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Starr_070320-5799_Echinopsis_pachanoi.jpg/960px-Starr_070320-5799_Echinopsis_pachanoi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "San Pedro cactus (Echinopsis pachanoi), native to the Peruvian Andes",
+        "credit": "Forest & Kim Starr",
+        "license": "CC BY 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Bird on a cactus, Peru, South Coast, Nasca, 2nd century BC, earthenware and pigment - De Young Museum - DSC00324.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bird_on_a_cactus,_Peru,_South_Coast,_Nasca,_2nd_century_BC,_earthenware_and_pigment_-_De_Young_Museum_-_DSC00324.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Bird_on_a_cactus%2C_Peru%2C_South_Coast%2C_Nasca%2C_2nd_century_BC%2C_earthenware_and_pigment_-_De_Young_Museum_-_DSC00324.JPG/960px-Bird_on_a_cactus%2C_Peru%2C_South_Coast%2C_Nasca%2C_2nd_century_BC%2C_earthenware_and_pigment_-_De_Young_Museum_-_DSC00324.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Nasca earthenware vessel depicting a bird perched on a columnar cactus, South Coast, Peru, c. 2nd century BCE (de Young Museum)",
+      "credit": "Daderot",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Nasca Double Spout Vessel with Flying Shaman Figure 100-700 CE at the Portland Art Museum.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nasca_Double_Spout_Vessel_with_Flying_Shaman_Figure_100-700_CE_at_the_Portland_Art_Museum.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Nasca_Double_Spout_Vessel_with_Flying_Shaman_Figure_100-700_CE_at_the_Portland_Art_Museum.jpg/960px-Nasca_Double_Spout_Vessel_with_Flying_Shaman_Figure_100-700_CE_at_the_Portland_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Nasca double-spout-and-bridge ceramic vessel depicting a flying shamanic figure, c. 100–700 CE (Portland Art Museum)",
+      "credit": "Mary Harrsch",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:Bridge and spout bottle; human figure carrying a trophy head (MEB CF 347).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bridge_and_spout_bottle;_human_figure_carrying_a_trophy_head_(MEB_CF_347).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Bridge_and_spout_bottle%3B_human_figure_carrying_a_trophy_head_%28MEB_CF_347%29.jpg/960px-Bridge_and_spout_bottle%3B_human_figure_carrying_a_trophy_head_%28MEB_CF_347%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Nasca double-spout-and-bridge bottle depicting a figure carrying a trophy head, c. 200 BCE–800 CE (Museu Etnològic de Barcelona)",
+      "credit": "akhenatenator",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Cahuachi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cahuachi.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cahuachi.jpg/960px-Cahuachi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Adobe ceremonial mounds at Cahuachi in the Nazca Valley, major Nasca pilgrimage center",
+      "credit": "Ingo Mehling",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Nazca culture",
+      "url": "https://en.wikipedia.org/wiki/Nazca_culture"
+    },
+    {
+      "title": "Cahuachi",
+      "url": "https://en.wikipedia.org/wiki/Cahuachi"
+    },
+    {
+      "title": "Echinopsis pachanoi",
+      "url": "https://en.wikipedia.org/wiki/Echinopsis_pachanoi"
+    },
+    {
+      "title": "Trophy head",
+      "url": "https://en.wikipedia.org/wiki/Trophy_head"
+    }
+  ],
+  "references": [
+    {
+      "title": "Dobkin de Rios & Cárdenas 1980, J. Ethnopharmacol. 2(3)",
+      "url": "https://doi.org/10.1016/S0378-8741(80)81003-8"
+    },
+    {
+      "title": "Proulx 2006, A Sourcebook of Nasca Ceramic Iconography",
+      "url": "https://archive.org/details/sourcebookofnasc0000prou"
+    },
+    {
+      "title": "Socha et al. 2022, J. Archaeol. Sci. 148",
+      "url": "https://doi.org/10.1016/j.jas.2022.105688"
+    }
+  ]
+}

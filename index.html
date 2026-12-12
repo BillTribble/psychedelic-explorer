@@ -1,0 +1,125 @@
+<!doctype html>
+<!--
+  Psychedelic Explorer. Copyright (c) 2026 Bill Tribble.
+  Map data: Natural Earth (public domain) via world-atlas. Images: Wikimedia Commons contributors (licences per image).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Psychedelic Explorer — Ancient Psychedelic &amp; Entheogen Sites on a Map and Timeline</title>
+  <meta name="description" content="An interactive world map and timeline of archaeological and historical evidence for psychedelic and entheogenic plant use, from Shanidar Cave (c. 60,000 BP) to ethnographic traditions — with sources, images and the disputed claims flagged.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Psychedelic Explorer">
+  <meta property="og:title" content="Psychedelic Explorer">
+  <meta property="og:description" content="Interactive world map and timeline of ancient psychedelic and entheogenic plant use, with sources and disputed claims flagged.">
+  <meta name="theme-color" content="#F9FAFD">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <script>
+    // Error overlay: paint failures on screen instead of a blank page (same idea as groove-explorer).
+    window.APP_BUILD = '2026-12-12-shell';
+    (function () {
+      var lines = [], counts = {};
+      function show(msg) {
+        if (/ResizeObserver loop/.test(msg)) return;
+        if (counts[msg]) counts[msg]++; else { counts[msg] = 1; lines.push(msg); }
+        var box = document.getElementById('error-overlay');
+        if (!box) {
+          box = document.createElement('div'); box.id = 'error-overlay'; box.className = 'error-overlay'; box.setAttribute('role', 'alert');
+          box.innerHTML = '<div class="error-head"><span class="error-title">Error</span>' +
+            '<button class="error-btn error-close" id="error-close" type="button">Dismiss</button></div><pre class="error-text" id="error-text"></pre>';
+          (document.body || document.documentElement).appendChild(box);
+          document.getElementById('error-close').onclick = function () { box.remove(); lines = []; counts = {}; };
+        }
+        document.getElementById('error-text').textContent = lines.map(function (l) { return counts[l] > 1 ? l + ' (x' + counts[l] + ')' : l; }).join('\n');
+      }
+      window.addEventListener('error', function (e) { if (e.message) show(e.message + ' @ ' + (e.filename || '').split('/').pop() + ':' + e.lineno); });
+      window.addEventListener('unhandledrejection', function (e) { show('Unhandled: ' + (e.reason && e.reason.stack || e.reason)); });
+      // Theme: saved override, else OS preference.
+      function theme() {
+        var o = null; try { o = localStorage.getItem('px-theme'); } catch (e) {}
+        if (o === 'light' || o === 'dark') return o;
+        return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      window.PX_applyTheme = function () { var t = theme(); if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); else document.documentElement.removeAttribute('data-theme'); return t; };
+      window.PX_applyTheme();
+      matchMedia('(prefers-color-scheme: dark)').addEventListener('change', window.PX_applyTheme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/gm3-color-tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="app-bar" id="app-bar">
+    <svg class="app-logo" viewBox="0 0 64 64" aria-hidden="true"><use href="favicon.svg#glyph"></use></svg>
+    <div class="app-titles">
+      <h1 class="app-title">Psychedelic Explorer</h1>
+      <span class="app-sub" id="app-sub">Ancient psychedelic &amp; entheogen sites</span>
+    </div>
+    <div class="app-bar-actions">
+      <button class="icon-btn" id="theme-toggle" type="button" title="Switch light / dark theme" aria-label="Switch light / dark theme">
+        <span class="material-symbols-outlined">dark_mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <section class="map" id="map" aria-label="World map of sites">
+      <div class="map-tools" role="group" aria-label="Map zoom">
+        <button class="map-tool" id="zoom-in" type="button" title="Zoom in" aria-label="Zoom in"><span class="material-symbols-outlined">add</span></button>
+        <button class="map-tool" id="zoom-out" type="button" title="Zoom out" aria-label="Zoom out"><span class="material-symbols-outlined">remove</span></button>
+        <button class="map-tool" id="zoom-fit" type="button" title="Whole world" aria-label="Whole world"><span class="material-symbols-outlined">public</span></button>
+      </div>
+      <div class="map-legend" id="map-legend" aria-hidden="true"></div>
+      <p class="map-credit">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+    </section>
+
+    <aside class="panel" id="panel" aria-label="Site details" hidden>
+      <div class="panel-grip" aria-hidden="true"></div>
+      <button class="icon-btn panel-close" id="panel-close" type="button" title="Close details" aria-label="Close details"><span class="material-symbols-outlined">close</span></button>
+      <div class="panel-body" id="panel-body"></div>
+    </aside>
+
+    <section class="timeline" id="timeline" aria-label="Timeline">
+      <div class="tl-controls">
+        <div class="tl-transport">
+          <button class="icon-btn" id="tl-prev" type="button" title="Previous site (←)" aria-label="Previous site"><span class="material-symbols-outlined">skip_previous</span></button>
+          <button class="play-btn" id="tl-play" type="button" title="Play (Space)" aria-label="Play"><span class="material-symbols-outlined">play_arrow</span></button>
+          <button class="icon-btn" id="tl-next" type="button" title="Next site (→)" aria-label="Next site"><span class="material-symbols-outlined">skip_next</span></button>
+          <div class="seg" id="tl-speed" role="group" aria-label="Playback speed">
+            <button type="button" data-speed="0.5">0.5×</button><button type="button" data-speed="1" aria-pressed="true">1×</button><button type="button" data-speed="2">2×</button>
+          </div>
+        </div>
+        <div class="tl-now" id="tl-now" aria-live="polite"></div>
+        <div class="tl-filters" id="tl-filters" role="group" aria-label="Filters"></div>
+      </div>
+      <div class="tl-track" id="tl-track">
+        <svg class="tl-svg" id="tl-svg" role="img" aria-label="Sites on a timeline (log scale of years before present)"></svg>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="icon-btn lb-close" id="lb-close" type="button" title="Close (Esc)" aria-label="Close"><span class="material-symbols-outlined">close</span></button>
+    <button class="icon-btn lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous image"><span class="material-symbols-outlined">chevron_left</span></button>
+    <figure class="lb-figure">
+      <img id="lb-img" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="icon-btn lb-nav lb-next" id="lb-next" type="button" aria-label="Next image"><span class="material-symbols-outlined">chevron_right</span></button>
+  </dialog>
+
+  <script src="js/world-countries.js"></script>
+  <script src="js/sites-data.js"></script>
+  <script src="js/image-manifest.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/zoom.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/panel.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

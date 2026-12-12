@@ -1,0 +1,128 @@
+{
+  "id": "huichol-wirikuta",
+  "name": "Wirikuta peyote pilgrimage",
+  "altNames": [
+    "Tatehuarí Huajuyé",
+    "Huichol peyote hunt",
+    "Wixárika pilgrimage to Wirikuta",
+    "Cerro del Quemado"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "San Luis Potosí",
+  "lat": 23.7031,
+  "lon": -100.8475,
+  "locationPrecision": "approximate",
+  "dateStart": 1888,
+  "dateEnd": 2026,
+  "dateLabel": "1888–present (documented; pre-Hispanic roots)",
+  "category": "ethnographic",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Each year, Wixárika (Huichol) pilgrims known as xukurikate travel roughly 400–500 km from their communities in the Sierra Madre Occidental to Wirikuta, a sacred Chihuahuan Desert landscape near Real de Catorce in San Luis Potosí, to harvest and ritually ingest peyote (Lophophora williamsii, locally híkuri). Led by shamans (mara'akate), the journey reenacts creation myths centered on Cerro del Quemado and the symbolic equivalence of deer, maize, and peyote. Direct written observation began in the late 19th century (1888–1898), though the living pilgrimage route (Tatehuarí Huajuyé) is widely understood to preserve pre-Hispanic roots and was inscribed as a UNESCO World Heritage Site in 2025.",
+  "details": [
+    "The earliest direct eyewitness record of returning Wixárika peyote pilgrims was made by Jalisco state engineer Rosandro Corona at Santa Catarina in December 1888 (published by Alberto Santoscoy in 1899). Systematic ethnographic documentation began shortly thereafter with Norwegian explorer Carl Lumholtz's 1894–1898 American Museum of Natural History expeditions, published in The Huichol Indians of Mexico (1898), Symbolism of the Huichol Indians (1900), and Unknown Mexico (1902). Early 20th-century fieldwork by Konrad Theodor Preuss (1906–1908), who recorded sacred chants on wax cylinders, and mid-century studies by Peter T. Furst and Barbara G. Myerhoff—most famously Myerhoff's Peyote Hunt (1974)—documented the pilgrimage's ritual structure and symbolic cosmology in detail.",
+    "Conducted primarily between October and March, the pilgrimage connects communities in Jalisco, Nayarit, Durango, and Zacatecas to the eastern desert of Wirikuta. Guided by experienced mara'akate, participants undergo fasting, sleep deprivation, public confession, and ritual purification before entering the desert, where the first Lophophora williamsii cactus is tracked and ritually shot with miniature arrows as an embodiment of the mythical Blue Deer (Kauyumari). Fresh and dried peyote buttons—containing the psychoactive phenethylamine mescaline (roughly 0.4% fresh and up to 6% dried by weight) alongside tetrahydroisoquinoline alkaloids such as pellotine and anhalonidine—are consumed during nocturnal ceremonies and offerings at Cerro del Quemado (Leunaxü), revered as the birthplace of the sun.",
+    "While Spanish colonial sources such as Bernardino de Sahagún (1540s–1570s) and the 1620 Mexican Inquisition edict documented and prohibited peyotl use across central and northern New Spain, the rugged Gran Nayar region resisted full Spanish subjugation until 1722, leaving direct colonial descriptions of the Wixárika pilgrimage scarce. Archaeologists and ethnohistorians including Phil Weigand and Johannes Neurath note that while colonial salt trade and silver-mining frontiers reshaped regional movement, the Wixárika ceremonial landscape reflects deep pre-Hispanic Mesoamerican and Aridamerican exchange networks; elsewhere in the Chihuahuan Desert cultural sphere, radiocarbon dating of archaeological Lophophora specimens from Shumla Caves in Texas places human peyote use back to c. 3780–3660 BCE. Protected by San Luis Potosí as a 140,212-hectare natural sacred site since 2000 and inscribed by UNESCO in July 2025 (Wixárika Route through Sacred Sites to Wirikuta), the area continues to face conservation pressures from mining concessions, agro-industrial expansion, and unregulated outsider harvesting."
+  ],
+  "findings": [
+    "Annual ~400–500 km ceremonial pilgrimage (Tatehuarí Huajuyé) from the Sierra Madre Occidental to the Wirikuta desert in San Luis Potosí, culminating near Cerro del Quemado.",
+    "Ritual harvesting and consumption of wild Lophophora williamsii (híkuri), whose primary psychoactive alkaloid is mescaline alongside pellotine, anhalonidine, and lophophorine.",
+    "First directly observed in December 1888 (Rosandro Corona) and systematically documented during Carl Lumholtz's 1894–1898 expeditions, followed by Konrad Theodor Preuss (1906–1908), Peter T. Furst, and Barbara G. Myerhoff.",
+    "Structured around the deer–maize–peyote symbolic complex and rites of confession, fasting, and ancestral reenactment interpreted as restoring cosmic and communal order.",
+    "Designated a state natural sacred site in 2000 (140,212 ha) and inscribed as a 20-component UNESCO World Heritage Site in July 2025."
+  ],
+  "plants": [
+    {
+      "common": "Peyote",
+      "scientific": "Lophophora williamsii",
+      "compounds": [
+        "Mescaline",
+        "Pellotine",
+        "Anhalonidine",
+        "Lophophorine",
+        "Hordenine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peyote",
+      "image": {
+        "file": "File:Peyote Cactus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Peyote_Cactus.jpg/960px-Peyote_Cactus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Peyote (Lophophora williamsii) cactus",
+        "credit": "Unknown (public domain)",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:La peregrinación a Wirikuta de los wixaritari.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_peregrinaci%C3%B3n_a_Wirikuta_de_los_wixaritari.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/La_peregrinaci%C3%B3n_a_Wirikuta_de_los_wixaritari.jpg/960px-La_peregrinaci%C3%B3n_a_Wirikuta_de_los_wixaritari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Wixárika pilgrims (xukurikate) on the annual ceremonial pilgrimage to Wirikuta",
+      "credit": "Kauyumarie",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:La magia de wirikuta.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_magia_de_wirikuta.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/La_magia_de_wirikuta.jpg/960px-La_magia_de_wirikuta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The sacred desert landscape of Wirikuta in San Luis Potosí, Mexico",
+      "credit": "Delfino Díaz Carrillo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Panorámica de Real de Catorce.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Real_de_Catorce.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Panor%C3%A1mica_de_Real_de_Catorce.jpg/960px-Panor%C3%A1mica_de_Real_de_Catorce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Panoramic view of Real de Catorce and the Sierra de Catorce bordering Wirikuta",
+      "credit": "Rafael Saldaña",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Huichol man (Lumholtz Expedition to Mexico 1894-1897) - cropped.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Huichol_man_(Lumholtz_Expedition_to_Mexico_1894-1897)_-_cropped.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Huichol_man_%28Lumholtz_Expedition_to_Mexico_1894-1897%29_-_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Huichol (Wixárika) man photographed during Carl Lumholtz's 1894–1897 expedition, which produced the first systematic ethnographic study of the peyote pilgrimage",
+      "credit": "Carl Lumholtz",
+      "license": "Public domain"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Wirikuta",
+      "url": "https://en.wikipedia.org/wiki/Wirikuta"
+    },
+    {
+      "title": "Huichol",
+      "url": "https://en.wikipedia.org/wiki/Huichol"
+    },
+    {
+      "title": "Real de Catorce",
+      "url": "https://en.wikipedia.org/wiki/Real_de_Catorce"
+    },
+    {
+      "title": "Peyote",
+      "url": "https://en.wikipedia.org/wiki/Peyote"
+    }
+  ],
+  "references": [
+    {
+      "title": "Myerhoff 1970, Anthropological Quarterly 43(2): The Deer-Maize-Peyote Symbol Complex among the Huichol Indians of Mexico",
+      "url": "https://doi.org/10.2307/3316599"
+    },
+    {
+      "title": "Doesburg-van Kleffens et al. 2023, Molecules 28(24): An Overview on the Hallucinogenic Peyote and Its Alkaloid Mescaline",
+      "url": "https://doi.org/10.3390/molecules28247942"
+    },
+    {
+      "title": "El-Seedi et al. 2005, Journal of Ethnopharmacology 101(1–3): Prehistoric peyote use: alkaloid analysis and radiocarbon dating",
+      "url": "https://doi.org/10.1016/j.jep.2005.04.022"
+    },
+    {
+      "title": "Lumholtz 1898, Bulletin of the AMNH 10(1): The Huichol Indians of Mexico",
+      "url": "https://digitallibrary.amnh.org/items/56020dc4-c9ff-4934-a4cf-b532df9c2aee"
+    }
+  ]
+}

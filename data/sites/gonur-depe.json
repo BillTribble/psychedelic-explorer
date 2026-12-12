@@ -1,0 +1,158 @@
+{
+  "id": "gonur-depe",
+  "name": "Gonur Depe",
+  "altNames": [
+    "Gonur Tepe",
+    "Goňur depe",
+    "Gonur Temenos"
+  ],
+  "country": "Turkmenistan",
+  "countryCode": "795",
+  "region": "Murghab Oasis, Mary Region",
+  "lat": 38.21,
+  "lon": 62.035,
+  "locationPrecision": "exact",
+  "dateStart": -2400,
+  "dateEnd": -1600,
+  "dateLabel": "c. 2400–1600 BCE",
+  "category": "residue",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Independent archaeobotanists including Harri Nyberg (1995) and Corrie C. Bakels (2003) failed to confirm Viktor Sarianidi and N. R. Meyer-Melikyan's claims of ephedra, cannabis, and opium poppy in Gonur Depe's 'white room' vessels, with Bakels identifying the plant impressions instead as broomcorn millet (Panicum miliaceum).",
+  "summary": "Excavated by Viktor Sarianidi from 1974 to 2013 in Turkmenistan's Murghab delta, Gonur Depe is the largest Bronze Age urban center of the Bactria–Margiana Archaeological Complex (BMAC). In the fortified Gonur South 'Temenos' and related BMAC shrines, Sarianidi interpreted gypsum-plastered 'white rooms,' ceramic vessels, and stone pressing sets as installations for preparing the Indo-Iranian ritual drink soma/haoma from ephedra, cannabis, and opium poppy. Later independent archaeobotanical re-analyses failed to verify these psychoactive plant identifications, reinterpreting key vessel impressions as broomcorn millet.",
+  "details": [
+    "Gonur Depe ('Grey Hill') covers roughly 55 hectares in the ancient Murghab River delta about 60 km north of Mary, Turkmenistan, and is divided into Gonur North, the Large Necropolis, and Gonur South. Discovered by Soviet-Russian archaeologist Viktor Sarianidi in 1972 and excavated under his direction from 1974 to 2013, the settlement spans c. 2400–1600 BCE according to stratigraphy and radiocarbon dating (with Gonur North flourishing c. 2400–1900 BCE and the fortified square complex of Gonur South dating to c. 1900–1600 BCE). Inside the Gonur South 'Temenos,' Sarianidi uncovered mud-brick chambers with white gypsum-plastered floors and benches ('white rooms') containing sunken ceramic vats, basins, strainers, and heavy stone mortars and 'pressure sets.'",
+    "To test his hypothesis that BMAC temples housed early Indo-Iranian soma/haoma rituals, Sarianidi submitted ceramic vessel sediments and gypsum-plaster linings from the Gonur Temenos and the neighboring shrine of Togolok 21 for microscopic, palynological, and macrobotanical examination. In 1998, Moscow State University paleobotanists N. R. Meyer-Melikyan and N. A. Avetov reported identifying pollen, stem fragments, and seed impressions of ephedra (Ephedra), hemp (Cannabis sativa), and opium poppy (Papaver somniferum) in the ritual vessels. Sarianidi argued that priests crushed and steeped these stimulant and narcotic plants together in the plaster-lined basins and strained the liquid through perforated pottery to produce a psychoactive ceremonial beverage.",
+    "These identifications remain heavily contested. In 1995, Harri Nyberg examined BMAC specimens supplied by Sarianidi and could not confirm the claimed ephedra or narcotic remains, and following a 1999 Leiden workshop on the Soma–Haoma problem, three independent archaeobotanical teams re-analyzed material from a ceramic vessel in the Gonur Temenos 'white room' in 2002–2003 without finding any trace of ephedra, cannabis, or poppy. In her 2003 report, Leiden University archaeobotanist Corrie C. Bakels examined the high-silica cell layers and negative impressions preserved in the vessel's clay and gypsum lining and identified them instead as unhusked broomcorn millet (Panicum miliaceum), leaving the BMAC 'white rooms' a prominent cautionary case in archaeobotanical residue debate."
+  ],
+  "findings": [
+    "Monumental mud-brick palace-temple architecture at Gonur North and the fortified Gonur South 'Temenos' (c. 2400–1600 BCE), including gypsum-plastered 'white rooms' with sunken ceramic basins.",
+    "Perforated ceramic strainers and stone 'pressure sets' (large mortars, pestles, and complementary hemispherical pressing stones) interpreted by Sarianidi as beverage-pressing equipment.",
+    "Microscopic and palynological analysis by N. R. Meyer-Melikyan and N. A. Avetov (1998) reporting traces of Ephedra, Cannabis, and Papaver somniferum in vessel sediments from the Gonur Temenos.",
+    "Independent 2002–2003 re-analyses—including Corrie C. Bakels's microscopy of silica phytolith impressions—which found no ephedra, cannabis, or poppy and identified the vessel remains as broomcorn millet (Panicum miliaceum)."
+  ],
+  "plants": [
+    {
+      "common": "Ephedra",
+      "scientific": "Ephedra spp.",
+      "compounds": [
+        "Ephedrine",
+        "Pseudoephedrine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephedra_(plant)",
+      "image": {
+        "file": "File:Green ephedra Ephedra viridis close.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Green_ephedra_Ephedra_viridis_close.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Green_ephedra_Ephedra_viridis_close.jpg/960px-Green_ephedra_Ephedra_viridis_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Close-up of green Ephedra stems (Ephedra viridis)",
+        "credit": "Dcrjsr",
+        "license": "CC BY 3.0"
+      }
+    },
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Botanical illustration of Cannabis sativa (Köhler's Medizinal-Pflanzen)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Opium poppy",
+      "scientific": "Papaver somniferum",
+      "compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+      "image": {
+        "file": "File:Papaver somniferum flowers.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering opium poppy (Papaver somniferum)",
+        "credit": "tanja niggendijker from apeldoorn, the netherlands",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Gonur ruins.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gonur_ruins.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gonur_ruins.jpg/960px-Gonur_ruins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Excavated mud-brick ruins at Gonur Depe, Turkmenistan",
+      "credit": "David Stanley",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Margush-panorama.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Margush-panorama.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Margush-panorama.jpg/960px-Margush-panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Panoramic view of the Gonur Depe northern complex, Mary Province, Turkmenistan",
+      "credit": "Allan Mustard",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:BMAC bronze tools (cropped) Gonur Depe.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BMAC_bronze_tools_(cropped)_Gonur_Depe.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BMAC_bronze_tools_%28cropped%29_Gonur_Depe.jpg/960px-BMAC_bronze_tools_%28cropped%29_Gonur_Depe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Bronze Age copper-alloy tools excavated at Gonur Depe",
+      "credit": "Berger, Kaniuth, Boroffka, Brügmann, Kraus, Lutz, Teufer, Wittke and Pernicka",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Horse Burial at Gonur Depe (41653787354).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Horse_Burial_at_Gonur_Depe_(41653787354).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Horse_Burial_at_Gonur_Depe_%2841653787354%29.jpg/960px-Horse_Burial_at_Gonur_Depe_%2841653787354%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Excavated sacrificial foal burial in the Royal Necropolis at Gonur Depe",
+      "credit": "John Pavelka from Austin, TX, USA",
+      "license": "CC BY 2.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Gonur Depe",
+      "url": "https://en.wikipedia.org/wiki/Gonur_Depe"
+    },
+    {
+      "title": "Bactria–Margiana Archaeological Complex",
+      "url": "https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex"
+    },
+    {
+      "title": "Botanical identity of soma–haoma",
+      "url": "https://en.wikipedia.org/wiki/Botanical_identity_of_soma%E2%80%93haoma"
+    },
+    {
+      "title": "Soma (drink)",
+      "url": "https://en.wikipedia.org/wiki/Soma_(drink)"
+    },
+    {
+      "title": "Haoma",
+      "url": "https://en.wikipedia.org/wiki/Haoma"
+    }
+  ],
+  "references": [
+    {
+      "title": "Sarianidi 2003, Electronic Journal of Vedic Studies 9(1d)",
+      "url": "https://doi.org/10.11588/ejvs.2003.1.787"
+    },
+    {
+      "title": "Bakels 2003, Electronic Journal of Vedic Studies 9(1c)",
+      "url": "https://doi.org/10.11588/ejvs.2003.1.785"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3)",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    }
+  ]
+}

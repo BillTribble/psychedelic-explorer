@@ -1,0 +1,171 @@
+{
+  "id": "cueva-del-chileno",
+  "name": "Cueva del Chileno ritual bundle",
+  "altNames": [
+    "Cueva del Chileno",
+    "Sora River rock shelter"
+  ],
+  "country": "Bolivia",
+  "countryCode": "068",
+  "region": "Lípez Altiplano (Potosí)",
+  "lat": -21.4,
+  "lon": -67.5667,
+  "locationPrecision": "approximate",
+  "dateStart": 905,
+  "dateEnd": 1170,
+  "dateLabel": "c. 905–1170 CE",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "A leather ritual bundle radiocarbon-dated to c. 905–1170 CE from the Cueva del Chileno rock shelter in Bolivia's Lípez highlands yielded snuffing paraphernalia and chemical residues of multiple psychoactive plants. LC-MS/MS analysis of a pouch stitched from three fox snouts detected bufotenine, DMT, harmine, cocaine, benzoylecgonine, and a peak potentially corresponding to psilocin.",
+  "details": [
+    "Cueva del Chileno is a dry rock shelter at approximately 3,890 m elevation along the Sora River valley near Alota in the Lípez highlands of southwestern Bolivia, excavated between 2008 and 2010 by Juan V. Albarracín-Jordán and José M. Capriles (reported in Antiquity in 2014 and PNAS in 2019). Excavations recovered a well-preserved pre-Columbian ritual bundle (atado) whose outer leather bag yielded an AMS radiocarbon age of 1042 ± 52 BP (AA84156; 2σ calibrated range 905–1170 CE). Inside the bag lay two carved wooden snuffing tablets with anthropomorphic figures, a carved anthropomorphic snuffing tube adorned with two braided locks of human hair, two camelid-bone spatulas, a polychrome woven textile headband, dried plant stems tied with string, and a small pouch sewn together from three Andean fox (Lycalopex culpaeus) snouts.",
+    "In 2019, Melanie J. Miller, Juan Albarracín-Jordán, Christine Moore, and José M. Capriles analyzed organic scrapings from the interior of the fox-snout pouch and associated botanical fragments using liquid chromatography-tandem mass spectrometry (LC-MS/MS). The assays identified bufotenine, dimethyltryptamine (DMT), harmine, and cocaine together with its degradation product benzoylecgonine (BZE), alongside a chromatographic peak potentially corresponding to psilocin. This assemblage represents the largest suite of psychoactive alkaloids recovered from a single pre-Columbian artifact in South America, pointing to at least three—and potentially four or five—distinct psychotropic plant or fungal sources.",
+    "Because none of the source taxa grow in the cold, arid high-altitude Lípez desert, the residues indicate extensive interregional exchange or travel by ritual specialists connecting the Altiplano with lower Andean valleys and Amazonian lowlands during the late Tiwanaku to post-Tiwanaku transition. Researchers and the original authors also note two important interpretive caveats: while harmine and DMT together form the active pairing of modern ayahuasca, the accompanying wooden snuffing tablets and tube suggest inhalation or varied compound preparations rather than proving a brewed ayahuasca decoction, and the putative psilocin peak (a structural isomer of bufotenine) remains tentative."
+  ],
+  "findings": [
+    "Outer leather ritual bag radiocarbon-dated to 1042 ± 52 BP (AA84156; cal. 905–1170 CE at 2σ).",
+    "Bundle contained a pouch stitched from three Andean fox (Lycalopex culpaeus) snouts, two carved wooden snuffing tablets, an anthropomorphic snuffing tube with human hair braids, two camelid-bone spatulas, a woven headband, and tied plant stems.",
+    "LC-MS/MS analysis of pouch scrapings and plant elements confirmed bufotenine, dimethyltryptamine (DMT), harmine, cocaine, and benzoylecgonine (BZE).",
+    "A chromatographic peak potentially corresponding to psilocin was also observed, though its identification remains tentative alongside its structural isomer bufotenine.",
+    "All inferred botanical sources (Anadenanthera, Erythroxylum, Banisteriopsis, and possibly Psychotria) are non-local to the ~3,890 m Lípez highlands, demonstrating long-distance lowland-to-highland procurement."
+  ],
+  "plants": [
+    {
+      "common": "Vilca / Cebil",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": [
+        "Bufotenine",
+        "DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg",
+        "caption": "Anadenanthera colubrina tree, source of bufotenine-rich seeds used in Andean snuffs",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "common": "Caapi / Ayahuasca vine",
+      "scientific": "Banisteriopsis caapi",
+      "compounds": [
+        "Harmine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi",
+      "image": {
+        "file": "File:Caapi.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Caapi.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Caapi.jpg",
+        "caption": "Banisteriopsis caapi liana, a South American source of harmine",
+        "credit": "Wowbobwow12",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Chacruna",
+      "scientific": "Psychotria viridis",
+      "compounds": [
+        "DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psychotria_viridis",
+      "image": {
+        "file": "File:Hojas de chacruna (Psychotria viridis).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hojas_de_chacruna_(Psychotria_viridis).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Hojas_de_chacruna_%28Psychotria_viridis%29.jpg/960px-Hojas_de_chacruna_%28Psychotria_viridis%29.jpg",
+        "caption": "Psychotria viridis (chacruna) leaves, an Amazonian source of DMT",
+        "credit": "Pisofrix",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Coca",
+      "scientific": "Erythroxylum coca",
+      "compounds": [
+        "Cocaine",
+        "Benzoylecgonine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Erythroxylum_coca",
+      "image": {
+        "file": "File:Erythroxylum coca - Köhler–s Medizinal-Pflanzen-204.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Erythroxylum_coca_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-204.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Erythroxylum_coca_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-204.jpg",
+        "caption": "Botanical illustration of Erythroxylum coca from Köhler's Medizinal-Pflanzen",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Psilocybin mushroom (putative)",
+      "scientific": "Psilocybe spp.",
+      "compounds": [
+        "Psilocin (tentative)"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe",
+      "image": {
+        "file": "File:Psilocybe semilanceata 6514.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_semilanceata_6514.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Psilocybe_semilanceata_6514.jpg/960px-Psilocybe_semilanceata_6514.jpg",
+        "caption": "Psilocybe fruiting bodies (representative genus for the tentative psilocin peak)",
+        "credit": "Arp",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Alota Canton",
+      "url": "https://en.wikipedia.org/wiki/Alota_Canton"
+    },
+    {
+      "title": "Enrique Baldivieso Province",
+      "url": "https://en.wikipedia.org/wiki/Enrique_Baldivieso_Province"
+    },
+    {
+      "title": "Tiwanaku",
+      "url": "https://en.wikipedia.org/wiki/Tiwanaku"
+    },
+    {
+      "title": "Ayahuasca",
+      "url": "https://en.wikipedia.org/wiki/Ayahuasca"
+    },
+    {
+      "title": "Anadenanthera colubrina",
+      "url": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina"
+    },
+    {
+      "title": "Banisteriopsis caapi",
+      "url": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi"
+    },
+    {
+      "title": "Psychotria viridis",
+      "url": "https://en.wikipedia.org/wiki/Psychotria_viridis"
+    },
+    {
+      "title": "Erythroxylum coca",
+      "url": "https://en.wikipedia.org/wiki/Erythroxylum_coca"
+    },
+    {
+      "title": "Psilocybe",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe"
+    }
+  ],
+  "references": [
+    {
+      "title": "Miller et al. 2019, PNAS 116(23):11207–11212",
+      "url": "https://doi.org/10.1073/pnas.1902174116"
+    },
+    {
+      "title": "Albarracin-Jordan, Capriles & Miller 2014, Antiquity 88(341):851–862",
+      "url": "https://doi.org/10.1017/S0003598X00050730"
+    },
+    {
+      "title": "VanPool 2019, PNAS 116(23):11087–11089",
+      "url": "https://doi.org/10.1073/pnas.1906805116"
+    }
+  ]
+}

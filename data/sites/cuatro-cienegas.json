@@ -1,0 +1,94 @@
+{
+  "id": "cuatro-cienegas",
+  "name": "Cuatro Ciénegas (Shelter CM-79)",
+  "altNames": [
+    "Shelter CM-79",
+    "Cueva CM-79",
+    "Cuatro Ciénegas peyote burial",
+    "Cuatro Ciénegas peyote necklace"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Cuatro Ciénegas Basin, Coahuila",
+  "lat": 26.9861,
+  "lon": -102.0664,
+  "locationPrecision": "approximate",
+  "dateStart": 1070,
+  "dateEnd": 1280,
+  "dateLabel": "c. 1070–1280 CE",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Shelter CM-79 in the Cuatro Ciénegas Basin of Coahuila yielded a string of nine dried peyote buttons (Lophophora williamsii) deposited with Late Prehistoric secondary burials. Chemical analysis in 1978 identified mescaline and four related alkaloids in the preserved cactus tissue, and direct AMS radiocarbon dating in 2006 placed the specimen at 835 ± 35 ¹⁴C yr BP (cal. 1070–1280 CE).",
+  "details": [
+    "Excavated by Walter W. Taylor Jr. in 1941 during his Coahuila archaeological survey, Shelter CM-79 is a dry burial rock shelter in the Cuatro Ciénegas Basin of west-central Coahuila, Mexico. The cave contained secondary bundle burials assigned to the Late Prehistoric Mayrán mortuary complex, accompanied by perishable grave goods including woven matting, cordage, and a string of nine dried peyote crowns (Lophophora williamsii) threaded on fiber cord like a necklace.",
+    "In 1978, Jan G. Bruhn, Jan-Erik Lindgren, Bo Holmstedt, and J. M. Adovasio analysed a specimen from CM-79 using gas chromatography–mass spectrometry and micro-extraction methods. They identified five characteristic tetrahydroisoquinoline and phenethylamine peyote alkaloids—mescaline, anhalonine, lophophorine, pellotine, and anhalonidine—demonstrating that active psychoactive compounds had survived intact in the desiccated archaeological cactus.",
+    "Bruhn et al. (1978) originally cited an uncalibrated radiocarbon range of 810–1070 CE derived from associated burial materials. In 2006, Martin Terry, Karen L. Steelman, Thomas P. Guilderson, J. Philip Dering, and Marvin W. Rowe obtained a direct accelerator mass spectrometry (AMS) radiocarbon date on a fragment of a CM-79 peyote button at Lawrence Livermore National Laboratory (CAMS), yielding 835 ± 35 ¹⁴C yr BP (calibrated 2σ range 1070–1280 CE). Terry et al. also clarified that, unlike the much older manufactured ground-peyote effigies from Shumla Cave No. 5 in southwest Texas, the Cuatro Ciénegas artifacts are intact, natural peyote crowns."
+  ],
+  "findings": [
+    "Nine dried, intact Lophophora williamsii crowns strung on a fiber cord recovered from secondary burials at Shelter CM-79 (excavated by Walter W. Taylor Jr., 1941).",
+    "Gas chromatography–mass spectrometry (Bruhn et al. 1978) detected mescaline, anhalonine, lophophorine, pellotine, and anhalonidine in the ancient tissue.",
+    "Direct AMS radiocarbon dating of a CM-79 peyote button fragment (Terry et al. 2006) yielded 835 ± 35 ¹⁴C yr BP (cal. 1070–1280 CE), refining the earlier c. 810–1070 CE indirect association date.",
+    "Morphological analysis confirmed whole natural cactus buttons at CM-79, contrasting with the composite ground-peyote effigies dated to the Middle Archaic at Shumla Cave No. 5 in Texas."
+  ],
+  "plants": [
+    {
+      "common": "Peyote",
+      "scientific": "Lophophora williamsii",
+      "compounds": [
+        "mescaline",
+        "pellotine",
+        "anhalonidine",
+        "anhalonine",
+        "lophophorine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peyote",
+      "image": {
+        "file": "File:Peyote Cactus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Peyote_Cactus.jpg/960px-Peyote_Cactus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Peyote (Lophophora williamsii), a spineless desert cactus native to northern Mexico and southwest Texas",
+        "credit": "U.S. Fish and Wildlife Service",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Cuatro Ciénegas",
+      "url": "https://en.wikipedia.org/wiki/Cuatro_Ci%C3%A9negas"
+    },
+    {
+      "title": "Peyote",
+      "url": "https://en.wikipedia.org/wiki/Peyote"
+    },
+    {
+      "title": "Walter Taylor (archaeologist)",
+      "url": "https://en.wikipedia.org/wiki/Walter_Taylor_(archaeologist)"
+    },
+    {
+      "title": "Chihuahuan Desert",
+      "url": "https://en.wikipedia.org/wiki/Chihuahuan_Desert"
+    }
+  ],
+  "references": [
+    {
+      "title": "Bruhn et al. 1978, Science 199(4336):1437–1438",
+      "url": "https://doi.org/10.1126/science.199.4336.1437"
+    },
+    {
+      "title": "Terry et al. 2006, Journal of Archaeological Science 33(7):1017–1021",
+      "url": "https://doi.org/10.1016/j.jas.2005.11.008"
+    },
+    {
+      "title": "Adovasio & Fry 1976, Economic Botany 30(1):94–96",
+      "url": "https://doi.org/10.1007/BF02866788"
+    },
+    {
+      "title": "El-Seedi et al. 2005, Journal of Ethnopharmacology 101(1–3):238–242",
+      "url": "https://doi.org/10.1016/j.jep.2005.04.022"
+    }
+  ]
+}

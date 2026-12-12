@@ -1,0 +1,104 @@
+{
+  "id": "jirzankal",
+  "name": "Jirzankal Cemetery",
+  "altNames": [
+    "Quman Cemetery",
+    "Ji'erzankale Necropolis"
+  ],
+  "country": "China",
+  "countryCode": "156",
+  "region": "Pamir Mountains, Tashkurgan, Xinjiang",
+  "lat": 37.8483,
+  "lon": 75.2031,
+  "locationPrecision": "exact",
+  "dateStart": -600,
+  "dateEnd": -400,
+  "dateLabel": "c. 600–400 BCE (c. 500 BCE)",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Gas chromatography–mass spectrometry (GC-MS) analysis of charred wooden braziers and burnt stones from the Iron Age Jirzankal Cemetery (c. 500 BCE) on the eastern Pamir Plateau in Xinjiang, China, yielded the earliest direct biochemical evidence of cannabis smoking. Cannabinol (CBN), the oxidative breakdown product of psychoactive THC, was detected in nine of ten braziers and two of four stones, with no cannabidiol (CBD) detected. Researchers interpret the vessels as funerary burners used to heat high-potency cannabis over hot stones during mortuary rites.",
+  "details": [
+    "Excavated over two seasons in 2013–2014 by the Xinjiang Archaeological Team of the Institute of Archaeology, Chinese Academy of Social Sciences (led by Xinhua Wu), the Jirzankal (Quman) Cemetery sits at roughly 3,060–3,080 m above sea level on terraces along the west bank of the Tashkurgan River, northeast of Qushiman Village in Tashkurgan Tajik Autonomous County, Xinjiang. The shaft-chamber burials are marked on the surface by circular stone mounds over one or two stone rings and flanked by long strips of alternating black and white pebbles across four zones (A–D, with 34 tombs concentrated in Zone B). Twelve AMS radiocarbon dates across nine graves span 2750–2340 cal BP (c. 800–390 cal BCE, 2σ), including brazier wood from tomb M15 dated to 2430 ± 30 BP (590–405 cal BCE) and human bone from brazier-bearing tombs M11, M12, and M25 dating between 755 and 400 cal BCE, placing the cemetery's main use around 500 BCE. Grave goods—including wool textiles, eastern Chinese silk fragments, imported glass beads, and a wooden angular harp (konghou)—alongside strontium isotope (87Sr/86Sr) results identifying 10 of 34 sampled individuals as non-local migrants show that Jirzankal served a highly mobile highland community linked to pre-Silk Road trans-Eurasian exchange.",
+    "In 2019, Meng Ren, Zihua Tang, Xinhua Wu, Robert Spengler, Hongen Jiang, Yimin Yang, and Nicole Boivin published GC-MS analyses of organic residues from 10 wooden braziers (nine from Zone B tombs M9, M11, M12, M14, M15, M23, and M25, and one from Zone D tomb M49) and four burnt stones found inside the burners, using exterior brazier surfaces as negative controls and desiccated cannabis (c. 790–520 BCE) from Jiayi Cemetery in Turpan as an ancient chemical reference. While the Jiayi reference specimen preserved cannabinol (CBN), cannabidiol (CBD), and cannabicyclol (CBL), internal charred residues from nine of the ten Jirzankal braziers (all except M23:14) and two of the four stones (from M14 and M25) yielded CBN—the oxidative degradation product of Δ9-tetrahydrocannabinol (THC)—with cannabivarin (CBV) also detected in brazier M25:2. No cannabinoids were detected on any exterior control surface, and neither CBD nor its degradation products appeared in any Jirzankal sample.",
+    "Because wild Cannabis populations typically contain roughly balanced proportions of THC and CBD, the predominance of CBN without detectable CBD led Ren et al. to infer that the burned plants expressed elevated THC concentrations relative to wild lowland hemp—whether via deliberate human selection, cultivation, and hybridization, or through gathering wild high-elevation plants whose cannabinoid synthesis increased as a plastic stress response to intense ultraviolet light, low temperatures, and nutrient-poor mountain soils. Wood-anatomy analysis by Shen et al. (2015) found that whereas most wooden artifacts at Jirzankal were carved from birch (Betula sp.), three of the four juniper (Juniperus) objects were braziers, suggesting aromatic juniper wood may have contributed to the ritual smoke. Together with evidence of fire veneration, angular harps, and cranial perforations or fatal skeletal trauma in several burials, the braziers are interpreted as evidence of mortuary ceremonies involving smoldering psychoactive cannabis smoke, broadly analogous to Herodotus's fifth-century BCE account of Scythian vapour-tents yet integrated directly into graveside funeral rites."
+  ],
+  "findings": [
+    "Excavations in 2013–2014 by the Chinese Academy of Social Sciences uncovered shaft-chamber tombs marked by circular stone mounds and distinctive black-and-white pebble strips across four zones at 3,060–3,080 m elevation.",
+    "Twelve AMS radiocarbon dates across nine graves span 2750–2340 cal BP (c. 800–390 cal BCE, 2σ), with brazier wood from tomb M15 dated to 2430 ± 30 BP (590–405 cal BCE) and human bone from brazier-bearing tombs M11, M12, and M25 spanning 755–400 cal BCE.",
+    "GC-MS analysis identified cannabinol (CBN)—the oxidative metabolite of THC—on the charred interiors of 9 of 10 wooden braziers and 2 of 4 burnt stones across seven tombs (M9, M11, M12, M14, M15, M25, M49), plus cannabivarin (CBV) in brazier M25:2 and zero cannabinoids on exterior controls.",
+    "Absence of detectable cannabidiol (CBD) indicates higher-THC cannabis plants than typical wild lowland hemp, interpreted as reflecting either intentional selection/hybridization or high-altitude environmental stress plasticity.",
+    "Strontium isotope (87Sr/86Sr) analysis of 34 individuals identified 10 non-local migrants, and grave goods such as eastern Chinese silk and a Near Eastern–style angular harp (konghou) document long-distance Pamir exchange networks."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBN",
+        "CBV"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis_sativa",
+      "image": {
+        "file": "File:Cannabis sativa 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cannabis_sativa_2.jpg/960px-Cannabis_sativa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering female Cannabis sativa plant",
+        "credit": "Thayne Tuason",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Jirzankal Cemetery map (Cannabis site).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Jirzankal_Cemetery_map_(Cannabis_site).png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Jirzankal_Cemetery_map_%28Cannabis_site%29.png/960px-Jirzankal_Cemetery_map_%28Cannabis_site%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Location map of the Jirzankal Cemetery site in the eastern Pamir Mountains, Xinjiang, China",
+      "credit": "OpenStreetMap contributors",
+      "license": "ODbL"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Tashkurgan Tajik Autonomous County",
+      "url": "https://en.wikipedia.org/wiki/Tashkurgan_Tajik_Autonomous_County"
+    },
+    {
+      "title": "Pamir Mountains",
+      "url": "https://en.wikipedia.org/wiki/Pamir_Mountains"
+    },
+    {
+      "title": "Cannabis (drug)",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_(drug)"
+    },
+    {
+      "title": "Entheogenic use of cannabis",
+      "url": "https://en.wikipedia.org/wiki/Entheogenic_use_of_cannabis"
+    },
+    {
+      "title": "Cannabis sativa",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_sativa"
+    }
+  ],
+  "references": [
+    {
+      "title": "Ren et al. 2019, Science Advances 5(6):eaaw1391",
+      "url": "https://doi.org/10.1126/sciadv.aaw1391"
+    },
+    {
+      "title": "Ren et al. 2019 (Open Access, PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561734/"
+    },
+    {
+      "title": "Wang et al. 2016, Scientific Reports 6:35162",
+      "url": "https://doi.org/10.1038/srep35162"
+    },
+    {
+      "title": "Shen et al. 2015, PLOS ONE 10(8):e0134847",
+      "url": "https://doi.org/10.1371/journal.pone.0134847"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "bhang-atharvaveda",
+  "name": "Bhang in the Atharvaveda",
+  "altNames": [
+    "Atharvaveda 11.6.15",
+    "Bhaṅgā in the Atharvaveda",
+    "Atharva Veda bhanga"
+  ],
+  "country": "India",
+  "countryCode": "356",
+  "region": "Kuru–Pañcāla (Northern India)",
+  "lat": 29.9657,
+  "lon": 76.837,
+  "locationPrecision": "approximate",
+  "dateStart": -1200,
+  "dateEnd": -1000,
+  "dateLabel": "c. 1200–1000 BCE",
+  "category": "textual",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "While early translators and ethnobotanists such as William Dwight Whitney and George Grierson rendered Vedic bhaṅgá as hemp or cannabis, Sanskrit philologists and historians of Indian medicine including G. Jan Meulenbeld, Dominik Wujastyk, and James McHugh caution that the term is botanically ambiguous in Vedic texts and that unambiguous descriptions of psychoactive cannabis in South Asia do not appear until around the 11th century CE.",
+  "summary": "The Atharvaveda (Śaunaka recension 11.6.15), compiled in northern India's Kuru–Pañcāla heartland c. 1200–1000 BCE, invokes bhaṅgá alongside Soma, darbha grass, and barley among 'five kingdoms of plants' asked to deliver worshippers from distress (aṃhas). Frequently cited since the 1893–1894 Indian Hemp Drugs Commission Report as the earliest South Asian textual reference to psychoactive cannabis (bhang), the passage is treated cautiously by modern philologists and historians of Indian medicine, who debate whether Vedic bhaṅgá denoted psychoactive Cannabis sativa, fiber hemp, or another plant entirely.",
+  "details": [
+    "Compiled during the Early Iron Age in the Kuru–Pañcāla region of northern India (roughly modern Haryana and western Uttar Pradesh), the Atharvaveda preserves hymns of healing, protection, and household ritual across two surviving recensions, the Śaunaka and the Paippalāda. In Śaunaka Atharvaveda 11.6.15, the speaker addresses 'the five kingdoms of plants, having Soma as their chief' (pañca rājyāni vīrudhāṃ somaśreṣṭhāni) and names darbha grass, bhaṅgá, barley (yava), and saha, asking that they 'free us from distress' (te no muñcantv aṃhasaḥ). Popular secondary literature frequently miscites this verse as 11.8.15 or retroactively attaches later folk epithets such as 'joy-giver' (ānandadā), though the hymn itself names only four specific plants within five broader botanical classes and contains no description of psychoactive intoxication or beverage preparation.",
+    "In associated Atharvan protective hymns and the Kauśika Sūtra ritual manual, plants including bhaṅgá appear in apotropaic charms and amulets directed against affliction (such as viṣkandha) rather than in explicit narratives of visionary or ecstatic consumption. The 14th-century CE Vedic commentator Sāyaṇa glossed bhaṅga in Vedic passages as a type of wild grass rather than an intoxicant. Separately, archaeobotanical studies in northern India—such as K. S. Saraswat's analysis of Bronze and Iron Age remains from Senuwar in Bihar—have documented physical Cannabis sativa remains in the subcontinent during the second to first millennia BCE, establishing the plant's regional presence without directly confirming psychoactive ritual use in Vedic hymns.",
+    "Modern scholarly interest in the passage stems largely from George Abraham Grierson's philological appendix to the British colonial Indian Hemp Drugs Commission Report (1893–1894), alongside translations by Ralph T. H. Griffith and William Dwight Whitney that rendered bhaṅgá as 'hemp.' Ethnobotanists and cannabis historians (such as Mia Touw in 1981 and Ethan Russo in 2007) have cited AVŚ 11.6.15 as early evidence for the sacred status of cannabis in South Asia. By contrast, historians of Āyurveda and South Asian intoxicants—most notably G. Jan Meulenbeld (1989), Dominik Wujastyk (2002), and James McHugh (2021)—stress that early uses of bhaṅgá (etymologically related to the root bhañj, 'to break,' consistent with fiber-bearing hemp) lack diagnostic botanical or pharmacological detail, and observe that unambiguous Sanskrit descriptions of intoxicating cannabis preparations do not appear until around the 11th century CE (for example, in Vaṅgasena's Cikitsāsārasaṅgraha)."
+  ],
+  "findings": [
+    "Atharvaveda (Śaunaka 11.6.15) invokes bhaṅgá alongside darbha grass, barley, and saha under Soma as chief of the 'five kingdoms of plants' to deliver worshippers from distress (aṃhas).",
+    "Early translators and colonial-era compilers (William Dwight Whitney, Ralph T. H. Griffith, George Grierson) rendered bhaṅgá as hemp or cannabis, anchoring claims of Vedic bhang use c. 1200–1000 BCE.",
+    "Medieval commentator Sāyaṇa glossed Vedic bhaṅga as a wild grass, while historians of Indian medicine (Meulenbeld, Wujastyk, McHugh) argue that unambiguous textual evidence for psychoactive cannabis in South Asia begins only around the 11th century CE.",
+    "Popular secondary accounts often miscite the passage as Atharvaveda 11.8.15 and merge it with 19th-century folk epithets documented in the 1893–1894 Indian Hemp Drugs Commission Report."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis_sativa",
+      "image": {
+        "file": "File:Cannabis sativa 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cannabis_sativa_2.jpg/960px-Cannabis_sativa_2.jpg",
+        "caption": "Flowering female Cannabis sativa plant",
+        "credit": "Thayne Tuason",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Atharva-Veda samhita page 471 illustration.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Atharva-Veda_samhita_page_471_illustration.png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Atharva-Veda_samhita_page_471_illustration.png/960px-Atharva-Veda_samhita_page_471_illustration.png",
+      "caption": "Folio 187a of the birch-bark Codex Cashmiriensis (Paippalāda recension of the Atharvaveda), reproduced in Whitney and Lanman's 1905 Harvard Oriental Series edition",
+      "credit": "William Dwight Whitney / Charles Rockwell Lanman",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Portrait of the Atharvaveda, by a Mewar court-artist, ca.1720.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Atharvaveda,_by_a_Mewar_court-artist,_ca.1720.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Portrait_of_the_Atharvaveda%2C_by_a_Mewar_court-artist%2C_ca.1720.jpg",
+      "caption": "Personified portrait of the Atharvaveda by a Mewar court artist, c. 1720 CE",
+      "credit": "Mewar court artist (c. 1720)",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Photo of bhang drinkers, from the Indian Hemp Drugs Commission report, 1893.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Photo_of_bhang_drinkers,_from_the_Indian_Hemp_Drugs_Commission_report,_1893.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Photo_of_bhang_drinkers%2C_from_the_Indian_Hemp_Drugs_Commission_report%2C_1893.jpg",
+      "caption": "Photograph of bhang drinkers from the Indian Hemp Drugs Commission Report (1893–1894), in which George Grierson compiled early Sanskrit bhaṅgā citations",
+      "credit": "NLS",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Atharvaveda",
+      "url": "https://en.wikipedia.org/wiki/Atharvaveda"
+    },
+    {
+      "title": "Bhang",
+      "url": "https://en.wikipedia.org/wiki/Bhang"
+    },
+    {
+      "title": "Cannabis in India",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_in_India"
+    },
+    {
+      "title": "Indian Hemp Drugs Commission",
+      "url": "https://en.wikipedia.org/wiki/Indian_Hemp_Drugs_Commission"
+    }
+  ],
+  "references": [
+    {
+      "title": "McHugh 2021, An Unholy Brew: Alcohol in Indian History and Religions (OUP)",
+      "url": "https://doi.org/10.1093/oso/9780199375936.001.0001"
+    },
+    {
+      "title": "Russo 2007, Chemistry & Biodiversity 4(8): 1614–1648",
+      "url": "https://doi.org/10.1002/cbdv.200790144"
+    },
+    {
+      "title": "Touw 1981, Journal of Psychoactive Drugs 13(1): 23–34",
+      "url": "https://doi.org/10.1080/02791072.1981.10471447"
+    },
+    {
+      "title": "McPartland, Hegman & Long 2019, Vegetation History and Archaeobotany 28: 691–702",
+      "url": "https://doi.org/10.1007/s00334-019-00731-8"
+    }
+  ]
+}

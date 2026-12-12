@@ -1,0 +1,109 @@
+{
+  "id": "cueva-del-chileno",
+  "name": "Cueva del Chileno ritual bundle",
+  "altNames": [
+    "Lípez ritual bundle"
+  ],
+  "country": "Bolivia",
+  "countryCode": "068",
+  "region": "Sora Valley, Lípez Altiplano, Potosí",
+  "lat": -21.95,
+  "lon": -67.05,
+  "locationPrecision": "approximate",
+  "dateStart": 905,
+  "dateEnd": 1170,
+  "dateLabel": "c. 905–1170 CE",
+  "category": "residue",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "A leather bundle from a rock shelter in the high Bolivian Andes held snuffing tablets, a snuff tube and a pouch stitched from three fox snouts. The pouch contained traces of at least five psychoactive compounds, including DMT, harmine, bufotenine and cocaine — evidence of ayahuasca-like plant combinations a thousand years ago.",
+  "details": [
+    "The bundle was found in 2008–2010 by José Capriles and colleagues in Cueva del Chileno, a rock shelter at about 3,900 m used for burials and offerings by people of the Tiwanaku sphere. It contained two carved wooden snuffing tablets, a snuff tube with braided hair, a spatula of llama bone and the fox-snout pouch.",
+    "Melissa Miller and colleagues analysed scrapings from the pouch by liquid chromatography–tandem mass spectrometry (2019). They identified cocaine, benzoylecgonine, bufotenine, harmine and dimethyltryptamine, and possibly psilocin.",
+    "Harmine (from Banisteriopsis caapi) inhibits the enzyme that breaks down DMT, so the mix implies deliberate pharmacological knowledge. The plants came from lowland forests far from the site, pointing to long-distance trade networks of ritual specialists."
+  ],
+  "findings": [
+    "Fox-snout pouch with DMT, harmine, bufotenine, cocaine and benzoylecgonine traces",
+    "Two carved wooden snuffing tablets and a snuff tube",
+    "Llama-bone spatulas and dyed textiles"
+  ],
+  "plants": [
+    {
+      "common": "Ayahuasca vine",
+      "scientific": "Banisteriopsis caapi",
+      "compounds": [
+        "harmine",
+        "harmaline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi",
+      "image": {
+        "file": "File:Banisteriopsis caapi flower.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Banisteriopsis_caapi_flower.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Banisteriopsis_caapi_flower.jpg/960px-Banisteriopsis_caapi_flower.jpg",
+        "caption": "Banisteriopsis caapi flower",
+        "credit": "Maria Gabriela Yejo",
+        "license": "CC0"
+      }
+    },
+    {
+      "common": "Vilca / cebil",
+      "scientific": "Anadenanthera colubrina",
+      "compounds": [
+        "bufotenine",
+        "DMT"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Anadenanthera_colubrina",
+      "image": {
+        "file": "File:Anadenanthera colubrina tree.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Anadenanthera_colubrina_tree.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Anadenanthera_colubrina_tree.jpg",
+        "caption": "Anadenanthera colubrina tree",
+        "credit": "João Medeiros",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "common": "Coca",
+      "scientific": "Erythroxylum coca",
+      "compounds": [
+        "cocaine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Coca",
+      "image": {
+        "file": "File:Coca (Erythroxylum coca) en Meta (Colombia) 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Coca_(Erythroxylum_coca)_en_Meta_(Colombia)_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Coca_%28Erythroxylum_coca%29_en_Meta_%28Colombia%29_2.jpg/960px-Coca_%28Erythroxylum_coca%29_en_Meta_%28Colombia%29_2.jpg",
+        "caption": "Coca leaves",
+        "credit": "Danna Guevara",
+        "license": "CC BY 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Laguna Hedionda, Bolivia, 2016-02-03, DD 50.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Laguna_Hedionda,_Bolivia,_2016-02-03,_DD_50.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Laguna_Hedionda%2C_Bolivia%2C_2016-02-03%2C_DD_50.JPG/960px-Laguna_Hedionda%2C_Bolivia%2C_2016-02-03%2C_DD_50.JPG",
+      "caption": "The Lípez Altiplano, south-western Bolivia (region of the site)",
+      "credit": "Diego Delso",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Cueva del Chileno",
+      "url": "https://en.wikipedia.org/wiki/Cueva_del_Chileno"
+    },
+    {
+      "title": "Ayahuasca",
+      "url": "https://en.wikipedia.org/wiki/Ayahuasca"
+    }
+  ],
+  "references": [
+    {
+      "title": "Miller et al. 2019, 'Chemical evidence for the use of multiple psychotropic plants in a 1,000-year-old ritual bundle from South America', PNAS 116(23)",
+      "url": "https://doi.org/10.1073/pnas.1902174116"
+    }
+  ]
+}

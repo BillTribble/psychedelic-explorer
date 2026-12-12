@@ -1,0 +1,121 @@
+{
+  "id": "yanghai",
+  "name": "Yanghai Tombs",
+  "altNames": [
+    "Yanghai Cemetery",
+    "Yanghai Tomb M90"
+  ],
+  "country": "China",
+  "countryCode": "156",
+  "region": "Turpan Basin, Xinjiang",
+  "lat": 42.8192,
+  "lon": 89.6624,
+  "locationPrecision": "exact",
+  "dateStart": -750,
+  "dateEnd": -750,
+  "dateLabel": "c. 750 BCE (c. 2700 BP)",
+  "category": "burial",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Excavations at the Iron Age Yanghai Cemetery in Xinjiang's Turpan Basin uncovered Tomb M90, the burial of an adult male interpreted as a shaman, accompanied by 789 g of exceptionally preserved Cannabis sativa. Botanical, chromatographic, and genetic analyses confirmed high-THC drug-type cannabis dating to roughly 2,700 BP (c. 750 BCE).",
+  "details": [
+    "During archaeological excavations begun in 2003 by the Xinjiang Institute of Cultural Relics and Archaeology and Turpan cultural heritage teams, Tomb M90 in Zone I (No. 1 Plateau) of the Yanghai Cemetery yielded the desiccated burial of a roughly 45-year-old male of the Iron Age Subeshi (Subeixi) culture, linked historically to the Gushi (Jushi) people. Placed in a leather basket and a wooden bowl near the deceased's head and feet were 789 g of dried cannabis plant matter preserved by the hyper-arid desert climate of the Turpan Basin. Accompanying grave goods—including a wooden konghou harp, horse bridles, and archery equipment—led researchers to interpret the individual as a high-status ritual specialist or shaman.",
+    "Initial archaeobotanical reporting by Hong-En Jiang and colleagues (2006) described the find as roughly 2,500 years old, whereas subsequent radiocarbon calibration, dendrochronological correlation, and artifact typology reported by Ethan B. Russo, Jiang, and an international team (2008) placed Tomb M90 at approximately 2,700 BP (c. 750 BCE). Microscopy showed the cache consisted almost exclusively of female flowering tops, leaves, and seeds, with coarse stalks and male parts removed. Using high-performance liquid chromatography (HPLC), gas chromatography–mass spectrometry (GC-MS), and PCR sequencing of the tetrahydrocannabinolic acid (THCA) synthase gene, Russo et al. identified residual delta-9-tetrahydrocannabinol (THC), its primary oxidation product cannabinol (CBN), propyl cannabinoids, and low cannabidiol (CBD) levels consistent with cultivated psychoactive cannabis rather than wild hemp.",
+    "Because both the morphological preparation and the cannabinoid profile indicate intentional selection for pharmacological potency, Yanghai Tomb M90 provides direct physical evidence of psychoactive cannabis use in first-millennium BCE Central Asia. Unlike later Iron Age burials at Jirzankal Cemetery in the Pamir Mountains, however, no wooden braziers or smoking pipes were recovered inside Tomb M90. Wear inside the accompanying wooden bowl suggests the plant material was pounded or ground, leaving open whether it was ingested orally, prepared medicinally, or burned outside the excavated burial context."
+  ],
+  "findings": [
+    "789 g of desiccated Cannabis sativa plant material recovered from a leather basket and a wooden bowl inside Tomb M90.",
+    "Carefully processed female inflorescences, bracts, and seeds with coarse stems and male flowers removed, indicating selective harvesting for potency.",
+    "HPLC and GC-MS analyses detected THC, CBN (its oxidative breakdown product), propyl cannabinoids, and a high-THC/low-CBD chemotype.",
+    "PCR DNA analysis recovered ancient THCA synthase gene sequences from the preserved plant tissue.",
+    "Grave goods—including a konghou harp, bridles, archery gear, and the cannabis cache—led excavators to interpret the c. 45-year-old male as a shaman; wooden bowl wear indicates grinding, though no smoking apparatus was found in the tomb."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBN",
+        "THCV",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis_sativa",
+      "image": {
+        "file": "File:Cannabis sativa 2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Cannabis_sativa_2.jpg/960px-Cannabis_sativa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering female Cannabis sativa plant",
+        "credit": "Thayne Tuason",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Perspective drawing of M90 in No.1 Plateau, Yanghai Cemetery.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Perspective_drawing_of_M90_in_No.1_Plateau,_Yanghai_Cemetery.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Perspective_drawing_of_M90_in_No.1_Plateau%2C_Yanghai_Cemetery.jpg/960px-Perspective_drawing_of_M90_in_No.1_Plateau%2C_Yanghai_Cemetery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Perspective drawing of Tomb M90 in No. 1 Plateau (Zone I), Yanghai Cemetery, where the 789 g cannabis cache was excavated",
+      "credit": "Hiroooooo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:萨满巫师干尸 吐鲁番博物馆.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%E8%90%A8%E6%BB%A1%E5%B7%AB%E5%B8%88%E5%B9%B2%E5%B0%B8_%E5%90%90%E9%B2%81%E7%95%AA%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%E8%90%A8%E6%BB%A1%E5%B7%AB%E5%B8%88%E5%B9%B2%E5%B0%B8_%E5%90%90%E9%B2%81%E7%95%AA%E5%8D%9A%E7%89%A9%E9%A6%86.jpg/960px-%E8%90%A8%E6%BB%A1%E5%B7%AB%E5%B8%88%E5%B9%B2%E5%B0%B8_%E5%90%90%E9%B2%81%E7%95%AA%E5%8D%9A%E7%89%A9%E9%A6%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Mummified burial interpreted as a shaman from Yanghai Cemetery, displayed at the Turpan Museum",
+      "credit": "HaziiDozen",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Wooden objects, Yanghai cemetery, Subeshi culture.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wooden_objects,_Yanghai_cemetery,_Subeshi_culture.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Wooden_objects%2C_Yanghai_cemetery%2C_Subeshi_culture.jpg/960px-Wooden_objects%2C_Yanghai_cemetery%2C_Subeshi_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Desiccated wooden artifacts excavated from Yanghai Cemetery (Subeshi culture)",
+      "credit": "Hongen Jiang, Cheng-Sen Li, […], and Ye-Ming Cheng",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Subeshi culture map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Subeshi_culture_map.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Subeshi_culture_map.jpg/960px-Subeshi_culture_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Map of Subeshi culture cemeteries in the Turpan Basin, including Yanghai",
+      "credit": "Patrick Wertmann a, Maria Yibulayinmu b, Mayke Wagner c, Chris Taylor d, Samira Müller a, Dongliang Xu b, Irina Elkina e, Christian Leipe f g, Yonghong Deng b, Pavel E. Tarasov",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Subeshi culture",
+      "url": "https://en.wikipedia.org/wiki/Subeshi_culture"
+    },
+    {
+      "title": "Jushi Kingdom",
+      "url": "https://en.wikipedia.org/wiki/Jushi_Kingdom"
+    },
+    {
+      "title": "History of cannabis",
+      "url": "https://en.wikipedia.org/wiki/History_of_cannabis"
+    },
+    {
+      "title": "Cannabis sativa",
+      "url": "https://en.wikipedia.org/wiki/Cannabis_sativa"
+    }
+  ],
+  "references": [
+    {
+      "title": "Russo et al. 2008, Journal of Experimental Botany 59(15)",
+      "url": "https://doi.org/10.1093/jxb/ern260"
+    },
+    {
+      "title": "Jiang et al. 2006, Journal of Ethnopharmacology 108(3)",
+      "url": "https://doi.org/10.1016/j.jep.2006.05.034"
+    },
+    {
+      "title": "Ren et al. 2019, Science Advances 5(6)",
+      "url": "https://doi.org/10.1126/sciadv.aaw1391"
+    }
+  ]
+}

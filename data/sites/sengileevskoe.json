@@ -1,0 +1,110 @@
+{
+  "id": "sengileevskoe",
+  "name": "Sengileevskoe-2 kurgan (Scythian gold vessels)",
+  "altNames": [
+    "Kurgan Sengileevskoe-2",
+    "Sengileevskoye-2",
+    "Сенгилеевское-2"
+  ],
+  "country": "Russia",
+  "countryCode": "643",
+  "region": "Stavropol Krai, North Caucasus",
+  "lat": 45.0378,
+  "lon": 41.7414,
+  "locationPrecision": "approximate",
+  "dateStart": -400,
+  "dateEnd": -300,
+  "dateLabel": "4th century BCE",
+  "category": "residue",
+  "evidence": "moderate",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Rescue excavations in 2013 at the Sengileevskoe-2 Scythian kurgan near Stavropol uncovered an intact stone-lined chamber holding roughly 3.2 kg of 4th-century BCE solid gold artifacts. Sticky black residue inside two bucket-shaped gold vessels tested positive for opium and cannabis in Stavropol forensic laboratory analyses, widely compared to Herodotus's account of Scythian hemp rituals.",
+  "details": [
+    "In the summer of 2013, ahead of power-line construction in Shpakovsky District (Stavropol Krai, near Sengileevskoe and Tonnelny), Russian archaeologist Andrey Belinski led rescue excavations at Kurgan 1 of the Sengileevskoe-2 necropolis, later collaborating with German archaeologists Anton Gass and Hermann Parzinger (Berlin / Excellence Cluster Topoi). Although the central mound had been disturbed by nineteenth-century looters, a sealed rectangular stone-lined chamber beneath a clay layer yielded roughly 3.2 kg of solid gold objects dated stylistically to the 4th century BCE, including two inverted bucket-shaped vessels with relief scenes of Scythian warriors, griffins, and stags, three small gold cups, neck rings, bracelets, and a heavy finger ring.",
+    "Because the mound contained no primary royal skeleton—only scattered finger and rib bones of a teenager—Gass and Belinski interpreted Sengileevskoe-2 as a monumental cenotaph or commemorative ritual site. Forensic criminologists in Stavropol analysed sticky black organic coatings from the interiors of the gold vessels and reported traces of both opium and cannabis. Observing no burn or soot marks on the gold itself, the excavators proposed that a strong liquid opium preparation was brewed or drunk from the vessels while cannabis was burned nearby, echoing Herodotus's 5th-century BCE description (Histories IV.73–75) of Scythian funerary purification ceremonies.",
+    "Chronology for the chamber rests on stylistic and typological dating of the Greek-crafted Scythian goldwork rather than published radiocarbon dates from the find itself. While the results were featured in National Geographic (2015) and Archaeology (2016) and integrated into Topoi's broader geophysical work on North Caucasian kurgans, full peer-reviewed GC-MS or LC-MS chromatograms and soil-blank controls for the regional forensic tests have not been published in an international archaeometric journal, leaving the chemical identifications preliminary."
+  ],
+  "findings": [
+    "Sealed stone-lined chamber beneath a clay layer in a partially looted 4th-century BCE Scythian kurgan",
+    "Roughly 3.2 kg of solid gold artifacts, including two inverted relief-decorated bucket-shaped vessels and three smaller gold cups",
+    "Interior black organic residues reported positive for opium and cannabis by Stavropol forensic analysts",
+    "Absence of charring on the gold vessels led excavators to propose a liquid opium preparation alongside nearby cannabis burning",
+    "Lack of a primary burial (only scattered teenage finger and rib bones) suggests a ritual cenotaph or commemorative monument"
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD",
+        "CBN"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg",
+        "caption": "Botanical illustration of Cannabis sativa (male and female plants) from Köhler's Medizinal-Pflanzen (1887)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Opium poppy",
+      "scientific": "Papaver somniferum",
+      "compounds": [
+        "Morphine",
+        "Codeine",
+        "Thebaine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+      "image": {
+        "file": "File:Papaver somniferum flowers.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg",
+        "caption": "Flowering opium poppy (Papaver somniferum)",
+        "credit": "tanja niggendijker from apeldoorn, the netherlands",
+        "license": "CC BY 2.0"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Scythian culture",
+      "url": "https://en.wikipedia.org/wiki/Scythian_culture"
+    },
+    {
+      "title": "Scythians",
+      "url": "https://en.wikipedia.org/wiki/Scythians"
+    },
+    {
+      "title": "Cannabis",
+      "url": "https://en.wikipedia.org/wiki/Cannabis"
+    },
+    {
+      "title": "Papaver somniferum",
+      "url": "https://en.wikipedia.org/wiki/Papaver_somniferum"
+    },
+    {
+      "title": "Herodotus",
+      "url": "https://en.wikipedia.org/wiki/Herodotus"
+    }
+  ],
+  "references": [
+    {
+      "title": "Fassbinder, Gass, Hofmann, Belinskij & Parzinger 2015, Archaeologia Polona 53 (pp. 280–284)",
+      "url": "https://rcin.org.pl/dlibra/publication/67954"
+    },
+    {
+      "title": "Excellence Cluster Topoi — Project B-2-4: Scythian Tombs (Sengileevskoe-2)",
+      "url": "https://www.topoi.org/project/b-2-4/"
+    },
+    {
+      "title": "Curry 2016, Archaeology 69(4) — Rites of the Scythians",
+      "url": "https://archaeology.org/issues/july-august-2016/features/rites-of-the-scythians/"
+    }
+  ]
+}

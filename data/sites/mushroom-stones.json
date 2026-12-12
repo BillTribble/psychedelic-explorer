@@ -1,0 +1,116 @@
+{
+  "id": "mushroom-stones",
+  "name": "Maya mushroom stones",
+  "altNames": [
+    "Piedras-hongo",
+    "Mesoamerican mushroom stones",
+    "Kaminaljuyu mushroom stones"
+  ],
+  "country": "Guatemala",
+  "countryCode": "320",
+  "region": "Highland Guatemala (Kaminaljuyu)",
+  "lat": 14.6328,
+  "lon": -90.5491,
+  "locationPrecision": "exact",
+  "dateStart": -1000,
+  "dateEnd": 900,
+  "dateLabel": "c. 1000 BCE–900 CE",
+  "category": "artifact",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Ulrich Köhler (1976) and skeptical archaeologists dispute Stephan F. de Borhegyi and R. Gordon Wasson's entheogenic mushroom-cult hypothesis, arguing that many mushroom stones served utilitarian functions such as potters' molds or anvils and noting the absence of direct chemical residue.",
+  "summary": "Hundreds of carved volcanic stone sculptures shaped like mushrooms—often bearing anthropomorphic or animal effigies such as jaguars and birds—have been recovered across highland Guatemala, with key excavated contexts at Kaminaljuyu. Ethnomycologists R. Gordon Wasson and Stephan F. de Borhegyi interpreted them as cultic emblems of psychoactive Psilocybe (or Amanita) mushroom rituals, though their precise function remains actively debated.",
+  "details": [
+    "First brought to scholarly notice by German geographer Carl Sapper in 1898 (who initially viewed them as phallic symbols), Mesoamerican mushroom stones (piedras-hongo) number over 300 documented specimens concentrated in the Guatemalan highlands and Pacific piedmont. The best-provenienced examples come from excavations at Kaminaljuyu by Edwin M. Shook and Alfred V. Kidder (1952) and later Japanese-Guatemalan expeditions cataloged by Kuniaki Ohi and Miguel F. Torres (1994), including a notable Verbena cemetery cache pairing nine miniature mushroom stones with nine miniature metates and manos.",
+    "Stephan F. de Borhegyi (1957, 1961, 1963) classified the corpus into four stylistic types (A–D) spanning the Preclassic through Late Classic periods (c. 1000 BCE–900 CE), associating early grooved-cap Type B stones with Kaminaljuyu's Verbena phase and later tripod and effigy variants with ballgame and sacrificial imagery. Subsequent Bayesian radiocarbon revisions of Kaminaljuyu's stratigraphy place the Verbena phase closer to c. 75 BCE–200 CE, narrowing the earliest securely dated tomb contexts relative to Borhegyi's 1000 BCE estimate. Collaboration with ethnomycologist R. Gordon Wasson and field surveys by mycologists Bernard Lowy (1971) and Gastón Guzmán documented native psychoactive Psilocybe species (such as Psilocybe mexicana) in the Guatemalan highlands alongside colonial and linguistic mushroom references.",
+    "Because soft-bodied fungi rarely survive in tropical highland soils and no psilocybin or alkaloid residues have been detected on the stones, the entheogenic cult hypothesis rests on morphological, contextual, and ethnographic inference. Critics such as anthropologist Ulrich Köhler (1976) argued that plain and worn specimens could have served as utilitarian potters' molds or anvils for shaping ceramic vessels, whereas defenders point to the elaborate basalt carvings, heavy weight (7–9 kg), and burial or ritual-cache associations as inconsistent with everyday workshop tools."
+  ],
+  "findings": [
+    "Over 300 stone and ceramic mushroom-shaped sculptures documented across Mesoamerica, heavily concentrated in highland Guatemala and centered chronologically from the Preclassic to Classic periods.",
+    "Kaminaljuyu Verbena cemetery cache combining nine miniature mushroom stones with nine miniature metates and manos, interpreted by Borhegyi (1961) as grinding equipment for ritual preparation and symbolic of the Nine Lords of the Night.",
+    "Excavated Type B grooved-cap mushroom stones and carved jaguar or avian effigy specimens from sealed Preclassic funerary and architectural contexts at Kaminaljuyu (Mound E-III-3 and Burial 3).",
+    "Native psilocybin-containing fungi, including Psilocybe mexicana, documented in highland Guatemala by Bernard Lowy (1971) and Gastón Guzmán, alongside linguistic survivals linking sacred mushrooms to thunder and lightning.",
+    "No direct chemical residue or archaeobotanical spore evidence has been recovered from the stone surfaces, leaving utilitarian (potter's mold) and ceremonial interpretations unresolved."
+  ],
+  "plants": [
+    {
+      "common": "Psilocybe mexicana",
+      "scientific": "Psilocybe mexicana",
+      "compounds": [
+        "psilocybin",
+        "psilocin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_mexicana",
+      "image": {
+        "file": "File:Psilocybe mexicana Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_mexicana_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Psilocybe_mexicana_Veracruz.jpg/960px-Psilocybe_mexicana_Veracruz.jpg",
+        "caption": "Psilocybe mexicana growing in highland grassland (c. 1,600 m elevation), Veracruz, Mexico",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Escultura en forma de fong, Kaminaljuyú, museu d'Arqueologia i Etnologia, Guatemala.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Escultura_en_forma_de_fong,_Kaminaljuy%C3%BA,_museu_d%27Arqueologia_i_Etnologia,_Guatemala.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Escultura_en_forma_de_fong%2C_Kaminaljuy%C3%BA%2C_museu_d%27Arqueologia_i_Etnologia%2C_Guatemala.jpg/960px-Escultura_en_forma_de_fong%2C_Kaminaljuy%C3%BA%2C_museu_d%27Arqueologia_i_Etnologia%2C_Guatemala.jpg",
+      "caption": "Basalt mushroom stone with bird-like features from Kaminaljuyu (Late Preclassic, c. 300 BCE–250 CE), Museo Nacional de Arqueología y Etnología, Guatemala",
+      "credit": "Joanbanjo",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Pierre-champignon - Maya Préclassique.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre-champignon_-_Maya_Pr%C3%A9classique.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pierre-champignon_-_Maya_Pr%C3%A9classique.jpg/960px-Pierre-champignon_-_Maya_Pr%C3%A9classique.jpg",
+      "caption": "Preclassic Maya carved volcanic mushroom stone from Guatemala (c. 300 BCE–250 CE), Musée du quai Branly – Jacques Chirac, Paris",
+      "credit": "JackyM59",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Pierre-champignon (Guatemala - Maya).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Pierre-champignon_(Guatemala_-_Maya).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pierre-champignon_%28Guatemala_-_Maya%29.jpg/960px-Pierre-champignon_%28Guatemala_-_Maya%29.jpg",
+      "caption": "Carved stone mushroom effigy from Guatemala (c. 300 BCE–250 CE), Musée du quai Branly – Jacques Chirac, Paris",
+      "credit": "JackyM59",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Kaminaljuyu",
+      "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+    },
+    {
+      "title": "Entheogenics and the Maya",
+      "url": "https://en.wikipedia.org/wiki/Entheogenics_and_the_Maya"
+    },
+    {
+      "title": "Entheogenic drugs and the archaeological record",
+      "url": "https://en.wikipedia.org/wiki/Entheogenic_drugs_and_the_archaeological_record"
+    },
+    {
+      "title": "Psilocybe mexicana",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe_mexicana"
+    }
+  ],
+  "references": [
+    {
+      "title": "Borhegyi 1961, \"Miniature Mushroom Stones from Guatemala,\" American Antiquity 26(4): 498–504",
+      "url": "https://doi.org/10.2307/278737"
+    },
+    {
+      "title": "Lowy 1971, \"New Records of Mushroom Stones from Guatemala,\" Mycologia 63(5): 983–993",
+      "url": "https://doi.org/10.1080/00275514.1971.12019194"
+    },
+    {
+      "title": "Köhler 1976, \"Mushrooms, Drugs, and Potters: A New Approach to the Function of Precolumbian Mesoamerican Mushroom Stones,\" American Antiquity 41(2): 145–153",
+      "url": "https://doi.org/10.2307/279165"
+    },
+    {
+      "title": "Carod-Artal 2015, \"Hallucinogenic drugs in pre-Columbian Mesoamerican cultures,\" Neurología 30(1): 42–49",
+      "url": "https://doi.org/10.1016/j.nrl.2011.07.003"
+    }
+  ]
+}

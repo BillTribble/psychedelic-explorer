@@ -1,0 +1,158 @@
+{
+  "id": "eleusis",
+  "name": "Eleusinian Mysteries",
+  "altNames": [
+    "Sanctuary of Eleusis",
+    "Sanctuary of Demeter and Kore",
+    "Telesterion at Eleusis",
+    "Elefsina"
+  ],
+  "country": "Greece",
+  "countryCode": "300",
+  "region": "Attica",
+  "lat": 38.0408,
+  "lon": 23.5386,
+  "locationPrecision": "exact",
+  "dateStart": -1500,
+  "dateEnd": 392,
+  "dateLabel": "c. 1500 BCE – 392 CE",
+  "category": "textual",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Classical historians including Walter Burkert and Jan N. Bremmer dispute the 1978 Wasson–Hofmann–Ruck hypothesis that the Eleusinian kykeon contained psychoactive ergot (Claviceps purpurea), noting the absence of direct chemical or textual proof at Eleusis and arguing that prolonged fasting, sensory contrast, and ritual staging explain the initiates' experiences.",
+  "summary": "The Eleusinian Mysteries were annual Panhellenic initiation rites dedicated to Demeter and Persephone at the Sanctuary of Eleusis in Attica, Greece, with Bronze Age roots and continuous worship until Emperor Theodosius I closed pagan sanctuaries in 392 CE. Before entering the Telesterion initiation hall, initiates broke a ritual fast by drinking kykeon, described in the Homeric Hymn to Demeter as a mixture of barley, water, and pennyroyal (Mentha pulegium). Since 1978, ethnobotanists and chemists have proposed that the brew was spiked with psychoactive ergot (Claviceps purpurea)—a hypothesis supported in 2026 by experimental alkaline-hydrolysis chemistry, though still disputed by mainstream classicists due to the lack of direct residue evidence at Eleusis.",
+  "details": [
+    "Systematic excavations by the Archaeological Society of Athens under Constantinos Kouroniotis, John Travlos, and George E. Mylonas, followed by Michael B. Cosmopoulos's stratigraphic re-evaluation (2015), established that the earliest cultic structures beneath the Telesterion—notably Megaron B—date to the Mycenaean Late Helladic IIB–IIIA1 period (c. 1450–1400 BCE, within a broader c. 1500 BCE horizon). Over subsequent centuries, the sanctuary expanded into a major Panhellenic complex centered on the roofed Telesterion ('Hall of Initiation') and its inner Anaktoron, operating until Theodosius I's anti-pagan decrees in 392 CE and the Visigothic sack under Alaric I in 395–396 CE.",
+    "Because initiates were bound under penalty of death not to divulge the core aporrheta ('unrepeatable' rites comprising dromena, deiknumena, and legomena), modern reconstruction relies on sanctuary architecture, iconography such as the 4th-century BCE Ninnion Tablet and 5th-century BCE Great Eleusinian Relief, and brief ancient literary references. Before entering the Telesterion, initiates recited a formula preserved by Clement of Alexandria ('I have fasted, I have drunk the kykeon...'), and the Homeric Hymn to Demeter (c. 650 BCE) identifies kykeon's ingredients as barley meal, water, and pennyroyal (Mentha pulegium).",
+    "In The Road to Eleusis (1978), R. Gordon Wasson, Albert Hofmann, and Carl A. P. Ruck interpreted the Mysteries' reported nocturnal visions as pharmacologically induced by water-soluble alkaloids from ergot (Claviceps purpurea) parasitizing barley. Addressing objections that raw ergot causes fatal ergotism, Peter Webster, Daniel M. Perrine, and Ruck (2000) proposed ancient alkaline extraction, and in 2026 Romanos K. Antonopoulos and colleagues demonstrated using 1H-NMR and UHPLC/Q-TOF-HRMS that treating ergot with wood-ash lye (pH 12.5) hydrolyzes toxic ergopeptides into psychoactive lysergic acid amide (LSA/ergine). Proponents also cite archaeobotanical analyses by Jordi Juan-Tresserras at Mas Castellar de Pontós in Catalonia—a sanctuary linked to Demeter and Kore outside Greece—where ergot remains were reported in a ritual vessel and human dental calculus.",
+    "Mainstream classical scholars, including Walter Burkert, Albert Henrichs, and Jan N. Bremmer, remain skeptical of the entheogenic interpretation. Critics emphasize that no ergot alkaloids or psychoactive plant residues have been detected at Eleusis itself, that ancient authors and Christian polemicists never mention intoxication or ergot toxicity across nearly two millennia of mass initiations, and that prolonged fasting, physical exhaustion during the procession from Athens, torchlight emerging from total darkness, and communal ritual expectation sufficiently explain the transformative awe of the Mysteries."
+  ],
+  "findings": [
+    "Mycenaean Megaron B and cultic deposits beneath the Telesterion dated to Late Helladic IIB–IIIA1 (c. 1450–1400 BCE) by Michael B. Cosmopoulos, documenting Bronze Age ritual continuity prior to the classical sanctuary.",
+    "Monumental Telesterion initiation hall and central Anaktoron excavated by Constantinos Kouroniotis, John Travlos, and George E. Mylonas, confirming large-scale nocturnal mystery rites operating until 392 CE.",
+    "Iconographic artifacts excavated at Eleusis—including the 5th-century BCE Great Eleusinian Relief and the 4th-century BCE Ninnion Tablet—depicting sacred grain offerings, kernoi vessels, and initiation processions.",
+    "Ancient textual descriptions of the kykeon (barley, water, and Mentha pulegium in the Homeric Hymn to Demeter; fasting formula in Clement of Alexandria), interpreted by Wasson, Hofmann, and Ruck (1978) as a vehicle for ergot alkaloids.",
+    "Experimental chemistry by Antonopoulos et al. (2026) using 1H-NMR and UHPLC/Q-TOF-HRMS demonstrating that wood-ash lye converts toxic ergot ergopeptides into psychoactive LSA, though direct chemical proof from Eleusis itself remains absent."
+  ],
+  "plants": [
+    {
+      "common": "Ergot",
+      "scientific": "Claviceps purpurea",
+      "compounds": [
+        "Lysergic acid amide (LSA / ergine)",
+        "Ergonovine",
+        "Ergotamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Claviceps_purpurea",
+      "image": {
+        "file": "File:Claviceps purpurea.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Claviceps_purpurea.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Claviceps_purpurea.JPG/960px-Claviceps_purpurea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dark purple sclerotia of Claviceps purpurea (ergot) growing on cereal ears",
+        "credit": "Dominique Jacquin",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Barley",
+      "scientific": "Hordeum vulgare",
+      "compounds": [],
+      "wikipedia": "https://en.wikipedia.org/wiki/Barley",
+      "image": {
+        "file": "File:Barley (Hordeum vulgare) - United States National Arboretum - 24 May 2009.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Barley_(Hordeum_vulgare)_-_United_States_National_Arboretum_-_24_May_2009.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Barley_%28Hordeum_vulgare%29_-_United_States_National_Arboretum_-_24_May_2009.jpg/960px-Barley_%28Hordeum_vulgare%29_-_United_States_National_Arboretum_-_24_May_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Barley (Hordeum vulgare), the base cereal of the Eleusinian kykeon and potential host grain for ergot",
+        "credit": "Cliff from Arlington, Virginia, USA",
+        "license": "CC BY 2.0"
+      }
+    },
+    {
+      "common": "Pennyroyal",
+      "scientific": "Mentha pulegium",
+      "compounds": [
+        "Pulegone",
+        "Menthone"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Mentha_pulegium",
+      "image": {
+        "file": "File:Gardenology.org-IMG 2751 rbgs11jan.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2751_rbgs11jan.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Gardenology.org-IMG_2751_rbgs11jan.jpg/960px-Gardenology.org-IMG_2751_rbgs11jan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "European pennyroyal (Mentha pulegium), the aromatic mint specified in the Homeric Hymn to Demeter recipe for kykeon",
+        "credit": "Raffi Kojian",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Overall view of the Telesterion, the \"place for initiation\", Eleusis (16177191605).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Overall_view_of_the_Telesterion,_the_%22place_for_initiation%22,_Eleusis_(16177191605).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Overall_view_of_the_Telesterion%2C_the_%22place_for_initiation%22%2C_Eleusis_%2816177191605%29.jpg/960px-Overall_view_of_the_Telesterion%2C_the_%22place_for_initiation%22%2C_Eleusis_%2816177191605%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Ruins of the Telesterion (Hall of Initiation) at the Sanctuary of Eleusis, where initiates gathered after drinking kykeon",
+      "credit": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "File:Terracotta votive plaque from Eleusis, 450 BC, NAMA, 190873.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Terracotta_votive_plaque_from_Eleusis,_450_BC,_NAMA,_190873.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Terracotta_votive_plaque_from_Eleusis%2C_450_BC%2C_NAMA%2C_190873.jpg/960px-Terracotta_votive_plaque_from_Eleusis%2C_450_BC%2C_NAMA%2C_190873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The Ninnion Tablet, an Attic red-figure terracotta votive plaque excavated at Eleusis depicting initiates carrying kernoi and torches before Demeter and Persephone (National Archaeological Museum, Athens)",
+      "credit": "Zde",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Great Eleusinian Relief.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Eleusinian_Relief.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Great_Eleusinian_Relief.jpg/960px-Great_Eleusinian_Relief.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "The Great Eleusinian Relief (5th century BCE) from Eleusis, showing Demeter handing ears of grain to Triptolemos with Persephone beside them (National Archaeological Museum, Athens)",
+      "credit": "Gleb Simonov",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:General view of sanctuary of Demeter and Kore and the Telesterion (Initiation Hall), center for the Eleusinian Mysteries, Eleusis (8191841684).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:General_view_of_sanctuary_of_Demeter_and_Kore_and_the_Telesterion_(Initiation_Hall),_center_for_the_Eleusinian_Mysteries,_Eleusis_(8191841684).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/General_view_of_sanctuary_of_Demeter_and_Kore_and_the_Telesterion_%28Initiation_Hall%29%2C_center_for_the_Eleusinian_Mysteries%2C_Eleusis_%288191841684%29.jpg/960px-General_view_of_sanctuary_of_Demeter_and_Kore_and_the_Telesterion_%28Initiation_Hall%29%2C_center_for_the_Eleusinian_Mysteries%2C_Eleusis_%288191841684%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "General view of the Sanctuary of Demeter and Kore and the Telesterion at Eleusis, Attica",
+      "credit": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Eleusinian Mysteries",
+      "url": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries"
+    },
+    {
+      "title": "Telesterion",
+      "url": "https://en.wikipedia.org/wiki/Telesterion"
+    },
+    {
+      "title": "Kykeon",
+      "url": "https://en.wikipedia.org/wiki/Kykeon"
+    },
+    {
+      "title": "Claviceps purpurea",
+      "url": "https://en.wikipedia.org/wiki/Claviceps_purpurea"
+    }
+  ],
+  "references": [
+    {
+      "title": "Antonopoulos et al. 2026, Scientific Reports 16:39568 — Investigating the psychedelic hypothesis of kykeon",
+      "url": "https://doi.org/10.1038/s41598-026-39568-3"
+    },
+    {
+      "title": "Bremmer 2014, Initiation into the Mysteries of the Ancient World (De Gruyter)",
+      "url": "https://doi.org/10.1515/9783110299557"
+    },
+    {
+      "title": "Cosmopoulos 2015, Bronze Age Eleusis and the Origins of the Eleusinian Mysteries (Cambridge University Press)",
+      "url": "https://doi.org/10.1017/CBO9780511820700"
+    },
+    {
+      "title": "Wasson, Hofmann & Ruck 1978, The Road to Eleusis: Unveiling the Secret of the Mysteries",
+      "url": "https://openlibrary.org/books/OL4567666M"
+    }
+  ]
+}

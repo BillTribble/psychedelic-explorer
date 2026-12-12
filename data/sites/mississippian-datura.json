@@ -1,0 +1,91 @@
+{
+  "id": "mississippian-datura",
+  "name": "Mississippian datura effigy vessels",
+  "altNames": [
+    "Fortune Noded pottery",
+    "Mississippian noded vessels",
+    "Central Mississippi Valley datura complex"
+  ],
+  "country": "United States",
+  "countryCode": "840",
+  "region": "Central Mississippi and Arkansas River Valleys (Arkansas and Oklahoma)",
+  "lat": 35.2771,
+  "lon": -90.5574,
+  "locationPrecision": "approximate",
+  "dateStart": 1200,
+  "dateEnd": 1650,
+  "dateLabel": "c. 1200–1650 CE",
+  "category": "artifact",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "While Lankford (2012, 2014) interpreted Fortune Noded ceramic vessels as Datura seed-pod effigies used in a transplanted psychoactive ritual complex, King et al. (2025) found no detectable atropine in 14 tested Fortune Noded vessels at the Gilcrease Museum—indicating they were not used to brew or hold liquid Datura concoctions, even though atropine residues were confirmed in other Mississippian ceramic bottles, strainer vessels, and marine shell cups.",
+  "summary": "Noded Mississippian ceramic bowls and jars—especially the Fortune Noded type concentrated in the Central Mississippi Valley—have been interpreted as effigies of spiky Datura seed pods tied to a ritual complex spreading from Mexico and the American Southwest. Mass-spectrometry residue studies have confirmed the tropane alkaloid atropine in other Mississippian and Caddoan ceramic bottles, composite strainer vessels, and marine shell cups from Arkansas and Oklahoma, but tested Fortune Noded vessels themselves yielded no detectable Datura alkaloids.",
+  "details": [
+    "Fortune Noded is a coarse shell-tempered ceramic type originally defined by Philip Phillips, James A. Ford, and James B. Griffin (1951) in the Lower and Central Mississippi Alluvial Valley, featuring exterior walls studded with small conical or hemispherical clay nodes. Concentrated in Late Mississippian phases such as Parkin and Nodena in northeastern Arkansas (c. 1350–1650 CE, with regional noded antecedents from c. 1200 CE), these vessels were interpreted by George E. Lankford (2012, 2014) as stylized effigies of spiny Datura seed pods reflecting the eastward spread of a Mexican and Southwestern Datura ritual complex through the Caddoan region.",
+    "To test whether psychoactive Datura preparations were actually consumed in Mississippian and Caddoan vessels, Adam King, Terry G. Powis, Nilesh W. Gaikwad, and colleagues (2018) applied ultra-performance liquid chromatography–tandem mass spectrometry (UPLC-MS/MS) to absorbed organic residues from Gilcrease Museum (Tulsa, Oklahoma) collections originating in Arkansas and Oklahoma (c. 1000–1600 CE). They detected atropine—a diagnostic Datura tropane alkaloid in the Americas—in 14 of 18 marine whelk-shell cups and 7 of 55 ceramic vessels. In a follow-up study, Shawn P. Lambert, Timothy K. Perttula, and Gaikwad (2022) identified Datura residues in two late pre-Columbian composite bottles (c. 1400–1700 CE) from the Central Arkansas River Valley equipped with perforated internal clay strainer disks likely used to filter plant matter while brewing Datura infusions.",
+    "When King, David H. Dye, Bobi J. Deere, Powis, and Gaikwad (2025) directly tested 17 whole vessels from the Gilcrease Museum (14 Fortune Noded vessels and 3 comparison vessels), none contained detectable atropine. Rather than dismissing the broader ritual complex, the researchers conclude that while Fortune Noded pots were not used to steep or drink liquid Datura concoctions, they may have held dry seeds or pods or circulated as symbolic, inalienable ritual objects alongside the strainer bottles and shell cups used for consumption. Chronological placement rests on ceramic typology and regional phase seriation rather than direct radiocarbon dating of the museum vessels."
+  ],
+  "findings": [
+    "George E. Lankford (2012, 2014) hypothesized that Central Mississippi Valley noded pottery (especially Fortune Noded) represents Datura seed-pod effigies linked to a Southwest/Mesoamerican ritual complex.",
+    "UPLC-MS/MS residue analysis of Gilcrease Museum artifacts from Arkansas and Oklahoma detected atropine in 14 of 18 marine shell cups and 7 of 55 ceramic vessels (King et al. 2018).",
+    "Mass-spectrometry residue analysis detected Datura alkaloids in two composite ceramic bottles with perforated internal clay strainer disks from the Central Arkansas River Valley, c. 1400–1700 CE (Lambert et al. 2022).",
+    "Targeted residue sampling of 14 Fortune Noded vessels and 3 comparison vessels at the Gilcrease Museum yielded zero detectable atropine, challenging the view that noded pots held liquid Datura brews (King et al. 2025)."
+  ],
+  "plants": [
+    {
+      "common": "Datura (jimsonweed)",
+      "scientific": "Datura spp.",
+      "compounds": [
+        "Atropine",
+        "Scopolamine",
+        "Hyoscyamine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Datura",
+      "image": {
+        "file": "File:Sacred datura (Datura wrightii) (14212557338).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sacred_datura_(Datura_wrightii)_(14212557338).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Sacred_datura_%28Datura_wrightii%29_%2814212557338%29.jpg/960px-Sacred_datura_%28Datura_wrightii%29_%2814212557338%29.jpg",
+        "caption": "Sacred datura (Datura wrightii) flower",
+        "credit": "Joshua Tree National Park",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Mississippian culture pottery",
+      "url": "https://en.wikipedia.org/wiki/Mississippian_culture_pottery"
+    },
+    {
+      "title": "Mississippian culture",
+      "url": "https://en.wikipedia.org/wiki/Mississippian_culture"
+    },
+    {
+      "title": "Parkin Archeological State Park",
+      "url": "https://en.wikipedia.org/wiki/Parkin_Archeological_State_Park"
+    },
+    {
+      "title": "Nodena site",
+      "url": "https://en.wikipedia.org/wiki/Nodena_site"
+    },
+    {
+      "title": "Datura",
+      "url": "https://en.wikipedia.org/wiki/Datura"
+    }
+  ],
+  "references": [
+    {
+      "title": "King et al. 2025, American Antiquity 90(4): 619–633",
+      "url": "https://doi.org/10.1017/aaq.2024.40"
+    },
+    {
+      "title": "King et al. 2018, Advances in Archaeological Practice 6(4): 312–327",
+      "url": "https://doi.org/10.1017/aap.2018.30"
+    },
+    {
+      "title": "Lambert et al. 2022, Advances in Archaeological Practice 10(2): 149–159",
+      "url": "https://doi.org/10.1017/aap.2021.15"
+    }
+  ]
+}

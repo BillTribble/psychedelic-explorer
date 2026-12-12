@@ -1,0 +1,135 @@
+{
+  "id": "cocaine-mummies",
+  "name": "The 'Cocaine Mummies' (Henut Taui)",
+  "altNames": [
+    "Henut Taui",
+    "Henut-Taui (ÄS 57)",
+    "Munich 'Cocaine Mummies'"
+  ],
+  "country": "Egypt",
+  "countryCode": "818",
+  "region": "Theban Necropolis (Deir el-Bahari)",
+  "lat": 25.7375,
+  "lon": 32.6075,
+  "locationPrecision": "approximate",
+  "dateStart": -1050,
+  "dateEnd": -950,
+  "dateLabel": "c. 1000 BCE (21st Dynasty)",
+  "category": "residue",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Mainstream Egyptologists, paleoentomologists (Buckland and Panagiotakopulu 2001), and bioarchaeologists (Counsell and Rosalie David 2008) dispute Balabanova's 1992 claim of ancient Egyptian cocaine and American tobacco exposure, attributing the findings to modern museum contamination, analytical artifacts, or Old World nicotine sources rather than pre-Columbian transatlantic contact.",
+  "summary": "In 1992, forensic toxicologists led by Svetlana Balabanova reported detecting cocaine, nicotine, and THC in hair, bone, and tissue samples from nine Egyptian mummies in Munich, most famously the 21st-Dynasty priestess Henut Taui (c. 1000 BCE). Because coca and tobacco are native to the Americas, the report sparked claims of pre-Columbian transatlantic trade, but it remains heavily disputed and largely rejected by mainstream Egyptologists and bioarchaeologists.",
+  "details": [
+    "Henut Taui (inventory number ÄS 57 in the Staatliches Museum Ägyptischer Kunst, Munich) was a 21st-Dynasty priestess and chantress of Amun at Thebes, dating to roughly 1000 BCE. Her mummified remains and yellow-style anthropoid coffin set are traditionally associated with the Theban necropolis around Deir el-Bahari, though they entered European collections in the nineteenth century (via the Dodwell collection and Bavarian royal acquisitions) before systematic archaeological recording of individual tomb shafts.",
+    "In August 1992, German toxicologist Svetlana Balabanova, anthropologist Franz Parsche, and Wolfgang Pirsig published a short report in Naturwissenschaften (followed by a 1993 letter in The Lancet) on nine mummified individuals and mummified heads in Munich spanning approximately 1070 BCE to 395 CE, including Henut Taui. Using radioimmunoassay (RIA) screening alongside gas chromatography–mass spectrometry (GC-MS) on hair, bone, and soft tissue, they reported traces of cocaine and tetrahydrocannabinol (THC) in all nine specimens and nicotine in eight of nine, later arguing that detection inside hair shafts pointed against mere surface dust.",
+    "Because Erythroxylum coca and Nicotiana tabacum are indigenous to the Americas, proponents of pre-Columbian transoceanic contact cited the Munich results as evidence of ancient Old World–New World trade. Mainstream researchers have largely rejected that interpretation: Paul Buckland and Eva Panagiotakopulu (2001) and David J. Counsell and Rosalie David (2008) highlight the high risk of nineteenth- and twentieth-century museum contamination (from handling, tobacco smoke, or botanical preservatives), potential false positives from degraded tissue compounds, and possible Old World alkaloid sources for nicotine. Subsequent independent testing of mummies at the Manchester Museum found no cocaine, and no corroborating botanical, textual, or artistic evidence for coca or tobacco exists in ancient Egypt."
+  ],
+  "findings": [
+    "Balabanova, Parsche, and Pirsig (1992) tested hair, bone, and soft tissue from nine Munich Egyptian specimens (c. 1070 BCE–395 CE), including the 21st-Dynasty priestess Henut Taui (ÄS 57), using RIA and GC-MS.",
+    "The 1992 study reported positive identifications of cocaine and THC in all nine specimens and nicotine in eight of nine, interpreted by proponents as evidence of ancient consumption or exposure.",
+    "No independent laboratory has replicated the cocaine findings in Egyptian mummies; follow-up analyses initiated by Rosalie David on Manchester Museum mummies detected no cocaine.",
+    "Critics (Buckland and Panagiotakopulu 2001; Counsell 2008) attribute the reported cocaine and nicotine signals to post-excavation contamination in European collections, analytical artifacts, or minor Old World nicotine-bearing plants rather than transatlantic contact.",
+    "Old World cannabis use (represented here by reported THC) is independently plausible in antiquity, though the specific Munich mummy assays remain contested alongside the cocaine and nicotine claims."
+  ],
+  "plants": [
+    {
+      "common": "Coca",
+      "scientific": "Erythroxylum coca",
+      "compounds": [
+        "Cocaine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Coca",
+      "image": {
+        "file": "File:Erythroxylum novogranatense var. Novogranatense (retouched).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Erythroxylum_novogranatense_var._Novogranatense_(retouched).jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Erythroxylum_novogranatense_var._Novogranatense_%28retouched%29.jpg",
+        "caption": "Coca foliage and berries (Erythroxylum novogranatense var. novogranatense)",
+        "credit": "Dbotany (derivative work: Ilmari Karonen)",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Tobacco",
+      "scientific": "Nicotiana tabacum",
+      "compounds": [
+        "Nicotine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Tobacco",
+      "image": {
+        "file": "File:Ripe tobacco leaf 3037.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Ripe_tobacco_leaf_3037.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ripe_tobacco_leaf_3037.JPG/960px-Ripe_tobacco_leaf_3037.JPG",
+        "caption": "Tobacco plant leaves (Nicotiana tabacum)",
+        "credit": "Pollinator",
+        "license": "CC BY 2.5"
+      }
+    },
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg",
+        "caption": "Botanical illustration of Cannabis sativa (Köhler's Medizinal-Pflanzen)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Deir el-Bahari R01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_R01.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Deir_el-Bahari_R01.jpg/960px-Deir_el-Bahari_R01.jpg",
+      "caption": "Deir el-Bahari in the Theban necropolis (West Bank, Luxor), the traditional provenance area of Henut Taui's 21st-Dynasty burial",
+      "credit": "Marc Ryckaert",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Thebes, Luxor, Egypt, Panoramic view of Deir el-Bahari from above, Temple of Hatshepsut.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Thebes,_Luxor,_Egypt,_Panoramic_view_of_Deir_el-Bahari_from_above,_Temple_of_Hatshepsut.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Thebes%2C_Luxor%2C_Egypt%2C_Panoramic_view_of_Deir_el-Bahari_from_above%2C_Temple_of_Hatshepsut.jpg/960px-Thebes%2C_Luxor%2C_Egypt%2C_Panoramic_view_of_Deir_el-Bahari_from_above%2C_Temple_of_Hatshepsut.jpg",
+      "caption": "Panoramic view of the Deir el-Bahari cliffs and mortuary complex in Western Thebes",
+      "credit": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Henut Taui",
+      "url": "https://en.wikipedia.org/wiki/Henut_Taui"
+    },
+    {
+      "title": "Deir el-Bahari",
+      "url": "https://en.wikipedia.org/wiki/Deir_el-Bahari"
+    },
+    {
+      "title": "Pre-Columbian transoceanic contact theories",
+      "url": "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories"
+    }
+  ],
+  "references": [
+    {
+      "title": "Balabanova, Parsche & Pirsig 1992, Naturwissenschaften 79(8): 358",
+      "url": "https://doi.org/10.1007/BF01140178"
+    },
+    {
+      "title": "Parsche, Balabanova & Pirsig 1993, The Lancet 341(8843): 503",
+      "url": "https://doi.org/10.1016/0140-6736(93)90267-K"
+    },
+    {
+      "title": "Buckland & Panagiotakopulu 2001, Antiquity 75(289): 549–556",
+      "url": "https://doi.org/10.1017/S0003598X00088785"
+    },
+    {
+      "title": "Counsell 2008, in Egyptian Mummies and Modern Science (Cambridge University Press)",
+      "url": "https://doi.org/10.1017/CBO9780511499654.014"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "florentine-codex",
+  "name": "Teonanácatl in the Florentine Codex",
+  "altNames": [
+    "Historia general de las cosas de Nueva España",
+    "Códice Florentino",
+    "General History of the Things of New Spain"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Tlatelolco, Valley of Mexico",
+  "lat": 19.4509,
+  "lon": -99.1367,
+  "locationPrecision": "approximate",
+  "dateStart": 1545,
+  "dateEnd": 1577,
+  "dateLabel": "c. 1545–1577 CE",
+  "category": "textual",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "The Florentine Codex (Historia general de las cosas de Nueva España), compiled in central Mexico between c. 1545 and 1577 by Franciscan friar Bernardino de Sahagún with Indigenous Nahua scholars and artists, preserves the fullest 16th-century ethnographic record of Aztec psychoactive plants and fungi. Across parallel Nahuatl and Spanish columns and accompanying illustrations, Books 9 and 11 document the ritual consumption, visions, and medicinal uses of teonanácatl (psilocybin mushrooms), peyotl (peyote), and ololiuhqui (morning glory seeds).",
+  "details": [
+    "Sahagún conducted systematic interviews with Nahua elders across central Mexico—beginning with preliminary inquiries in the late 1540s, formal questionnaires in Tepepulco (1558–1561), and revisions in Tlatelolco and Mexico City—working alongside bilingual Nahua grammarians, scribes, and painters (tlacuiloque) trained at the Colegio de Santa Cruz de Tlatelolco. The completed twelve-book bilingual manuscript, finished at Tlatelolco around 1575–1577 and now housed in Florence's Biblioteca Medicea Laurenziana, spans roughly 2,400–2,500 pages and incorporates more than 2,000 Indigenous-drawn illustrations.",
+    "Entheogenic and intoxicating flora are catalogued most systematically in Book 11 (Earthly Things), Chapter 7, Section 1 (folios 129v–130v), which pairs botanical descriptions with pharmacological and ritual notes. The text describes ololiuhqui (from the vine cóatl xoxouhqui) as vision-inducing seeds also ground as a topical remedy for gout; peyotl as a white, subterranean northern plant producing prolonged visions described as terrifying or humorous; tlapatl (Datura spp.) as a dangerous intoxicant; and teonanácatl (also called nanácatl) as small, bitter-tasting pasture mushrooms with slender stems that provoke visions, intoxication, and relief from fevers and gout. In Book 9 (The Merchants), Sahagún and his collaborators record pochteca long-distance merchants eating nanácatl with honey before dawn at celebratory banquets, inducing weeping, singing, dancing, and premonitory visions of battle or fate.",
+    "Although Sahagún framed his ethnographic inquiry to help Catholic missionaries identify and suppress pre-Hispanic religious practices, the Nahuatl columns retain detailed Indigenous botanical taxonomy and ritual testimony. In 1915, U.S. Department of Agriculture botanist William E. Safford argued that teonanácatl was a colonial misidentification of dried peyote buttons rather than fungi, a view overturned by field collections and archival analyses by Blas Pablo Reko and Richard Evans Schultes (1939) and later R. Gordon Wasson and Roger Heim (1957–1958). Subsequent chemical work by Albert Hofmann isolated psilocybin and psilocin from Psilocybe mexicana and ergine (LSA) from Ipomoea corymbosa (ololiuhqui), corroborating the psychoactive substances documented in the codex."
+  ],
+  "findings": [
+    "Book 11, Chapter 7 (fol. 130v) describes teonanácatl (nanácatl) as small round-capped pasture mushrooms with slender stems that taste bitter, induce intoxication and visions, and were used medicinally for fevers and gout.",
+    "Book 11, Chapter 7 (fols. 129v–130r) documents ololiuhqui (Ipomoea corymbosa seeds) and peyotl (Lophophora williamsii) alongside tlapatl (Datura spp.) as vision-producing and medicinal plants.",
+    "Book 9 describes pochteca merchants in Tlatelolco eating nanácatl with honey before dawn during banquets, producing weeping, dancing, singing, and premonitory visions.",
+    "Parallel Nahuatl and Spanish columns with Nahua-painted illustrations record Indigenous nomenclature and therapeutic applications independently of colonial missionary glosses.",
+    "Twentieth-century fieldwork by Schultes (1939) and Wasson and Heim (1957–1958) refuted Safford's 1915 peyote hypothesis and confirmed Psilocybe species as teonanácatl."
+  ],
+  "plants": [
+    {
+      "common": "Sacred mushroom (teonanácatl)",
+      "scientific": "Psilocybe mexicana",
+      "compounds": [
+        "Psilocybin",
+        "Psilocin",
+        "Baeocystin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_mexicana",
+      "image": {
+        "file": "File:Psilocybe mexicana Veracruz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_mexicana_Veracruz.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Psilocybe_mexicana_Veracruz.jpg/960px-Psilocybe_mexicana_Veracruz.jpg",
+        "caption": "Psilocybe mexicana photographed in Veracruz, Mexico, one of the Mesoamerican species identified as teonanácatl",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Peyote",
+      "scientific": "Lophophora williamsii",
+      "compounds": [
+        "Mescaline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peyote",
+      "image": {
+        "file": "File:Peyote Cactus.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peyote_Cactus.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Peyote_Cactus.jpg/960px-Peyote_Cactus.jpg",
+        "caption": "Lophophora williamsii (peyote), documented as peyotl in Book 11 of the Florentine Codex",
+        "credit": "U.S. Fish and Wildlife Service",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Ololiuhqui",
+      "scientific": "Ipomoea corymbosa",
+      "compounds": [
+        "Ergine (LSA)",
+        "Isoergine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa",
+      "image": {
+        "file": "File:Rivea corymbosa 1838.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rivea_corymbosa_1838.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rivea_corymbosa_1838.jpg",
+        "caption": "Botanical illustration of Ipomoea corymbosa (ololiuhqui, syn. Rivea corymbosa, Turbina corymbosa)",
+        "credit": "Unknown (presumably Rafinesque himself)",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Florentine Codex f.140v medicinal plants.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Florentine_Codex_f.140v_medicinal_plants.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Florentine_Codex_f.140v_medicinal_plants.jpg",
+      "caption": "Folio 140v of Book 11 of the Florentine Codex (1577), showing Nahua botanical illustrations and bilingual Nahuatl-Spanish medicinal plant entries",
+      "credit": "Bernardino de Sahagún",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:The Florentine Codex- Ethnobotanic Plants I.tif",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Florentine_Codex-_Ethnobotanic_Plants_I.tif",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Florentine_Codex-_Ethnobotanic_Plants_I.tif/lossy-page1-960px-The_Florentine_Codex-_Ethnobotanic_Plants_I.tif.jpg",
+      "caption": "Ethnobotanic and medicinal plant illustrations from Book 11 of the Florentine Codex",
+      "credit": "Gary Francisco Keller, artwork created under supervision of Bernardino de Sahagún between 1540 and 1585",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "File:General History of the Things of New Spain by Fray Bernardino de Sahagún- The Florentine Codex. Book XI- Natural Things WDL10622.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:General_History_of_the_Things_of_New_Spain_by_Fray_Bernardino_de_Sahag%C3%BAn-_The_Florentine_Codex._Book_XI-_Natural_Things_WDL10622.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/General_History_of_the_Things_of_New_Spain_by_Fray_Bernardino_de_Sahag%C3%BAn-_The_Florentine_Codex._Book_XI-_Natural_Things_WDL10622.jpg/960px-General_History_of_the_Things_of_New_Spain_by_Fray_Bernardino_de_Sahag%C3%BAn-_The_Florentine_Codex._Book_XI-_Natural_Things_WDL10622.jpg",
+      "caption": "Opening folio of Book 11 (Natural Things) of the Florentine Codex, the volume containing accounts of teonanácatl, peyotl, and ololiuhqui",
+      "credit": "Bernardino de Sahagún",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Centro america, bernardino de Sahagún, historia general de las cosas de nueva españa, 1576-77, cod. m.p. 220.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_america,_bernardino_de_Sahag%C3%BAn,_historia_general_de_las_cosas_de_nueva_espa%C3%B1a,_1576-77,_cod._m.p._220.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Centro_america%2C_bernardino_de_Sahag%C3%BAn%2C_historia_general_de_las_cosas_de_nueva_espa%C3%B1a%2C_1576-77%2C_cod._m.p._220.JPG/960px-Centro_america%2C_bernardino_de_Sahag%C3%BAn%2C_historia_general_de_las_cosas_de_nueva_espa%C3%B1a%2C_1576-77%2C_cod._m.p._220.JPG",
+      "caption": "Original 1576–1577 Florentine Codex manuscript (Cod. Med. Palat. 220) in the Biblioteca Medicea Laurenziana, Florence",
+      "credit": "Sailko",
+      "license": "CC BY 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Florentine Codex",
+      "url": "https://en.wikipedia.org/wiki/Florentine_Codex"
+    },
+    {
+      "title": "Bernardino de Sahagún",
+      "url": "https://en.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn"
+    },
+    {
+      "title": "Colegio de Santa Cruz de Tlatelolco",
+      "url": "https://en.wikipedia.org/wiki/Colegio_de_Santa_Cruz_de_Tlatelolco"
+    },
+    {
+      "title": "Psilocybe mexicana",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe_mexicana"
+    },
+    {
+      "title": "Peyote",
+      "url": "https://en.wikipedia.org/wiki/Peyote"
+    },
+    {
+      "title": "Ipomoea corymbosa",
+      "url": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa"
+    }
+  ],
+  "references": [
+    {
+      "title": "Carod-Artal 2015, Neurología 30(1): Hallucinogenic drugs in pre-Columbian Mesoamerican cultures",
+      "url": "https://doi.org/10.1016/j.nrleng.2011.07.010"
+    },
+    {
+      "title": "Wasson 1961, Botanical Museum Leaflets (Harvard) 19(7): The Hallucinogenic Fungi of Mexico",
+      "url": "https://doi.org/10.5962/p.168529"
+    },
+    {
+      "title": "Schultes 1939, Botanical Museum Leaflets (Harvard) 7(3): Plantae Mexicanae II — Identification of Teonanacatl",
+      "url": "https://doi.org/10.5962/p.295127"
+    },
+    {
+      "title": "Getty Research Institute: Digital Florentine Codex (Book 11, folios 129v–130v)",
+      "url": "https://florentinecodex.getty.edu/"
+    }
+  ]
+}

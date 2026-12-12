@@ -1,0 +1,129 @@
+{
+  "id": "san-lorenzo-toad",
+  "name": "Olmec toads of San Lorenzo",
+  "altNames": [
+    "San Lorenzo Tenochtitlán",
+    "Bufo marinus deposits at San Lorenzo",
+    "Olmec toad cult hypothesis"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Veracruz",
+  "lat": 17.7536,
+  "lon": -94.76,
+  "locationPrecision": "exact",
+  "dateStart": -1200,
+  "dateEnd": -900,
+  "dateLabel": "c. 1200–900 BCE",
+  "category": "artifact",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Zooarchaeologist Ann Cyphers and colleagues (2005), Richard Cooke (1989), and Wade Davis and Andrew Weil (1992) dispute Michael D. Coe, Elizabeth S. Wing, and Peter T. Furst's hypothesis of ritual cane-toad bufotenin use at San Lorenzo, arguing instead that the earlier bone cluster likely reflects intrusive burrowing or subsistence food rather than psychoactive practice and noting that Rhinella marina secretions carry lethal cardiotoxic bufadienolides rather than 5-MeO-DMT.",
+  "summary": "Excavations led by Michael D. Coe and Richard A. Diehl at the Early Formative Olmec center of San Lorenzo Tenochtitlán in Veracruz, Mexico (1966–1968), recovered concentrated remains of the giant cane toad (Rhinella marina, formerly Bufo marinus) alongside monumental stone sculptures dated by radiocarbon to c. 1200–900 BCE. Zooarchaeologist Elizabeth S. Wing (1980) identified 82 cane-toad specimens (about 9.5% of the analyzed vertebrate assemblage), leading Coe and anthropologist Peter T. Furst (1972) to hypothesize that the Olmec harvested toad skin secretions containing bufotenin for shamanic trance and transformation rituals. Subsequent re-evaluations by Richard Cooke (1989), Wade Davis and Andrew Weil (1992), and Ann Cyphers et al. (2005) have strongly challenged this model on dietary, pharmacological, and taphonomic grounds.",
+  "details": [
+    "San Lorenzo Tenochtitlán—comprising the earthen plateau of San Lorenzo and neighboring sites in the Coatzacoalcos River basin of southern Veracruz—was Mesoamerica's earliest major Olmec political and ceremonial center. Between 1966 and 1968, Yale University archaeologists Michael D. Coe and Richard A. Diehl conducted stratigraphic excavations at the site, anchoring the peak San Lorenzo phase via radiocarbon dating (Coe, Diehl & Stuiver 1967) to roughly 1200–900 BCE, while later UNAM excavations led by Ann Cyphers refined the Early Formative sequence. In her analysis of the vertebrate faunal assemblage for Coe and Diehl's 1980 monograph, zooarchaeologist Elizabeth S. Wing reported 82 skeletal elements of the giant cane toad (Rhinella marina, then classified as Bufo marinus), accounting for approximately 9.5% of the identified vertebrate specimens.",
+    "Because cane toads secrete toxic milky fluids from their large parotoid glands—including the tryptamine alkaloid bufotenin (5-HO-DMT) alongside potent cardiotoxic steroids—Coe (1971) and Wing (1980) questioned whether the animals were ordinary food and suggested they may have been gathered for ritual or narcotic purposes. Anthropologist Peter T. Furst (1972) elaborated this into an influential Mesoamerican entheogenic hypothesis, proposing that Olmec ritual specialists added toad secretions to fermented beverages or used them in shamanic transformation rites, and interpreting cleft-headed, toothless, downturned-mouth motifs in Olmec art as derived in part from toad morphology and skin-shedding symbolism. Alison Bailey Kennedy (1982) further examined ethnozoological and iconographic evidence for the toad as an earth and fertility symbol in Olmec art, while also weighing non-hallucinogenic explanations.",
+    "The San Lorenzo bufotenin hypothesis has faced sustained critique from three directions. First, archaeologist Richard Cooke (1989) cited ethnographic evidence that tropical forest peoples in the Americas prepare and eat R. marina after careful skinning, meaning toad bones in domestic refuse could represent subsistence food. Second, ethnobotanist Wade Davis and physician Andrew Weil (1992) emphasized that R. marina venom contains dangerous cardiac glycosides (bufadienolides such as marinobufagin) and lacks the potent psychedelic 5-MeO-DMT produced by the Sonoran Desert toad (Incilius alvarius), casting doubt on safe oral or ritual intoxication, while bufotenin's human psychoactivity remains debated due to strong peripheral cardiovascular effects. Third, Ann Cyphers, Belem Zúñiga, and Anna Di Castro (2005), reporting on much larger-scale excavations across San Lorenzo, recovered only a single R. marina specimen (NISP = 1), concluding that the localized concentration in the 1960s trenches was likely intrusive (e.g., burrowing animals) rather than evidence of institutionalized Olmec ritual use."
+  ],
+  "findings": [
+    "Radiocarbon dates from Yale excavations (Coe, Diehl & Stuiver 1967) placed the main San Lorenzo Olmec phase at c. 1200–900 BCE.",
+    "Elizabeth S. Wing (1980) identified 82 Rhinella marina (Bufo marinus) bone specimens—about 9.5% of the analyzed vertebrate assemblage from the 1966–1968 San Lorenzo excavations.",
+    "Michael D. Coe (1971) and Peter T. Furst (1972) interpreted the toad remains and cleft-headed Olmec iconography as evidence of ritual bufotenin use and shamanic transformation.",
+    "Richard Cooke (1989) and Wade Davis & Andrew Weil (1992) challenged the hypothesis on dietary grounds and noted that R. marina parotoid secretions carry lethal cardiotoxic bufadienolides rather than 5-MeO-DMT.",
+    "Expanded UNAM excavations at San Lorenzo by Ann Cyphers et al. (2005) yielded only a single R. marina specimen (NISP = 1), supporting an intrusive or taphonomic explanation for the earlier deposit."
+  ],
+  "plants": [
+    {
+      "common": "Cane toad",
+      "scientific": "Rhinella marina (syn. Bufo marinus)",
+      "compounds": [
+        "Bufotenin (5-HO-DMT)",
+        "Marinobufagin",
+        "Bufadienolides"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cane_toad",
+      "image": {
+        "file": "File:Canetoadmale.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Canetoadmale.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Canetoadmale.jpg/960px-Canetoadmale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Adult male cane toad (Rhinella marina, formerly Bufo marinus), whose parotoid glands secrete bufotenin and cardiotoxic bufadienolides.",
+        "credit": "Benjamint444",
+        "license": "GFDL 1.2"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:The Olmec \"Red Palace\" in San Lorenzo.webp",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Olmec_%22Red_Palace%22_in_San_Lorenzo.webp",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Olmec_%22Red_Palace%22_in_San_Lorenzo.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "caption": "Excavated area of the elite Red Palace (Palacio Rojo) complex on the archaeological plateau of San Lorenzo Tenochtitlán, Veracruz.",
+      "credit": "Tyleralexanderlopez",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Seated Olmec Jaguar from San Lorenzo, Veracruz.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Seated_Olmec_Jaguar_from_San_Lorenzo,_Veracruz.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Seated_Olmec_Jaguar_from_San_Lorenzo%2C_Veracruz.jpg/960px-Seated_Olmec_Jaguar_from_San_Lorenzo%2C_Veracruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "San Lorenzo Monument 52, a seated Olmec supernatural/were-jaguar basalt sculpture excavated at the head of the site's stone drainage system (Museo Nacional de Antropología, Mexico City).",
+      "credit": "https://www.flickr.com/photos/rosemania/",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Figura Humana-Felina con Manoplas.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Figura_Humana-Felina_con_Manoplas.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Figura_Humana-Felina_con_Manoplas.jpg/960px-Figura_Humana-Felina_con_Manoplas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Mutilated human-feline transformation sculpture excavated at San Lorenzo depicting a cleft headdress motif associated with earth and shamanic transformation iconography.",
+      "credit": "Mag2017",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Olmec Colossal Head, San Lorenzo, Veracruz, 1200-600 BC.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Olmec_Colossal_Head,_San_Lorenzo,_Veracruz,_1200-600_BC.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Olmec_Colossal_Head%2C_San_Lorenzo%2C_Veracruz%2C_1200-600_BC.jpg/960px-Olmec_Colossal_Head%2C_San_Lorenzo%2C_Veracruz%2C_1200-600_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Basalt Colossal Head excavated at San Lorenzo Tenochtitlán, Veracruz (Museo Nacional de Antropología, Mexico City).",
+      "credit": "Gary Todd",
+      "license": "CC0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "San Lorenzo Tenochtitlán",
+      "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitl%C3%A1n"
+    },
+    {
+      "title": "Cane toad",
+      "url": "https://en.wikipedia.org/wiki/Cane_toad"
+    },
+    {
+      "title": "Bufotenin",
+      "url": "https://en.wikipedia.org/wiki/Bufotenin"
+    },
+    {
+      "title": "Olmecs",
+      "url": "https://en.wikipedia.org/wiki/Olmecs"
+    },
+    {
+      "title": "Olmec religion",
+      "url": "https://en.wikipedia.org/wiki/Olmec_religion"
+    }
+  ],
+  "references": [
+    {
+      "title": "Cyphers, Zúñiga & Di Castro 2005, Current Anthropology 46(S5): S129–S133",
+      "url": "https://doi.org/10.1086/497668"
+    },
+    {
+      "title": "Davis & Weil 1992, Ancient Mesoamerica 3(1): 51–59",
+      "url": "https://doi.org/10.1017/S0956536100002297"
+    },
+    {
+      "title": "Kennedy 1982, Current Anthropology 23(3): 273–290",
+      "url": "https://doi.org/10.1086/202831"
+    },
+    {
+      "title": "Coe, Diehl & Stuiver 1967, Science 155(3768): 1399–1401",
+      "url": "https://doi.org/10.1126/science.155.3768.1399"
+    }
+  ]
+}

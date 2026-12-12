@@ -1,0 +1,200 @@
+{
+  "id": "xochipilli",
+  "name": "Xochipilli statue",
+  "altNames": [
+    "Xōchipilli",
+    "Statue of Xochipilli (Tlalmanalco)",
+    "El Señor de las Flores"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "Tlalmanalco, State of Mexico",
+  "lat": 19.2044,
+  "lon": -98.8025,
+  "locationPrecision": "approximate",
+  "dateStart": 1450,
+  "dateEnd": 1521,
+  "dateLabel": "c. 1450–1521 CE",
+  "category": "artifact",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "INAH archaeobotanist Aurora Montúfar López and Mesoamerican art historians dispute R. Gordon Wasson and Richard Evans Schultes's 1973 claim that the statue's reliefs catalog specific psychoactive plants and Psilocybe mushrooms, arguing instead that many motifs depict non-psychoactive Valley of Mexico flowers (such as dahlias and Tagetes marigolds) and broader Nahua solar and poetic symbolism.",
+  "summary": "A Late Postclassic Aztec/Chalca volcanic stone sculpture of Xōchipilli ('Prince of Flowers'), unearthed in the mid-19th century on the volcanic slopes near Tlalmanalco and now housed in the Museo Nacional de Antropología in Mexico City. In 1973, ethnomycologist R. Gordon Wasson—relying on botanical identifications by Richard Evans Schultes, Timothy Plowman, and Tommie Lockwood—interpreted the figure's upturned posture and relief-carved floral motifs as an ecstatic trance surrounded by sacred entheogens including Psilocybe aztecorum mushrooms, ololiuhqui morning glory, sinicuichi, tobacco, and cacahuaxochitl. This pharmacological reading remains contested by Mexican archaeobotanists and art historians, who identify several motifs as non-psychoactive regional flora and traditional Nahua solar and poetic emblems.",
+  "details": [
+    "Carved in basaltic andesite with surviving traces of red pigment and standing roughly 115–118 cm tall including its temple-like pedestal, the sculpture was unearthed in the mid-19th century on the slopes of Iztaccíhuatl and Popocatépetl near Tlalmanalco in the historic Chalco region of the State of Mexico. Donated to Mexico's former National Museum by historian Alfredo Chavero in 1882, it is now displayed in the Mexica Hall of the Museo Nacional de Antropología in Mexico City and is stylistically dated to the Late Postclassic period (c. 1450–1521 CE). The deity sits cross-legged on a profusely decorated plinth with his head tilted upward, eyes open, mouth parted, and jaw tensed.",
+    "In his 1973 monograph 'The Role of \"Flowers\" in Nahuatl Culture: A Suggested Interpretation' (Botanical Museum Leaflets, Harvard University 23(8)), R. Gordon Wasson—collaborating with Harvard botanists Richard Evans Schultes, Timothy Plowman, and Tommie Lockwood, and later expanding the argument alongside Albert Hofmann—interpreted the statue as a visual representation of temicxoch ('dream flowers'), or entheogenic rapture. They identified the low-relief carvings across the god's body and throne as stylized representations of five sacred Mesoamerican taxa: Psilocybe aztecorum mushrooms (teonanácatl), morning glory seeds (Ipomoea corymbosa, syn. Turbina corymbosa; ololiuhqui), Heimia salicifolia (sinicuichi), Nicotiana tabacum (tobacco), and Quararibea funebris (cacahuaxochitl).",
+    "No chemical residue analysis ties the sculpture directly to psychoactive compounds, and Wasson's botanical reading has been challenged by Mesoamerican iconographers and archaeobotanists. Art historians such as Laurette Séjourné noted that flowers in Nahuatl poetry and religious thought primarily symbolize the sun, sacred aesthetics, and the flowering of the soul rather than serving solely as pharmacological ciphers. More recently, INAH archaeobotanist Aurora Montúfar López and curators Bertina Olmedo Vera and María del Pilar Cuairán Chavarría—in the 2018 Museo Nacional de Antropología exhibition 'La Xochipilli, el Señor de las Flores'—re-evaluated the reliefs against Basin of Mexico flora and the Cantares mexicanos, proposing that button-like motifs interpreted by Wasson as mushroom caps instead represent native Asteraceae flowers such as wild dahlias (acocoxóchitl) and Tagetes marigolds alongside aromatic ceremonial plants."
+  ],
+  "findings": [
+    "Late Postclassic (c. 1450–1521 CE) Chalca/Aztec basaltic andesite sculpture unearthed near Tlalmanalco and donated to the National Museum by Alfredo Chavero in 1882.",
+    "R. Gordon Wasson (1973), with Richard Evans Schultes, Timothy Plowman, and Tommie Lockwood, interpreted the statue's reliefs as Psilocybe aztecorum mushrooms, Ipomoea corymbosa (ololiuhqui), Heimia salicifolia (sinicuichi), Nicotiana tabacum, and Quararibea funebris.",
+    "Wasson interpreted the deity's upturned head, wide eyes, and tensed jaw as depicting an ecstatic trance state (temicxoch, 'dream flowers').",
+    "Mesoamerican scholars such as Laurette Séjourné emphasized floral imagery as solar and spiritual metaphor in Nahua religion and poetry rather than strictly entheogenic iconography.",
+    "INAH archaeobotanist Aurora Montúfar López and 2018 MNA exhibition curators re-identified contested mushroom-cap and floral reliefs as native Valley of Mexico flora, including wild dahlias (acocoxóchitl) and Tagetes marigolds."
+  ],
+  "plants": [
+    {
+      "common": "Aztec psilocybe mushroom (teonanácatl)",
+      "scientific": "Psilocybe aztecorum",
+      "compounds": [
+        "psilocybin",
+        "psilocin",
+        "baeocystin"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Psilocybe_aztecorum",
+      "image": {
+        "file": "File:Psilocybe aztecorum family photo.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psilocybe_aztecorum_family_photo.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Psilocybe_aztecorum_family_photo.jpg/960px-Psilocybe_aztecorum_family_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Psilocybe aztecorum fruiting bodies native to central Mexican highlands",
+        "credit": "Alan Rockefeller",
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "common": "Ololiuhqui (morning glory)",
+      "scientific": "Ipomoea corymbosa",
+      "compounds": [
+        "ergine (LSA)",
+        "isoergine",
+        "ergoline alkaloids"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa",
+      "image": {
+        "file": "File:Rivea corymbosa 1838.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rivea_corymbosa_1838.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rivea_corymbosa_1838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Historical botanical illustration of Ipomoea corymbosa (syn. Rivea / Turbina corymbosa)",
+        "credit": "Unknown (1838 illustration, presumably C. S. Rafinesque)",
+        "license": "Public domain"
+      }
+    },
+    {
+      "common": "Sinicuichi (sun opener)",
+      "scientific": "Heimia salicifolia",
+      "compounds": [
+        "cryogenine (vertine)",
+        "lythrine",
+        "lyfoline"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Heimia_salicifolia",
+      "image": {
+        "file": "File:Sinicuiche (Heimia salicifolia) I.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sinicuiche_(Heimia_salicifolia)_I.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sinicuiche_%28Heimia_salicifolia%29_I.jpg/960px-Sinicuiche_%28Heimia_salicifolia%29_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Flowering branch of Heimia salicifolia (sinicuichi)",
+        "credit": "Juan Carlos Fonseca Mata",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "common": "Cultivated tobacco (picietl)",
+      "scientific": "Nicotiana tabacum",
+      "compounds": [
+        "nicotine",
+        "nornicotine",
+        "anabasine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Nicotiana_tabacum",
+      "image": {
+        "file": "File:Tabak P9290021.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Tabak_P9290021.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tabak_P9290021.JPG/960px-Tabak_P9290021.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Nicotiana tabacum flowers and foliage",
+        "credit": "Jom / Joachim Müllerchen",
+        "license": "CC BY 2.5"
+      }
+    },
+    {
+      "common": "Cacahuaxochitl (flor de cacao)",
+      "scientific": "Quararibea funebris",
+      "compounds": [
+        "funebrine",
+        "funebral"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Quararibea_funebris",
+      "image": {
+        "file": "File:Quararibea funebris - Mounts Botanical Garden - Palm Beach County, Florida - DSC03701.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Quararibea_funebris_-_Mounts_Botanical_Garden_-_Palm_Beach_County,_Florida_-_DSC03701.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Quararibea_funebris_-_Mounts_Botanical_Garden_-_Palm_Beach_County%2C_Florida_-_DSC03701.jpg/960px-Quararibea_funebris_-_Mounts_Botanical_Garden_-_Palm_Beach_County%2C_Florida_-_DSC03701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Quararibea funebris specimen with white blossoms",
+        "credit": "Daderot",
+        "license": "CC0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Statue of Xochipilli (From the National Museum of Anthropology, Mexico City).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Xochipilli_(From_the_National_Museum_of_Anthropology,_Mexico_City).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Statue_of_Xochipilli_%28From_the_National_Museum_of_Anthropology%2C_Mexico_City%29.jpg/960px-Statue_of_Xochipilli_%28From_the_National_Museum_of_Anthropology%2C_Mexico_City%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Three-quarter view of the Xōchipilli statue seated on its carved pedestal in the Museo Nacional de Antropología, Mexico City",
+      "credit": "Antony Stanley (photograph); Anonymous Chalca artist (sculpture)",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "File:Xochipilli, señor de las flores (vista frontal).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Xochipilli,_se%C3%B1or_de_las_flores_(vista_frontal).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Xochipilli%2C_se%C3%B1or_de_las_flores_%28vista_frontal%29.jpg/960px-Xochipilli%2C_se%C3%B1or_de_las_flores_%28vista_frontal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Front view of the Xōchipilli sculpture during the exhibition 'Xochipilli, señor de las flores' at the Museo Nacional de Antropología",
+      "credit": "Paoruiz",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Xochipilli, señor de las flores (vista trasera).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Xochipilli,_se%C3%B1or_de_las_flores_(vista_trasera).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Xochipilli%2C_se%C3%B1or_de_las_flores_%28vista_trasera%29.jpg/960px-Xochipilli%2C_se%C3%B1or_de_las_flores_%28vista_trasera%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Rear view showing botanical and floral low-relief carvings across the pedestal and figure",
+      "credit": "Paoruiz",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:2013-12-24 Xochipilli 01 anagoria.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:2013-12-24_Xochipilli_01_anagoria.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2013-12-24_Xochipilli_01_anagoria.JPG/960px-2013-12-24_Xochipilli_01_anagoria.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Side view of the statue showing the upturned head, torso reliefs, and carved plinth",
+      "credit": "Anagoria",
+      "license": "CC BY 3.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Xōchipilli",
+      "url": "https://en.wikipedia.org/wiki/X%C5%8Dchipilli"
+    },
+    {
+      "title": "Tlalmanalco",
+      "url": "https://en.wikipedia.org/wiki/Tlalmanalco"
+    },
+    {
+      "title": "National Museum of Anthropology (Mexico)",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Anthropology_(Mexico)"
+    },
+    {
+      "title": "Psilocybe aztecorum",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe_aztecorum"
+    },
+    {
+      "title": "Ipomoea corymbosa",
+      "url": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa"
+    }
+  ],
+  "references": [
+    {
+      "title": "Wasson 1973, Botanical Museum Leaflets, Harvard University 23(8)",
+      "url": "https://doi.org/10.5962/p.168563"
+    },
+    {
+      "title": "Díaz 1979, Journal of Psychedelic Drugs 11(1–2)",
+      "url": "https://doi.org/10.1080/02791072.1979.10472094"
+    },
+    {
+      "title": "Carod-Artal 2015, Neurología (English Edition) 30(1)",
+      "url": "https://doi.org/10.1016/j.nrleng.2011.07.010"
+    },
+    {
+      "title": "J. Paul Getty Museum, The Aztec Pantheon and the Art of Empire",
+      "url": "https://www.getty.edu/art/exhibitions/aztec/"
+    }
+  ]
+}

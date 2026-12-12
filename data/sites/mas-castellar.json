@@ -1,0 +1,124 @@
+{
+  "id": "mas-castellar",
+  "name": "Mas Castellar de Pontós",
+  "altNames": ["Puig Castellar (Pontós)", "Mas Castellar"],
+  "country": "Spain",
+  "countryCode": "724",
+  "region": "Alt Empordà, Girona, Catalonia",
+  "lat": 42.2013,
+  "lon": 2.9012,
+  "locationPrecision": "exact",
+  "dateStart": -400,
+  "dateEnd": -175,
+  "dateLabel": "4th–2nd century BCE",
+  "category": "residue",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Intentional psychoactive or entheogenic use of ergot at Mas Castellar de Pontós is actively contested in scholarship (including by Guerra-Doce 2015), because microscopic sclerotia identification lacks direct molecular alkaloid confirmation (such as LC-MS) and Claviceps purpurea is a common cereal parasite whose presence could reflect accidental grain contamination rather than deliberate ritual preparation.",
+  "summary": "Mas Castellar de Pontós is an Iberian settlement and major grain-storage complex near the Greek colony of Emporion (Empúries) in northeastern Spain, featuring sanctuary and votive contexts associated with the Eleusinian goddesses Demeter and Persephone. Microbotanical and organic residue analyses reported fragments of ergot (Claviceps purpurea) inside a miniature ritual vessel alongside beer and yeast indicators, as well as in the dental calculus of a young adult male mandible.",
+  "details": [
+    "Excavated primarily between 1990 and 1998 under the direction of Enriqueta Pons i Brun (Museu d'Arqueologia de Catalunya-Girona), Mas Castellar de Pontós comprises a fortified Iberian settlement, an extensive 2.5-hectare silo field that specialized in cereal storage and trade with Emporion from the late 5th through 4th centuries BCE, and a later rural establishment with sanctuaries and votive pit deposits dating into the 3rd and early 2nd centuries BCE (such as Fossa 101, c. 200–175 BCE, and a marble altar from the 3rd–2nd century BCE).",
+    "In analyses published in the 2002 site monograph, archaeobotanist Jordi Juan-Tresserras examined microbotanical remains (phytoliths, starch grains, and fungal structures) and organic residues from ritual contexts linked to Demeter and Persephone. He reported microscopic sclerotia fragments of ergot (Claviceps purpurea) alongside beer and yeast traces inside a miniature ceremonial cup, and also identified Claviceps remains embedded in the mineralized dental calculus of a roughly 25-year-old male mandible recovered at the site.",
+    "Because the cult of Demeter and Persephone at Eleusis centred on the barley-based sacred drink kykeon—hypothesized by Wasson, Hofmann, and Ruck (1978) to have contained psychoactive ergot alkaloids—Mas Castellar de Pontós has been interpreted as rare physical evidence of ritual ergot use in a Hellenistic-influenced Mediterranean sanctuary. Scholars remain cautious, however, because microscopic sclerotia identification lacks direct molecular alkaloid confirmation (such as LC-MS) and Claviceps is a common cereal parasite, leaving open whether its presence reflects deliberate preparation (such as alkaline hydrolysis to yield water-soluble lysergic acid amides) or accidental contamination of stored grain."
+  ],
+  "findings": [
+    "Microscopic sclerotia fragments of Claviceps purpurea (ergot) identified by Jordi Juan-Tresserras inside a miniature ritual drinking vessel alongside barley beer and yeast indicators.",
+    "Claviceps remains detected in the dental calculus of a ~25-year-old male mandible from a sanctuary context at the site.",
+    "Cultic architecture, a 3rd–2nd century BCE marble altar, and repurposed cereal silos used as votive offering pits (e.g., Fossa 101, c. 200–175 BCE) linked to the Greek cult of Demeter and Persephone via nearby Emporion.",
+    "Direct material parallel frequently cited in archaeobotanical discussions of the Eleusinian kykeon hypothesis, though micro-residue microscopy alone cannot verify intentional alkaloid extraction."
+  ],
+  "plants": [
+    {
+      "common": "Ergot",
+      "scientific": "Claviceps purpurea",
+      "compounds": [
+        "Ergonovine (ergometrine)",
+        "Ergotamine",
+        "Lysergic acid amide (ergine)"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Claviceps_purpurea",
+      "image": {
+        "file": "File:Claviceps purpurea.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Claviceps_purpurea.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Claviceps_purpurea.JPG/960px-Claviceps_purpurea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dark purplish-black sclerotia of Claviceps purpurea growing on cereal ears",
+        "credit": "Dominique Jacquin",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Altar de mármol (s. II-III a. C.) Mas Castellar (Pontós, Gerona).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Altar_de_m%C3%A1rmol_(s._II-III_a._C.)_Mas_Castellar_(Pont%C3%B3s,_Gerona).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Altar_de_m%C3%A1rmol_%28s._II-III_a._C.%29_Mas_Castellar_%28Pont%C3%B3s%2C_Gerona%29.jpg/960px-Altar_de_m%C3%A1rmol_%28s._II-III_a._C.%29_Mas_Castellar_%28Pont%C3%B3s%2C_Gerona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Marble altar (3rd–2nd century BCE) excavated at Mas Castellar de Pontós, exhibited at the Museu d'Arqueologia de Catalunya in Girona",
+      "credit": "Saint-Aniol",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Poblado íbero de Mas Castellar. Detalle de los silos.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Poblado_%C3%ADbero_de_Mas_Castellar._Detalle_de_los_silos.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Poblado_%C3%ADbero_de_Mas_Castellar._Detalle_de_los_silos.jpg/960px-Poblado_%C3%ADbero_de_Mas_Castellar._Detalle_de_los_silos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Subterranean grain storage silos at Mas Castellar de Pontós, several of which were reused for votive deposits dedicated to Demeter",
+      "credit": "Saint-Aniol",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:Poblado íbero de Mas Castellar (Pontós, Gerona).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Poblado_%C3%ADbero_de_Mas_Castellar_(Pont%C3%B3s,_Gerona).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Poblado_%C3%ADbero_de_Mas_Castellar_%28Pont%C3%B3s%2C_Gerona%29.jpg/960px-Poblado_%C3%ADbero_de_Mas_Castellar_%28Pont%C3%B3s%2C_Gerona%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Excavated walls of the Iberian agrarian settlement in Camp de Dalt at Mas Castellar de Pontós",
+      "credit": "Saint-Aniol",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:Jarra ibérica. Museo de Arqueología de Cataluña.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jarra_ib%C3%A9rica._Museo_de_Arqueolog%C3%ADa_de_Catalu%C3%B1a.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Jarra_ib%C3%A9rica._Museo_de_Arqueolog%C3%ADa_de_Catalu%C3%B1a.jpg/960px-Jarra_ib%C3%A9rica._Museo_de_Arqueolog%C3%ADa_de_Catalu%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "White-painted Iberian ceramic jug (400–300 BCE) from Mas Castellar de Pontós, Museu d'Arqueologia de Catalunya",
+      "credit": "Dorieo",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Poblat ibèric de Puig Castellar (Catalan Wikipedia)",
+      "url": "https://ca.wikipedia.org/wiki/Poblat_ib%C3%A8ric_de_Puig_Castellar"
+    },
+    {
+      "title": "Kykeon",
+      "url": "https://en.wikipedia.org/wiki/Kykeon"
+    },
+    {
+      "title": "Eleusinian Mysteries",
+      "url": "https://en.wikipedia.org/wiki/Eleusinian_Mysteries"
+    },
+    {
+      "title": "Claviceps purpurea",
+      "url": "https://en.wikipedia.org/wiki/Claviceps_purpurea"
+    },
+    {
+      "title": "Empúries",
+      "url": "https://en.wikipedia.org/wiki/Emp%C3%BAries"
+    },
+    {
+      "title": "Iberians",
+      "url": "https://en.wikipedia.org/wiki/Iberians"
+    }
+  ],
+  "references": [
+    {
+      "title": "Pons Brun & Rovira Hortalà 1997, El dipòsit d'ofrenes de la fossa 101 de Mas Castellar de Pontós",
+      "url": "https://doi.org/10.33115/b/9788488762931"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3)",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    },
+    {
+      "title": "Antonopoulos et al. 2026, Scientific Reports (10.1038/s41598-026-39568-3)",
+      "url": "https://doi.org/10.1038/s41598-026-39568-3"
+    }
+  ]
+}

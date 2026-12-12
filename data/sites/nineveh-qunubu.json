@@ -1,0 +1,120 @@
+{
+  "id": "nineveh-qunubu",
+  "name": "Assyrian medical tablets (Nineveh)",
+  "altNames": [
+    "Library of Ashurbanipal",
+    "Kouyunjik medical tablets",
+    "Nineveh Medical Encyclopaedia"
+  ],
+  "country": "Iraq",
+  "countryCode": "368",
+  "region": "Nineveh Governorate",
+  "lat": 36.3594,
+  "lon": 43.1528,
+  "locationPrecision": "exact",
+  "dateStart": -669,
+  "dateEnd": -612,
+  "dateLabel": "c. 669–612 BCE (7th century BCE)",
+  "category": "textual",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Assyriologists including the Chicago Assyrian Dictionary editors, Walter Farber, and Barbara Böck caution that R. Campbell Thompson's identification of medical-tablet terms such as azallû—and even the aromatic qunnabu—with psychoactive Cannabis sativa cannot be confirmed from cuneiform contexts alone, since qunnabu appears mainly in incense and perfume recipes without archaeobotanical corroboration at Nineveh.",
+  "summary": "Over 30,000 cuneiform clay tablets and fragments recovered from the 7th-century BCE Royal Library of Ashurbanipal at Nineveh (Kouyunjik, modern Mosul) preserve extensive Neo-Assyrian medical, lexical, and ritual texts. Beginning with R. Campbell Thompson (1923–1949), researchers interpreted the Akkadian plant terms qunnabu (qunubu) and azallû in Mesopotamian prescriptions and incense recipes as early references to Cannabis sativa. Modern Assyriologists remain divided on the botanical and pharmacological certainty of these equations, noting that qunnabu is attested primarily as an aromatic ingredient and that Nineveh lacks physical cannabis residues.",
+  "details": [
+    "Excavated at the mound of Kouyunjik (ancient Nineveh, on the eastern bank of the Tigris in modern Mosul) by Austen Henry Layard (1849–1851) and Hormuzd Rassam (1852–1854), with later British Museum campaigns by George Smith and R. Campbell Thompson, the Royal Library of Ashurbanipal comprises more than 30,000 clay tablets and fragments. Assembled under King Ashurbanipal (r. 669–c. 631 BCE) and baked hard in the fires that destroyed Nineveh in 612 BCE, the archive includes a standardized medical compendium modernly called the Nineveh Medical Encyclopaedia (12 head-to-toe treatises totaling roughly 50 chapters), alongside pharmacological synonym lists (Uruanna = maštakal) and royal correspondence (Assyrian and Babylonian Letters / State Archives of Assyria).",
+    "In Assyrian Medical Texts (1923), The Assyrian Herbal (1924), and A Dictionary of Assyrian Botany (1949), R. Campbell Thompson identified two cuneiform plant names in the Nineveh and related Neo-Assyrian corpora with hemp or cannabis. First, qunnabu (also spelled qunubu or qunnapu, usually marked with the aromatic determinative ŠIM) enters Mesopotamian records in the first millennium BCE—appearing in Neo-Assyrian royal letters, temple incense lists, and ritual perfumery—and is widely recognized by historical linguists as part of the Eurasian Wanderwort connected to Persian kanab, Scythian/Greek kánnabis, and Latin cannabis. Second, Thompson equated the medical-tablet term azallû (Sumerian a-zal-la) with cannabis, citing recipes used for 'sorrow of heart,' 'Hand of a Ghost' (qāt eṭemmi) neurological complaints, swellings, and childbirth; later cannabis historians such as Ethan Russo (2007) cited both terms as early medical and ritual documentation.",
+    "Specialist lexicographers and historians of Mesopotamian medicine treat these interpretations cautiously. The Chicago Assyrian Dictionary (CAD Q, p. 306) glosses qunnabu conservatively as 'an aromatic (possibly the seed or flower of hemp)' and classifies azallû simply as a 'medicinal plant,' while scholars such as Walter Farber, JoAnn Scurlock, and Barbara Böck (2021) stress the difficulty of mapping cuneiform botanical terms onto Linnaean species and note that qunnabu occurs mainly in multi-ingredient ritual fumigations and oils rather than explicit descriptions of intoxication. No archaeobotanical hemp remains or chemical residues have been recovered from the Nineveh tablets themselves, although GC-MS detection of burnt cannabis resin on an 8th-century BCE Judahite altar at Tel Arad (Arie et al. 2020) demonstrates that psychoactive cannabis was circulating in the Neo-Assyrian sphere of influence."
+  ],
+  "findings": [
+    "More than 30,000 cuneiform tablets and fragments excavated at Kouyunjik (Nineveh) from the 7th-century BCE Library of Ashurbanipal, including 12 systematic medical treatises.",
+    "Attestation of Neo-Assyrian šim qunnabu (qunubu) in first-millennium BCE royal correspondence, Uruanna pharmacological synonym lists, and temple incense or oil recipes.",
+    "Strong linguistic correspondence linking Akkadian qunnabu to the Eurasian Wanderwort underlying Greek kánnabis and modern cannabis.",
+    "Medical prescriptions in the Nineveh corpus using azallû—interpreted by R. Campbell Thompson (1924, 1949) as cannabis—for 'Hand of a Ghost' symptoms, emotional distress, swellings, and gynecological remedies.",
+    "Conservative lexicographical assessment in the Chicago Assyrian Dictionary (CAD), which defines qunnabu as an aromatic (possibly hemp) and leaves azallû as an unidentified medicinal plant."
+  ],
+  "plants": [
+    {
+      "common": "Cannabis",
+      "scientific": "Cannabis sativa",
+      "compounds": [
+        "THC",
+        "CBD"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Cannabis",
+      "image": {
+        "file": "File:Cannabis sativa Koehler drawing.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_Koehler_drawing.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cannabis_sativa_Koehler_drawing.jpg/960px-Cannabis_sativa_Koehler_drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Botanical illustration of Cannabis sativa (Köhler's Medizinal-Pflanzen, 1887)",
+        "credit": "Walther Otto Müller",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Library of Ashurbanipal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Library_of_Ashurbanipal.jpg/960px-Library_of_Ashurbanipal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Cuneiform clay tablets from the Library of Ashurbanipal at Nineveh (British Museum, London)",
+      "credit": "Gary Todd",
+      "license": "CC0"
+    },
+    {
+      "file": "File:Ritual for a substitute king Nineveh.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ritual_for_a_substitute_king_Nineveh.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ritual_for_a_substitute_king_Nineveh.jpg/960px-Ritual_for_a_substitute_king_Nineveh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Seventh-century BCE Neo-Assyrian cuneiform tablet from Nineveh (K.2600 + K.9512 + K.10216, British Museum)",
+      "credit": "Zunkir",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Nineveh - Mashki Gate.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Nineveh_-_Mashki_Gate.jpg/960px-Nineveh_-_Mashki_Gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Ruins of the Mashki Gate at ancient Nineveh (modern Mosul, Iraq)",
+      "credit": "Omar Siddeeq Yousif",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Library of Ashurbanipal",
+      "url": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+    },
+    {
+      "title": "Nineveh",
+      "url": "https://en.wikipedia.org/wiki/Nineveh"
+    },
+    {
+      "title": "History of cannabis",
+      "url": "https://en.wikipedia.org/wiki/History_of_cannabis"
+    },
+    {
+      "title": "Etymology of cannabis",
+      "url": "https://en.wikipedia.org/wiki/Etymology_of_cannabis"
+    },
+    {
+      "title": "Cannabis",
+      "url": "https://en.wikipedia.org/wiki/Cannabis"
+    }
+  ],
+  "references": [
+    {
+      "title": "Böck 2021, \"Mind-altering Plants in Babylonian Medical Sources,\" in The Routledge Companion to Ecstatic Experience in the Ancient World",
+      "url": "https://doi.org/10.4324/9781003041610-10"
+    },
+    {
+      "title": "Russo 2007, Chemistry & Biodiversity 4(8):1614–1648",
+      "url": "https://doi.org/10.1002/cbdv.200790144"
+    },
+    {
+      "title": "Arie, Rosen & Namdar 2020, Tel Aviv 47(1):5–28",
+      "url": "https://doi.org/10.1080/03344355.2020.1732046"
+    },
+    {
+      "title": "The Assyrian Dictionary of the Oriental Institute of the University of Chicago (CAD), Vol. 13 (Q), p. 306",
+      "url": "https://isac.uchicago.edu/research-projects/chicago-assyrian-dictionary"
+    }
+  ]
+}

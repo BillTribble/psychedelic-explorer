@@ -1,0 +1,85 @@
+{
+  "id": "pinwheel-cave",
+  "name": "Pinwheel Cave",
+  "altNames": ["CA-KER-5836"],
+  "country": "United States",
+  "countryCode": "840",
+  "region": "Kern County, California",
+  "lat": 34.9842,
+  "lon": -119.1869,
+  "locationPrecision": "approximate",
+  "dateStart": 1530,
+  "dateEnd": 1890,
+  "dateLabel": "c. 1530–1890 CE",
+  "category": "rock-art",
+  "evidence": "strong",
+  "disputed": false,
+  "disputeNote": "",
+  "summary": "Pinwheel Cave (CA-KER-5836) is a sandstone rock shelter in the San Emigdio Mountains of south-central California featuring a red pinwheel-shaped pictograph above chewed plant-fiber wads ('quids') wedged into ceiling crevices. Multi-analytical testing published in 2020 confirmed that 14 of 15 sampled quids were made from sacred datura (Datura wrightii) and retained the tropane alkaloids scopolamine and atropine. Radiocarbon dating and excavated stratigraphy place use of the shelter from the Late Prehistoric through Colonial and early American periods (c. 1530–1890 CE).",
+  "details": [
+    "Archaeological fieldwork and rock art documentation beginning in 2007 under David W. Robinson (University of Central Lancashire) and collaborators examined Pinwheel Cave within Wind Wolves Preserve, in a borderland associated with Emigdiano Chumash, Yokuts, and Kitanemuk peoples (with contemporary heritage ties to the Tejon Indian Tribe). On the shelter ceiling, red ochre pictographs include a prominent pinwheel motif alongside other painted elements, while fibrous chewed quids were pressed directly into small ceiling cracks beneath the art. Excavations in the cave floor also recovered hopper mortars, manos, projectile points, and shell and glass beads, indicating repeated seasonal and communal use rather than a solitary seclusion site.",
+    "In a 2020 Proceedings of the National Academy of Sciences study, Robinson and colleagues analyzed the ceiling quids and deposits using scanning electron microscopy (SEM), liquid chromatography–mass spectrometry (LC-MS), 3D geometric morphometrics, and accelerator mass spectrometry (AMS) radiocarbon dating. SEM identified 14 of 15 tested quids as Datura wrightii and one as a Yucca species, while LC-MS detected the hallucinogenic tropane alkaloids scopolamine and atropine in the quids. 3D morphometric comparisons documented molar compression marks consistent with in-situ chewing, and AMS dating of Quid H returned a 95.4% calibrated range of 420–295 cal BP (1530–1655 CE), within an occupational chronology extending to c. 1890 CE.",
+    "The Pinwheel Cave assemblage provides the first direct chemical and macrobotanical confirmation of hallucinogen ingestion at a rock art site. Drawing on Native Californian ethnography—in which the Chumash revered Datura as the supernatural figure Momoy in communal and initiation rituals—researchers interpreted the red pinwheel painting as a depiction of the unfurling Datura wrightii flower (and adjacent imagery as a possible hawkmoth pollinator) anchoring shared ritual practice. While this finding challenges older Altered States of Consciousness models that viewed geometric rock art primarily as illustrations of entoptic trance visions, the identification of chewed Datura quids at the site is uncontested."
+  ],
+  "findings": [
+    "14 of 15 analyzed ceiling quids identified as Datura wrightii via scanning electron microscopy (1 identified as Yucca sp.).",
+    "Tropane alkaloids scopolamine and atropine detected directly in the quids by liquid chromatography–mass spectrometry (LC-MS).",
+    "3D geometric morphometric analysis showed molar compression marks, indicating human chewing inside the cave beneath the pictographs.",
+    "AMS radiocarbon dating of Quid H yielded 420–295 cal BP (1530–1655 CE, 95.4% probability), within a site chronology spanning c. 1530–1890 CE.",
+    "Excavated floor assemblage included groundstone (mortars, manos), projectile points, and shell and glass beads indicating communal temporary residence.",
+    "Red pinwheel ceiling pictograph interpreted as representing an unfurling Datura wrightii flower rather than abstract entoptic trance geometry."
+  ],
+  "plants": [
+    {
+      "common": "Sacred datura",
+      "scientific": "Datura wrightii",
+      "compounds": ["Scopolamine", "Atropine"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Datura_wrightii",
+      "image": {
+        "file": "File:Datura wrightii flower2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Datura_wrightii_flower2.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Datura_wrightii_flower2.jpg/960px-Datura_wrightii_flower2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sacred datura (Datura wrightii) flower",
+        "credit": "Dlarsen",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [],
+  "wikipedia": [
+    {
+      "title": "Rock art of the Chumash people",
+      "url": "https://en.wikipedia.org/wiki/Rock_art_of_the_Chumash_people"
+    },
+    {
+      "title": "Wind Wolves Preserve",
+      "url": "https://en.wikipedia.org/wiki/Wind_Wolves_Preserve"
+    },
+    {
+      "title": "Datura wrightii",
+      "url": "https://en.wikipedia.org/wiki/Datura_wrightii"
+    },
+    {
+      "title": "Chumash people",
+      "url": "https://en.wikipedia.org/wiki/Chumash_people"
+    }
+  ],
+  "references": [
+    {
+      "title": "Robinson et al. 2020, PNAS 117(49):31026–31037",
+      "url": "https://doi.org/10.1073/pnas.2014529117"
+    },
+    {
+      "title": "Robinson et al. 2020 (Open Access, PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733795/"
+    },
+    {
+      "title": "Robinson 2013, American Antiquity 78(2):302–321",
+      "url": "https://doi.org/10.7183/0002-7316.78.2.302"
+    },
+    {
+      "title": "Robinson 2011, California Archaeology 3(1):31–52",
+      "url": "https://doi.org/10.1179/cal.2011.3.1.31"
+    }
+  ]
+}

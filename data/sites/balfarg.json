@@ -1,0 +1,117 @@
+{
+  "id": "balfarg",
+  "name": "Balfarg henge",
+  "altNames": ["Balfarg–Balbirnie ceremonial complex", "Balfarg Riding School"],
+  "country": "United Kingdom",
+  "countryCode": "826",
+  "region": "Fife, Scotland",
+  "lat": 56.2153,
+  "lon": -3.1593,
+  "locationPrecision": "exact",
+  "dateStart": -3000,
+  "dateEnd": -2500,
+  "dateLabel": "c. 3000–2500 BCE",
+  "category": "residue",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Long et al. (1999) re-examined the Grooved Ware pottery residues from Balfarg Riding School and Balfarg henge and found no evidence of black henbane or other toxic plants, concluding that Moffat's (1993) original palynological and macrofossil identifications were unreplicable and likely affected by methodological flaws or contamination in porous ceramic crusts.",
+  "summary": "Balfarg henge and the adjacent Balfarg Riding School site form a Late Neolithic ceremonial complex in Glenrothes, Fife, where Grooved Ware pottery was deposited in timber circles, pits, and enclosures around 3000–2500 BCE. A 1993 specialist study of charred crusts on Balfarg Grooved Ware sherds claimed to identify pollen and seeds of black henbane (Hyoscyamus niger), sparking a widely cited hypothesis that Neolithic groups brewed a narcotic ritual ale at the complex. Subsequent re-analysis in 1999 failed to replicate any henbane remains, leaving the psychoactive plant claim heavily contested.",
+  "details": [
+    "Roger Mercer excavated Balfarg henge in 1977–1978, uncovering a 64.9-metre enclosure ditch and outer bank surrounding a 25-metre timber circle of 16 posts (with additional concentric post rings) and two later concentric stone circles, followed by a central Beaker-period inhumation around 1900 BCE. Alder charcoal from timber-circle feature A7 yielded a conventional radiocarbon determination of 4180 ± 50 BP (GU-1160; c. 2890–2620 cal BCE). Between 1983 and 1985, Gordon J. Barclay and Christopher J. Russell-White excavated the neighbouring Balfarg Riding School area, documenting Early Neolithic pits, two rectangular timber mortuary structures, an enclosing ditch, and substantial assemblages of Late Neolithic Grooved Ware pottery; Bayesian modelling of the Balfarg Riding School Grooved Ware contexts places deposition between c. 3110–2940 cal BCE and 2905–2445 cal BCE.",
+    "In the 1993 excavation monograph, environmental specialist Brian Moffat reported palynological and macrofossil assessments of organic crusts adhering to Grooved Ware sherds from Balfarg Riding School and the henge. Moffat interpreted the residues as cereal-based mixtures containing meadowsweet (Filipendula ulmaria) pollen alongside pollen and broken seeds identified as black henbane (Hyoscyamus niger). Drawing on models of prehistoric ritual intoxication developed by Andrew Sherratt, Colin Richards (1993) and later brewing researchers such as Merryn Dineley interpreted the large Grooved Ware vessels as containers for a fermented cereal beverage or ritual brew spiked with henbane for ceremonial feasting.",
+    "In 1999, Deborah J. Long, Paula Milburn, M. Jane Bunting, Richard Tipping, and Timothy G. Holden published a formal re-evaluation of the pollen and macrofossil content of the Balfarg Grooved Ware crusts in the Journal of Archaeological Science. While confirming cereal-derived residues and meadowsweet pollen consistent with food or fermented beverage preparation, Long et al. found no evidence of Hyoscyamus niger or any other poisonous plant in the sampled residues. They highlighted severe methodological limitations in extracting microfossils from exposed, porous ceramic crusts without adequate taphonomic controls, and later syntheses such as Elisa Guerra-Doce (2015) treat Balfarg as an unconfirmed and disputed claim for prehistoric psychoactive plant use."
+  ],
+  "findings": [
+    "Grooved Ware sherds from Balfarg henge and Balfarg Riding School were dated by associated radiocarbon determinations (including GU-1160, 4180 ± 50 BP) and Bayesian modelling to c. 3000–2500 BCE.",
+    "Brian Moffat (1993) reported cereal residues, meadowsweet (Filipendula ulmaria) pollen, and pollen and seed fragments identified as black henbane (Hyoscyamus niger) in organic crusts on Grooved Ware vessels.",
+    "Colin Richards (1993) and Merryn Dineley interpreted the claimed henbane-and-cereal residues as evidence for ritually spiked Neolithic ale or mind-altering brews at the ceremonial complex.",
+    "Long et al. (1999) re-analysed the Balfarg Grooved Ware residues, confirmed cereal and meadowsweet traces, and found zero evidence of black henbane or other toxic plants.",
+    "Current archaeological syntheses treat the Balfarg henbane claim as unverified due to microfossil contamination and misidentification risks in porous ceramic crusts."
+  ],
+  "plants": [
+    {
+      "common": "Black henbane",
+      "scientific": "Hyoscyamus niger",
+      "compounds": ["Hyoscyamine", "Scopolamine", "Tropane alkaloids"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyoscyamus_niger",
+      "image": {
+        "file": "File:Hyoscyamus niger - Köhler–s Medizinal-Pflanzen-073.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-073.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Hyoscyamus_niger_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-073.jpg",
+        "caption": "Botanical illustration of black henbane (Hyoscyamus niger) from Köhler's Medizinal-Pflanzen (1887)",
+        "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Balfarg Henge Remains, Glenrothes.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Balfarg_Henge_Remains,_Glenrothes.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Balfarg_Henge_Remains%2C_Glenrothes.jpg/960px-Balfarg_Henge_Remains%2C_Glenrothes.jpg",
+      "caption": "Balfarg henge remains in Glenrothes showing the two surviving standing stones, timber-circle marker posts, and henge ditch",
+      "credit": "RRRW001",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Balfarg Henge - geograph.org.uk - 6716044.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Balfarg_Henge_-_geograph.org.uk_-_6716044.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Balfarg_Henge_-_geograph.org.uk_-_6716044.jpg/960px-Balfarg_Henge_-_geograph.org.uk_-_6716044.jpg",
+      "caption": "View across the Balfarg henge earthwork and interior monument",
+      "credit": "Sandy Gerrard",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "File:Balfarg henge - geograph.org.uk - 7467492.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Balfarg_henge_-_geograph.org.uk_-_7467492.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Balfarg_henge_-_geograph.org.uk_-_7467492.jpg/960px-Balfarg_henge_-_geograph.org.uk_-_7467492.jpg",
+      "caption": "Standing stone and reconstructed timber-circle post markers at Balfarg henge",
+      "credit": "Bill Harrison",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "File:Balfarg mortuary enclosure - geograph.org.uk - 3201107.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Balfarg_mortuary_enclosure_-_geograph.org.uk_-_3201107.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Balfarg_mortuary_enclosure_-_geograph.org.uk_-_3201107.jpg/960px-Balfarg_mortuary_enclosure_-_geograph.org.uk_-_3201107.jpg",
+      "caption": "Marked outline of the Neolithic timber mortuary enclosure at Balfarg Riding School within the Balfarg ceremonial complex",
+      "credit": "Kevin J Tolmie",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Balfarg",
+      "url": "https://en.wikipedia.org/wiki/Balfarg"
+    },
+    {
+      "title": "Hyoscyamus niger",
+      "url": "https://en.wikipedia.org/wiki/Hyoscyamus_niger"
+    },
+    {
+      "title": "Grooved ware",
+      "url": "https://en.wikipedia.org/wiki/Grooved_ware"
+    },
+    {
+      "title": "Henge",
+      "url": "https://en.wikipedia.org/wiki/Henge"
+    }
+  ],
+  "references": [
+    {
+      "title": "Long et al. 1999, Journal of Archaeological Science 26(1)",
+      "url": "https://doi.org/10.1006/jasc.1998.0308"
+    },
+    {
+      "title": "Barclay & Russell-White 1993, Proceedings of the Society of Antiquaries of Scotland 123",
+      "url": "https://doi.org/10.9750/PSAS.123.43.210"
+    },
+    {
+      "title": "Mercer 1981, Proceedings of the Society of Antiquaries of Scotland 111",
+      "url": "https://doi.org/10.9750/PSAS.111.63.171"
+    },
+    {
+      "title": "Guerra-Doce 2015, Journal of Archaeological Method and Theory 22(3)",
+      "url": "https://doi.org/10.1007/s10816-014-9205-z"
+    }
+  ]
+}

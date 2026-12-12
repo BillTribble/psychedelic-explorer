@@ -1,0 +1,154 @@
+{
+  "id": "rigveda-soma",
+  "name": "Soma in the Rigveda",
+  "altNames": [
+    "Rigvedic Soma",
+    "Soma Pavamana"
+  ],
+  "country": "India",
+  "countryCode": "356",
+  "region": "Punjab (Sapta Sindhu)",
+  "lat": 31.1663,
+  "lon": 74.9418,
+  "locationPrecision": "approximate",
+  "dateStart": -1500,
+  "dateEnd": -1200,
+  "dateLabel": "c. 1500–1200 BCE",
+  "category": "textual",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Vedic philologists such as John Brough (1971) and Harry Falk (1989) dispute entheogenic identifications like R. Gordon Wasson's Amanita muscaria (1968) and Flattery and Schwartz's Peganum harmala (1989), arguing that early Vedic and Avestan texts describe a wakefulness-promoting stimulant—most plausibly Ephedra—rather than a visionary hallucinogen.",
+  "summary": "The Rigveda, the oldest Sanskrit corpus composed orally in the Sapta Sindhu (Greater Punjab) region of northwestern South Asia c. 1500–1200 BCE, devotes an entire book (Mandala 9) and major hymns elsewhere to soma, a pressed plant drink shared by priests and deities. While hymns such as Rigveda 8.48 celebrate soma as conferring immortality, light, and poetic insight, the original plant's botanical identity remains unresolved and actively debated between stimulant (Ephedra) and entheogenic (Amanita muscaria, Peganum harmala) hypotheses.",
+  "details": [
+    "Composed in early Vedic Sanskrit across ten books (maṇḍalas) totaling 1,028 hymns, the Rigveda Samhita places its core geographical horizon in the Sapta Sindhu ('Land of the Seven Rivers', centered on Greater Punjab). Philological, linguistic, and comparative evidence—including shared deities with Mitanni treaties of c. 1450–1350 BCE and the absence of iron—dates the bulk of composition to roughly 1500–1200 BCE, with systematization around 1200–1000 BCE (Witzel; Jamison & Brereton 2014). Mandala 9, comprising 114 hymns dedicated to Soma Pavamāna ('self-purifying Soma'), alongside passages such as Rigveda 8.48, provides the earliest extensive textual record of a psychoactive or invigorating ritual drink in South Asia.",
+    "Rigvedic hymns describe soma simultaneously as a mountain-grown plant, a pressed juice, and a deity closely allied with the warrior-god Indra. Priests pounded the stalks (aṃśu) with pressing stones (grāvan), rinsed them with water, strained the brownish-yellow extract through sheep's wool into wooden vats, and mixed it with milk, curds, or barley meal. In Rigveda 8.48.3, poets proclaim: 'We have drunk the soma; we have become immortal; we have gone to the light; we have found the gods.' Linguistic comparison with Avestan haoma points to a shared Proto-Indo-Iranian ritual tradition (*sauma-, 'pressed extract'), likely shaped in part by Central Asian contact.",
+    "Because no contemporary botanical specimens survive from Rigvedic contexts, scholars have debated soma's identity for over two centuries. R. Gordon Wasson (1968) famously interpreted soma as the fly-agaric mushroom (Amanita muscaria), a proposal rejected on philological and botanical grounds by John Brough (1971), while David Flattery and Martin Schwartz (1989) proposed Syrian rue (Peganum harmala) as a harmala-alkaloid hallucinogen in an Iranian haoma context. Conversely, Harry Falk (1989) and Jan Houben (2003) argue that the texts describe alertness, wakefulness in all-night rituals, and martial vigor rather than hallucinations, making ephedrine-bearing Ephedra species (such as E. gerardiana and E. intermedia)—still used in Parsi haoma rituals and known in Central Asian languages by *sauma-derived names—the leading scholarly candidate. Later South Indian somayāga traditions use leafless vines such as Cynanchum acidum as ritual substitutes, and Viktor Sarianidi's 1990s claims of Ephedra, poppy, and cannabis residues in Central Asian BMAC temples were not confirmed by independent re-analyses in 1995 and 2002–2003."
+  ],
+  "findings": [
+    "Mandala 9 of the Rigveda comprises 114 hymns devoted entirely to Soma Pavamāna, detailing the pounding, straining, and mixing of pressed plant stalks.",
+    "Rigveda 8.48 celebrates soma as inducing light, fearlessness, poetic speech, and perceived immortality (ápāma sómam amṛ́tā abhūma).",
+    "Comparative Indo-Iranian philology links Vedic soma with Avestan haoma (Proto-Indo-Iranian *sauma-), indicating an origin predating the split of Indic and Iranian traditions.",
+    "No verified physical plant remains survive from Rigvedic Punjab; independent tests (1995, 2002–2003) failed to confirm Sarianidi's claimed Ephedra/poppy/cannabis traces at BMAC sites.",
+    "Scholarly consensus leans toward Ephedra species as a stimulant rather than an entheogen, though Amanita muscaria and Peganum harmala hypotheses remain widely cited in ethnobotanical literature."
+  ],
+  "plants": [
+    {
+      "common": "Ephedra",
+      "scientific": "Ephedra gerardiana",
+      "compounds": [
+        "Ephedrine",
+        "Pseudoephedrine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephedra_gerardiana",
+      "image": {
+        "file": "File:Ephedra gerardiana - Botanischer Garten, Dresden, Germany - DSC08778.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Ephedra_gerardiana_-_Botanischer_Garten,_Dresden,_Germany_-_DSC08778.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ephedra_gerardiana_-_Botanischer_Garten%2C_Dresden%2C_Germany_-_DSC08778.JPG/960px-Ephedra_gerardiana_-_Botanischer_Garten%2C_Dresden%2C_Germany_-_DSC08778.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Ephedra gerardiana specimen cultivated at the Botanical Garden in Dresden, Germany",
+        "credit": "Daderot",
+        "license": "CC0"
+      }
+    },
+    {
+      "common": "Fly agaric",
+      "scientific": "Amanita muscaria",
+      "compounds": [
+        "Muscimol",
+        "Ibotenic acid"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+      "image": {
+        "file": "File:Amanita muscaria Aberystwyth 2023.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amanita_muscaria_Aberystwyth_2023.jpg/960px-Amanita_muscaria_Aberystwyth_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Amanita muscaria fruiting bodies at various growth stages in Ceredigion, Wales",
+        "credit": "Kieran Roy Powell",
+        "license": "CC BY 4.0"
+      }
+    },
+    {
+      "common": "Syrian rue",
+      "scientific": "Peganum harmala",
+      "compounds": [
+        "Harmine",
+        "Harmaline",
+        "Harmalol"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Peganum_harmala",
+      "image": {
+        "file": "File:Peganum harmala kz02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peganum_harmala_kz02.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Peganum_harmala_kz02.jpg/960px-Peganum_harmala_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Peganum harmala growing in the Hrazdan valley, Yerevan, Armenia",
+        "credit": "Krzysztof Ziarnek, Kenraiz",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Rigveda MS2097.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rigveda_MS2097.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Rigveda_MS2097.jpg/960px-Rigveda_MS2097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Early 19th-century Sanskrit paper manuscript of the Rigveda in Devanagari script with red Vedic accents (Schøyen Collection MS 2097)",
+      "credit": "Unknown author",
+      "license": "Public domain"
+    },
+    {
+      "file": "File:Rigveda palm leaf, Sanskrit language, Sharada script, Kashmir.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rigveda_palm_leaf,_Sanskrit_language,_Sharada_script,_Kashmir.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Rigveda_palm_leaf%2C_Sanskrit_language%2C_Sharada_script%2C_Kashmir.jpg/960px-Rigveda_palm_leaf%2C_Sanskrit_language%2C_Sharada_script%2C_Kashmir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Kashmiri Rigveda manuscript fragment in Sharada script, preserved at the Bhandarkar Oriental Research Institute, Pune",
+      "credit": "Ms Sarah Welch",
+      "license": "CC0"
+    },
+    {
+      "file": "File:1500-1200 BCE Rigveda, manuscript page sample i, Mandala 1, Hymn 1 (Sukta 1), Adhyaya 1, lines 1.1.1 to 1.1.9, Sanskrit, Devanagari.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1500-1200_BCE_Rigveda,_manuscript_page_sample_i,_Mandala_1,_Hymn_1_(Sukta_1),_Adhyaya_1,_lines_1.1.1_to_1.1.9,_Sanskrit,_Devanagari.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/1500-1200_BCE_Rigveda%2C_manuscript_page_sample_i%2C_Mandala_1%2C_Hymn_1_%28Sukta_1%29%2C_Adhyaya_1%2C_lines_1.1.1_to_1.1.9%2C_Sanskrit%2C_Devanagari.jpg/960px-1500-1200_BCE_Rigveda%2C_manuscript_page_sample_i%2C_Mandala_1%2C_Hymn_1_%28Sukta_1%29%2C_Adhyaya_1%2C_lines_1.1.1_to_1.1.9%2C_Sanskrit%2C_Devanagari.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Devanagari manuscript page of Rigveda Mandala 1, Hymn 1 (1.1.1–1.1.9) with traditional accent marks",
+      "credit": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Soma (drink)",
+      "url": "https://en.wikipedia.org/wiki/Soma_(drink)"
+    },
+    {
+      "title": "Rigveda",
+      "url": "https://en.wikipedia.org/wiki/Rigveda"
+    },
+    {
+      "title": "Botanical identity of soma–haoma",
+      "url": "https://en.wikipedia.org/wiki/Botanical_identity_of_soma%E2%80%93haoma"
+    },
+    {
+      "title": "Ephedra gerardiana",
+      "url": "https://en.wikipedia.org/wiki/Ephedra_gerardiana"
+    },
+    {
+      "title": "Amanita muscaria",
+      "url": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+    },
+    {
+      "title": "Peganum harmala",
+      "url": "https://en.wikipedia.org/wiki/Peganum_harmala"
+    }
+  ],
+  "references": [
+    {
+      "title": "Falk 1989, 'Soma I and II', Bulletin of the School of Oriental and African Studies 52(1): 77–90",
+      "url": "https://doi.org/10.1017/S0041977X00023077"
+    },
+    {
+      "title": "Brough 1971, 'Soma and Amanita muscaria', Bulletin of the School of Oriental and African Studies 34(2): 331–362",
+      "url": "https://doi.org/10.1017/S0041977X0012957X"
+    },
+    {
+      "title": "Houben 2003, 'The Soma-Haoma problem: Introductory overview and observations on the discussion', Electronic Journal of Vedic Studies 9(1): 3–44",
+      "url": "https://doi.org/10.11588/ejvs.2003.1.783"
+    }
+  ]
+}

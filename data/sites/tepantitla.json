@@ -1,0 +1,121 @@
+{
+  "id": "tepantitla",
+  "name": "Tepantitla murals (Teotihuacan)",
+  "altNames": [
+    "Palacio de Tepantitla",
+    "Tlalocan mural",
+    "Great Goddess mural"
+  ],
+  "country": "Mexico",
+  "countryCode": "484",
+  "region": "State of Mexico",
+  "lat": 19.6936,
+  "lon": -98.8381,
+  "locationPrecision": "exact",
+  "dateStart": 450,
+  "dateEnd": 600,
+  "dateLabel": "c. 450–600 CE",
+  "category": "artifact",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Art historians including Karl Taube, Annabeth Headrick, and Zoltán Paulinyi dispute Peter Furst's 1974 identification of the mural's branching vine as psychoactive morning glory (ololiuhqui), interpreting the stylized motif instead as a cosmological World Tree or mountain-tree associated with water, fertility, and composite Teotihuacan deities rather than a botanically identifiable hallucinogen.",
+  "summary": "The Tepantitla compound at Teotihuacan, excavated in 1942, preserves lime-plaster frescoes including a central deity mural once interpreted as the rain god Tlaloc's paradise (Tlalocan) and later reinterpreted as the 'Great Goddess' of Teotihuacan. In 1974, anthropologist Peter Furst (consulting ethnobotanist Richard Evans Schultes) proposed that the branching flowering vine rising behind the deity represents psychoactive morning glory (Ipomoea corymbosa / ololiuhqui), while R. Gordon Wasson later suggested mushroom motifs in the surrounding water scenes. Because no chemical residues or botanical remains have been recovered and art historians generally read the stylized flora as a cosmic World Tree or mountain-tree, the entheogenic identification remains disputed.",
+  "details": [
+    "Tepantitla is an elite multi-family residential compound located roughly 500 meters northeast of the Pyramid of the Sun at Teotihuacan. Discovered and first excavated in 1942 under Mexican archaeologist Alfonso Caso, its portico walls preserve brightly painted lime-plaster murals stylistically dated to Teotihuacan's Late Classic Xolalpan to Metepec phases (c. 450–600 CE). In the main composition, a frontally facing masked deity wearing an avian headdress and a fanged nosepiece pours streams of water, seeds, and shells above a lower frieze—dubbed 'Tlalocan' by Caso—depicting small figures singing, swimming, dancing, and playing stickball along water channels.",
+    "For three decades after 1942, scholars followed Caso in identifying the central figure as a male rain deity ancestral to the Aztec Tlaloc. In 1974, anthropologist Peter T. Furst—paralleling art historian Esther Pasztory's doctoral research published in 1976—argued that the deity was instead a female Mother or Great Goddess tied to water and vegetation. Consulting ethnobotanist Richard Evans Schultes, Furst interpreted the twisting, two-toned flowering branches sprouting above the figure's headdress as the psychoactive morning glory vine (Ipomoea corymbosa, syn. Turbina corymbosa), whose seeds (ololiuhqui) contain ergoline alkaloids such as ergine (LSA) and were used in later Mesoamerican divination. In 1980, R. Gordon Wasson additionally suggested that small mushroom-like elements along the lower water registers represented sacred Psilocybe mushrooms.",
+    "Both entheogenic hypotheses rest exclusively on visual interpretation and ethnographic analogy rather than archaeobotanical or chemical evidence, and subsequent Mesoamericanist scholarship has largely rejected or revised them. Karl Taube (1983) reinterpreted the figure as the 'Teotihuacan Spider Woman' associated with weaving, darkness, and warfare, while Annabeth Headrick (2007, 2015) read the sprouting vine as the Mesoamerican World Tree or 'mountain-tree' rather than a specific pharmacological plant. Zoltán Paulinyi (2006) challenged the unified 'Great Goddess' category itself as a conflation of up to six distinct deities, and Elisa Mandell (2015) questioned applying binary gender attributions to Teotihuacan iconography."
+  ],
+  "findings": [
+    "Lime-plaster frescoes excavated at the Tepantitla residential compound in 1942 and dated to the Xolalpan–Metepec phases (c. 450–600 CE)",
+    "Upper panel depicts a frontal deity in a green bird headdress and fanged nose pendant pouring water, seeds, and shells from outstretched hands",
+    "Branching, stylized flowering vine above the deity's headdress, inhabited by spiders and butterflies, interpreted by Peter Furst (1974) as psychoactive morning glory (Ipomoea corymbosa)",
+    "Lower 'Tlalocan' frieze shows miniature figures in an aquatic landscape singing, dancing, and playing stickball",
+    "No archaeobotanical seeds or chemical alkaloid residues of morning glory or Psilocybe have been recovered from the compound"
+  ],
+  "plants": [
+    {
+      "common": "Morning glory (ololiuhqui)",
+      "scientific": "Ipomoea corymbosa",
+      "compounds": [
+        "Ergine (LSA)",
+        "Isoergine",
+        "Ergoline alkaloids"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa",
+      "image": {
+        "file": "File:Rivea corymbosa 1838.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rivea_corymbosa_1838.jpg",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rivea_corymbosa_1838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "1838 botanical illustration of Ipomoea corymbosa (formerly Rivea / Turbina corymbosa), source of ololiuhqui seeds",
+        "credit": "Unknown (presumably Rafinesque himself)",
+        "license": "Public domain"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Great Goddess of Teotihuacan (T Aleto).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Great_Goddess_of_Teotihuacan_(T_Aleto).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Great_Goddess_of_Teotihuacan_%28T_Aleto%29.jpg/960px-Great_Goddess_of_Teotihuacan_%28T_Aleto%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Reproduction of the Tepantitla Great Goddess and Tlalocan mural at the National Museum of Anthropology, Mexico City, showing the branching vine motif above the deity's headdress",
+      "credit": "Thomas Aleto from Riverside, PA",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Teotihuacan Tepantitla Tlalocan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Teotihuacan_Tepantitla_Tlalocan.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Teotihuacan_Tepantitla_Tlalocan.jpg/960px-Teotihuacan_Tepantitla_Tlalocan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "In-situ detail of the Tlalocan mural at the Tepantitla compound, Teotihuacan",
+      "credit": "HJPD",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Mural en Tepantitla - Museo Nacional de Antropología - Sala 4 - Teotihuacan.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Mural_en_Tepantitla_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_4_-_Teotihuacan.png",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Mural_en_Tepantitla_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_4_-_Teotihuacan.png/960px-Mural_en_Tepantitla_-_Museo_Nacional_de_Antropolog%C3%ADa_-_Sala_4_-_Teotihuacan.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Close view of the Tepantitla Great Goddess mural reconstruction in Sala 4 (Teotihuacan) of the National Museum of Anthropology",
+      "credit": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Teotihuacán (Tepantitla) (5).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Teotihuac%C3%A1n_(Tepantitla)_(5).jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Teotihuac%C3%A1n_%28Tepantitla%29_%285%29.jpg/960px-Teotihuac%C3%A1n_%28Tepantitla%29_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "caption": "Archaeological remains of the Palacio de Tepantitla compound at Teotihuacan",
+      "credit": "Dge",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Great Goddess of Teotihuacan",
+      "url": "https://en.wikipedia.org/wiki/Great_Goddess_of_Teotihuacan"
+    },
+    {
+      "title": "Teotihuacan",
+      "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+    },
+    {
+      "title": "Ipomoea corymbosa",
+      "url": "https://en.wikipedia.org/wiki/Ipomoea_corymbosa"
+    }
+  ],
+  "references": [
+    {
+      "title": "Paulinyi 2006, Ancient Mesoamerica 17(1): 1–15 — The \"Great Goddess\" of Teotihuacan: Fiction or Reality?",
+      "url": "https://doi.org/10.1017/S0956536106060020"
+    },
+    {
+      "title": "Mandell 2015, Ancient Mesoamerica 26(1): 29–49 — A New Analysis of the Gender Attribution of the \"Great Goddess\" of Teotihuacan",
+      "url": "https://doi.org/10.1017/S0956536115000024"
+    },
+    {
+      "title": "Headrick 2015, Heart of Creation, pp. 83–100 — Gardening with the Great Goddess at Teotihuacan",
+      "url": "https://doi.org/10.2307/jj.30347747.10"
+    },
+    {
+      "title": "Carod-Artal 2015, Neurología 30(1): 42–49 — Hallucinogenic drugs in pre-Columbian Mesoamerican cultures",
+      "url": "https://doi.org/10.1016/j.nrleng.2011.07.010"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "shanidar",
+  "name": "Shanidar Cave",
+  "altNames": [
+    "Shanidar IV 'flower burial'"
+  ],
+  "country": "Iraq",
+  "countryCode": "368",
+  "region": "Bradost Mountain, Erbil Governorate (Kurdistan Region)",
+  "lat": 36.8326,
+  "lon": 44.2197,
+  "locationPrecision": "exact",
+  "dateStart": -58050,
+  "dateEnd": -48050,
+  "dateLabel": "c. 60,000–50,000 BP",
+  "category": "burial",
+  "evidence": "weak",
+  "disputed": true,
+  "disputeNote": "Sommer (1999) and later excavators argue the pollen clumps were most likely carried in by burrowing jirds (Meriones persicus) or bees rather than placed as a flower offering.",
+  "summary": "Neanderthal burial whose soil samples contained clumps of pollen, including Ephedra (a stimulant plant) and yarrow, read by Ralph Solecki as a deliberate 'flower burial'. It is the oldest claimed association between hominins and pharmacologically active plants — and one of the most contested.",
+  "details": [
+    "Ralph Solecki excavated Shanidar Cave between 1951 and 1960, recovering the remains of ten Neanderthals. Soil taken from around the individual known as Shanidar 4 was analysed by palynologist Arlette Leroi-Gourhan, who reported unusual concentrations of pollen from several flowering species.",
+    "Among the taxa were Ephedra (source of the alkaloid ephedrine), Achillea (yarrow), Centaurea and grape hyacinth (Muscari). Several of these plants are still used in regional folk medicine, which led Solecki to propose that the dead had been laid on, or covered with, flowers.",
+    "Renewed excavations from 2015 (Pomeroy, Barker and colleagues) found a new individual, Shanidar Z, next to the original findspot and re-examined the sediments. The pollen evidence is now widely regarded as intrusive, but the site remains a touchstone in debates about Neanderthal ritual and plant knowledge."
+  ],
+  "findings": [
+    "Pollen clumps from ~8 flowering taxa in soil around Shanidar 4",
+    "Ephedra pollen (ephedrine-bearing stimulant plant)",
+    "Yarrow (Achillea) and Centaurea pollen",
+    "Rodent burrows in the same deposits (basis of the intrusion argument)"
+  ],
+  "plants": [
+    {
+      "common": "Ephedra (joint-pine)",
+      "scientific": "Ephedra distachya",
+      "compounds": [
+        "ephedrine",
+        "pseudoephedrine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Ephedra_(plant)",
+      "image": {
+        "file": "File:Ephedra distachya (with cones) 2011 1.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ephedra_distachya_(with_cones)_2011_1.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ephedra_distachya_%28with_cones%29_2011_1.jpg/960px-Ephedra_distachya_%28with_cones%29_2011_1.jpg",
+        "caption": "Ephedra distachya with ripe cones",
+        "credit": "Le.Loup.Gris",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "common": "Yarrow",
+      "scientific": "Achillea millefolium",
+      "compounds": [
+        "thujone (trace)",
+        "achilleine"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Achillea_millefolium",
+      "image": {
+        "file": "File:Yarrow (Achillea millefolium).jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Yarrow_(Achillea_millefolium).jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Yarrow_%28Achillea_millefolium%29.jpg/960px-Yarrow_%28Achillea_millefolium%29.jpg",
+        "caption": "Yarrow (Achillea millefolium) on top of Janče hill (800 m), Slovenia. Size of flower is around 3×3 cm. Stack of 9 macro photos.",
+        "credit": "Petar Milošević",
+        "license": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Shanidar Cave10.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shanidar_Cave10.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Shanidar_Cave10.jpg/960px-Shanidar_Cave10.jpg",
+      "caption": "Shanidar Cave on Bradost Mountain",
+      "credit": "Khoshhat",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Shanidar Cave2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Shanidar_Cave2.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Shanidar_Cave2.jpg/960px-Shanidar_Cave2.jpg",
+      "caption": "Inside Shanidar Cave",
+      "credit": "Khoshhat",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Shanidar Cave",
+      "url": "https://en.wikipedia.org/wiki/Shanidar_Cave"
+    },
+    {
+      "title": "Neanderthal behavior",
+      "url": "https://en.wikipedia.org/wiki/Neanderthal_behavior"
+    }
+  ],
+  "references": [
+    {
+      "title": "Solecki 1975, 'Shanidar IV, a Neanderthal flower burial in northern Iraq', Science 190",
+      "url": "https://doi.org/10.1126/science.190.4217.880"
+    },
+    {
+      "title": "Sommer 1999, 'The Shanidar IV flower burial: a re-evaluation', Cambridge Archaeological Journal 9(1)",
+      "url": "https://doi.org/10.1017/S0959774300015249"
+    },
+    {
+      "title": "Pomeroy et al. 2020, 'New Neanderthal remains associated with the flower burial at Shanidar Cave', Antiquity 94",
+      "url": "https://doi.org/10.15184/aqy.2019.207"
+    }
+  ]
+}

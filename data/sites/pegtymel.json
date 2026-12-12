@@ -1,0 +1,109 @@
+{
+  "id": "pegtymel",
+  "name": "Pegtymel petroglyphs",
+  "altNames": ["Kaikuul Bluff petroglyphs", "Kaykuul Cliff", "Kalenmyon"],
+  "country": "Russia",
+  "countryCode": "643",
+  "region": "Chukotka Autonomous Okrug",
+  "lat": 69.5407,
+  "lon": 174.5331,
+  "locationPrecision": "exact",
+  "dateStart": -1000,
+  "dateEnd": 1000,
+  "dateLabel": "c. 1st millennium BCE – 1st millennium CE",
+  "category": "rock-art",
+  "evidence": "moderate",
+  "disputed": true,
+  "disputeNote": "Skeptical archaeologists and rock-art researchers (alongside broader critiques of paleo-ethnomycology) question reading the cap-headed figures as literal fly-agaric ingestion, arguing that the motifs lack associated botanical residue or direct dates and may represent ceremonial headdresses, winter hoods, or stylized regalia.",
+  "summary": "Eurasia's northernmost major rock-art gallery, discovered in 1965 along the Kaikuul cliffs on the lower Pegtymel River in Chukotka, features hundreds of pecked petroglyphs dating broadly to the 1st millennium BCE through the 1st millennium CE. Alongside scenes of reindeer, whale, and polar-bear hunting, 34 anthropomorphic—predominantly female—figures appear with large mushroom-shaped caps over or replacing their heads. Researchers following Nikolai Dikov interpret these motifs through historic Siberian Amanita muscaria shamanism, though whether they depict psychoactive mushrooms or ceremonial headgear remains debated.",
+  "details": [
+    "First reported by geologist Nikolai Samorukov in August 1965 and systematically surveyed in 1967–1968 by Soviet archaeologist Nikolai N. Dikov (published in Russian in 1971 and translated into English by Richard L. Bland in 1999), the Pegtymel gallery stretches roughly 500 metres along the Kaikuul cliff on the right bank of the Pegtymel River near Mount Keinynei. Dikov documented more than 100 figure groups across 12 rock faces, and subsequent Russian–Italian and Institute of Archaeology RAS expeditions led by Ekaterina Devlet (2003–2008) and later Elena Levanova and Yuri Svoysky (from 2021) mapped roughly 300 engraved surfaces using polymer moulding, photogrammetry, and 3D modelling.",
+    "Because the open-air petroglyphs are pecked into dark rock faces without organic pigments, direct radiocarbon dating of the engravings has not been established, and organomineral surface films reflect later environmental accumulation rather than carving dates. Chronology therefore depends on motif typology, depicted hunting equipment, and material-science analysis. Scanning electron microscopy and elemental mapping at the Kurchatov Institute (Greshnikov et al. 2019) identified copper and zinc micro-traces inside pecked grooves, pointing to metal (bronze or brass) tools and an early phase around the end of the 2nd to early 1st millennium BCE, while broader archaeological estimates span the 1st millennium BCE into the 1st millennium CE (including polar-bear hunting scenes attributed to the 5th–8th centuries CE).",
+    "Among depictions of swimming-reindeer spearing from boats, dwellings, and marine hunting stand 34 anthropomorphic figures—mostly female, some shown with braids or long earrings—crowned with or merged into bulbous, umbrella-shaped forms, alongside oversized mushroom motifs. Dikov, Ekaterina Devlet, and ethnomycologist Giorgio Samorini interpreted these figures as representations of fly agaric (Amanita muscaria) rituals or the visionary 'amanita-girl' spirits recorded in historic Chukchi and Koryak ethnography. Critics of literal entheogenic readings note that iconography alone cannot confirm psychoactive use and suggest the caps could represent ceremonial headdresses, winter hoods, or stylized hairstyles."
+  ],
+  "findings": [
+    "Over 100 composition groups (expanded to ~300 engraved rock surfaces in 2000s–2020s surveys) across ~500 m of the Kaikuul cliff.",
+    "34 anthropomorphic figures—predominantly female—depicted with large bulbous, cap-shaped forms above or replacing their heads.",
+    "Extensive subsistence scenes showing reindeer hunting from boats, whale hunting, and polar-bear hunting.",
+    "Trace copper and zinc particles inside pecked grooves (Kurchatov Institute, 2019) indicating use of bronze or brass tools.",
+    "Strong regional ethnographic parallels in historic Chukchi and Koryak Amanita muscaria ('amanita-girl' spirit) traditions, though headdress alternatives remain contested."
+  ],
+  "plants": [
+    {
+      "common": "Fly agaric",
+      "scientific": "Amanita muscaria",
+      "compounds": ["muscimol", "ibotenic acid"],
+      "wikipedia": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+      "image": {
+        "file": "File:Amanita muscaria Aberystwyth 2023.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_Aberystwyth_2023.jpg",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amanita_muscaria_Aberystwyth_2023.jpg/960px-Amanita_muscaria_Aberystwyth_2023.jpg",
+        "caption": "Fly agaric (Amanita muscaria) fruiting bodies at multiple growth stages",
+        "credit": "Kieran Roy Powell",
+        "license": "CC BY 4.0"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "File:Петроглифы р. Пегтымель.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D1%80._%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C.JPG",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D1%80._%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C.JPG/960px-%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D1%80._%D0%9F%D0%B5%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C.JPG",
+      "caption": "Pegtymel rock art panel along the Pegtymel River, Iultinsky District, Chukotka",
+      "credit": "Konstantin Beketov",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:4 Пегтымель петроглиф Охота на кита.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:4_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84_%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D0%BD%D0%B0_%D0%BA%D0%B8%D1%82%D0%B0.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/4_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84_%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D0%BD%D0%B0_%D0%BA%D0%B8%D1%82%D0%B0.jpg",
+      "caption": "Whale-hunting petroglyph panel below the mouth of Kaikuul Creek, Pegtymel",
+      "credit": "Devyatkin Vladimir",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Петроглифы Пегтымель олени 02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8_02.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84%D1%8B_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8_02.jpg",
+      "caption": "Reindeer petroglyphs below the mouth of Kaikuul Creek, Mount Keinynei area",
+      "credit": "Devyatkin Vladimir",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:4 Пегтымель петроглиф 3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:4_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84_3.jpg",
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/4_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84_3.jpg/960px-4_%D0%9F%D0%B5%D0%B3%D1%82%D1%8B%D0%BC%D0%B5%D0%BB%D1%8C_%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D0%BB%D0%B8%D1%84_3.jpg",
+      "caption": "Petroglyph panel below the mouth of Kaikuul Creek, Mount Keinynei area",
+      "credit": "Devyatkin Vladimir",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "wikipedia": [
+    {
+      "title": "Pegtymel",
+      "url": "https://en.wikipedia.org/wiki/Pegtymel"
+    },
+    {
+      "title": "Amanita muscaria",
+      "url": "https://en.wikipedia.org/wiki/Amanita_muscaria"
+    },
+    {
+      "title": "Chukchi people",
+      "url": "https://en.wikipedia.org/wiki/Chukchi_people"
+    },
+    {
+      "title": "Shamanism in Siberia",
+      "url": "https://en.wikipedia.org/wiki/Shamanism_in_Siberia"
+    }
+  ],
+  "references": [
+    {
+      "title": "Samorini, G. 2019, Journal of Psychedelic Studies 3(2): 63–80",
+      "url": "https://doi.org/10.1556/2054.2019.008"
+    },
+    {
+      "title": "Greshnikov et al. 2019, Kurchatov Institute & IA RAS natural-scientific studies of Pegtymel petroglyphs",
+      "url": "https://doi.org/10.25681/IARAS.2019.978-5-202-01433-8.59-69"
+    }
+  ]
+}
