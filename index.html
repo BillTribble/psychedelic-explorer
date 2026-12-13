@@ -7,11 +7,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Psychedelic Explorer — Ancient Psychedelic &amp; Entheogen Sites on a Map and Timeline</title>
+  <title>PsychExplorer — Ancient Psychedelic &amp; Entheogen Sites on a Map and Timeline</title>
   <meta name="description" content="An interactive world map and timeline of archaeological and historical evidence for psychedelic and entheogenic plant use, from Upper Paleolithic cave art (c. 21,500 BP) to ethnographic traditions — with sources, images and the disputed claims flagged.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Psychedelic Explorer">
-  <meta property="og:title" content="Psychedelic Explorer">
+  <meta property="og:site_name" content="PsychExplorer">
+  <meta property="og:title" content="PsychExplorer">
   <meta property="og:description" content="Interactive world map and timeline of ancient psychedelic and entheogenic plant use, with sources and disputed claims flagged.">
   <meta name="theme-color" content="#F9FAFD">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -56,7 +56,7 @@
   <header class="app-bar" id="app-bar">
     <svg class="app-logo" viewBox="0 0 64 64" aria-hidden="true"><use href="favicon.svg#glyph"></use></svg>
     <div class="app-titles">
-      <h1 class="app-title">Psychedelic Explorer</h1>
+      <h1 class="app-title">PsychExplorer</h1>
       <span class="app-sub" id="app-sub">Ancient psychedelic &amp; entheogen sites</span>
     </div>
     <div class="app-bar-actions">
@@ -74,7 +74,6 @@
         <button class="map-tool" id="zoom-fit" type="button" title="Whole world" aria-label="Whole world"><span class="material-symbols-outlined">public</span></button>
       </div>
       <div class="map-legend" id="map-legend" aria-hidden="true"></div>
-      <p class="map-credit">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></p>
     </section>
 
     <aside class="panel" id="panel" aria-label="Site details" hidden>
@@ -96,6 +95,21 @@
       </div>
     </section>
   </main>
+
+  <!-- Mobile: floating timeline button (under the theme toggle) and full-screen, two-screens-wide timeline sheet -->
+  <button class="tl-fab" id="tl-fab" type="button" title="Timeline" aria-label="Show timeline" aria-controls="tl-sheet" aria-expanded="false">
+    <span class="material-symbols-outlined">timeline</span>
+  </button>
+  <section class="tl-sheet" id="tl-sheet" aria-label="Timeline" hidden>
+    <div class="tl-sheet-head">
+      <h2 class="tl-sheet-title">Timeline</h2>
+      <span class="tl-sheet-hint">Scroll sideways · tap a site</span>
+      <button class="icon-btn tl-sheet-close" id="tl-sheet-close" type="button" title="Close timeline" aria-label="Close timeline"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <div class="tl-sheet-scroll" id="tl-sheet-scroll">
+      <svg class="tl-sheet-svg" id="tl-sheet-svg" role="img" aria-label="All sites on a timeline (log scale of years before present)"></svg>
+    </div>
+  </section>
 
   <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
     <button class="icon-btn lb-close" id="lb-close" type="button" title="Close (Esc)" aria-label="Close"><span class="material-symbols-outlined">close</span></button>

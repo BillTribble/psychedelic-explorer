@@ -109,6 +109,87 @@ PX.timeline = (function () {
     }
   }
 
+  // ── Mobile sheet: full-screen timeline, two screens wide, scrolls sideways, site names beside the dots ──
+  let elFab = null, elSheet = null, elSheetScroll = null, elSheetSvg = null;
+  const shortName = (n) => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').replace(/['‘’"“”]/g, '').trim(); return t.length > 24 ? t.slice(0, 23).trimEnd() + '…' : t; };
+
+  function renderSheet() {
+    const vw = elSheetScroll.clientWidth || window.innerWidth;
+    const h = Math.max(320, elSheetScroll.clientHeight || 600);
+    const w = Math.round(vw * 2);
+    const pad = 28;
+    const axisY = h - 30;
+    elSheetSvg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    elSheetSvg.setAttribute('width', w);
+    elSheetSvg.setAttribute('height', h);
+    elSheetSvg.replaceChildren();
+
+    // Pack each dot + name into the lowest lane where it doesn't collide with the previous label.
+    const placed = [], laneEnd = [];
+    allSites.forEach((s) => {
+      const x = xForYear(s.dateStart, w, pad);
+      const label = shortName(s.name);
+      const right = x + 12 + label.length * 6.1;
+      let lane = laneEnd.findIndex((end) => x - 8 > end);
+      if (lane < 0) { lane = laneEnd.length; laneEnd.push(0); }
+      laneEnd[lane] = right;
+      placed.push({ s, x, lane, label });
+    });
+    const lanes = laneEnd.length;
+    const laneH = Math.max(14, Math.min(30, (axisY - 24) / Math.max(1, lanes)));
+
+    let lastLabelX = -999;
+    TICKS.forEach((tk) => {
+      const xn = xForYear(tk.y, w, pad), x = xn.toFixed(1);
+      elSheetSvg.appendChild(PX.svgEl('line', { class: 'tl-sheet-grid', x1: x, y1: 12, x2: x, y2: axisY }));
+      if (xn - lastLabelX < 66) return;
+      const txt = PX.svgEl('text', { class: 'tl-tick-label', x, y: h - 10 });
+      txt.textContent = tk.label;
+      elSheetSvg.appendChild(txt);
+      lastLabelX = xn;
+    });
+    elSheetSvg.appendChild(PX.svgEl('line', { class: 'tl-axis', x1: pad, y1: axisY, x2: w - pad, y2: axisY }));
+
+    placed.forEach(({ s, x, lane, label }) => {
+      const y = axisY - 16 - lane * laneH;
+      const g = PX.svgEl('g', {
+        class: 'tl-node' + (s.id === currentId ? ' tl-node-active' : ''),
+        transform: `translate(${x.toFixed(1)},${y.toFixed(1)})`,
+        tabindex: '0', role: 'button', 'data-id': s.id,
+        'aria-label': `${s.dateLabel}: ${s.name}`,
+      });
+      g.appendChild(PX.svgEl('rect', { class: 'tl-node-hit', x: -12, y: -12, width: 24 + label.length * 6.1, height: 24 }));
+      g.appendChild(PX.svgEl('circle', { class: 'tl-node-dot', r: 6, fill: PX.catColour(s.category) }));
+      const t = PX.svgEl('text', { class: 'tl-sheet-label', x: 11, y: 4 });
+      t.textContent = label;
+      g.appendChild(t);
+      const choose = () => { closeSheet(); hooks.onSelect && hooks.onSelect(s, { fly: true }); };
+      g.addEventListener('click', choose);
+      g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(); } });
+      elSheetSvg.appendChild(g);
+    });
+  }
+
+  function openSheet() {
+    if (hooks.onUserInteract) hooks.onUserInteract();
+    elSheet.hidden = false;
+    elFab.setAttribute('aria-expanded', 'true');
+    renderSheet();
+    const cur = currentId && elSheetSvg.querySelector(`.tl-node[data-id="${CSS.escape(currentId)}"]`);
+    const target = cur || elSheetSvg.querySelector(`.tl-node[data-id="${CSS.escape((tourSites[0] || {}).id || '')}"]`);
+    if (target) {
+      const x = target.transform.baseVal.consolidate().matrix.e;
+      elSheetScroll.scrollLeft = Math.max(0, x - elSheetScroll.clientWidth / 2);
+    }
+    elSheet.querySelector('#tl-sheet-close').focus({ preventScroll: true });
+  }
+
+  function closeSheet() {
+    if (!elSheet || elSheet.hidden) return;
+    elSheet.hidden = true;
+    elFab.setAttribute('aria-expanded', 'false');
+  }
+
   /** Before any site is chosen, one big Start button stands in for Prev / Next. */
   function syncTransport() {
     if (!elStart) return;
@@ -158,9 +239,19 @@ PX.timeline = (function () {
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       const dlg = document.getElementById('lightbox');
       if (dlg && dlg.open) return;
+      if (elSheet && !elSheet.hidden) return;
       if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
     });
+
+    elFab = document.getElementById('tl-fab');
+    elSheet = document.getElementById('tl-sheet');
+    elSheetScroll = document.getElementById('tl-sheet-scroll');
+    elSheetSvg = document.getElementById('tl-sheet-svg');
+    elFab.addEventListener('click', openSheet);
+    document.getElementById('tl-sheet-close').addEventListener('click', () => { closeSheet(); elFab.focus(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !elSheet.hidden) closeSheet(); });
+    window.addEventListener('resize', () => { if (!elSheet.hidden) renderSheet(); });
 
     renderTrack();
 

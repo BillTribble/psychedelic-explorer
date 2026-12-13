@@ -87,8 +87,11 @@ PX.panel = (function () {
     catChip.appendChild(PX.el('span', null, cat.label));
     chips.appendChild(catChip);
 
-    const evLabel = PX.EVIDENCE[site.evidence] || site.evidence;
-    chips.appendChild(PX.el('span', `chip chip-evidence-${site.evidence}`, evLabel));
+    // Disputed already says it all for weak-evidence sites: show one chip, not both.
+    if (!(site.disputed === true && site.evidence === 'weak')) {
+      const evLabel = PX.EVIDENCE[site.evidence] || site.evidence;
+      chips.appendChild(PX.el('span', `chip chip-evidence-${site.evidence}`, evLabel));
+    }
 
     if (site.disputed === true) {
       const dChip = PX.el('span', 'chip chip-disputed');

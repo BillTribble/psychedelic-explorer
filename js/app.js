@@ -45,7 +45,12 @@ window.PX = window.PX || {};
   function buildSearch(onPick) {
     const actions = document.querySelector('.app-bar-actions');
     if (!actions) return;
-    const wrap = PX.el('div', 'site-search');
+    const wrap = PX.el('div', 'site-search is-collapsed');
+    const opener = PX.el('button', 'icon-btn site-search-open');
+    opener.type = 'button';
+    opener.title = 'Search sites';
+    opener.setAttribute('aria-label', 'Search sites, plants, countries');
+    opener.appendChild(PX.icon('search'));
     const field = PX.el('div', 'site-search-field');
     field.appendChild(PX.icon('search'));
     const input = document.createElement('input');
@@ -65,8 +70,18 @@ window.PX = window.PX || {};
 
     const results = PX.el('div', 'site-search-results');
     results.hidden = true;
+    wrap.appendChild(opener);
     wrap.appendChild(field);
     wrap.appendChild(results);
+
+    // Collapsed to a search icon until tapped; folds back when emptied and left, or after a pick / Esc.
+    const expand = () => { wrap.classList.remove('is-collapsed'); input.focus(); };
+    const collapse = () => { input.value = ''; render(''); wrap.classList.add('is-collapsed'); };
+    opener.addEventListener('click', expand);
+    input.addEventListener('keydown', (e) => { if (e.key === 'Escape') { collapse(); opener.focus(); } });
+    wrap.addEventListener('focusout', () => setTimeout(() => {
+      if (!wrap.contains(document.activeElement) && !input.value.trim()) collapse();
+    }, 0));
     actions.insertBefore(wrap, actions.firstChild);
 
     function render(q) {
@@ -96,9 +111,7 @@ window.PX = window.PX || {};
           btn.appendChild(dot);
           btn.appendChild(main);
           btn.addEventListener('click', () => {
-            results.hidden = true;
-            input.value = '';
-            clear.hidden = true;
+            collapse();
             onPick(s);
           });
           results.appendChild(btn);
