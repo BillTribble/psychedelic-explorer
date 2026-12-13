@@ -57,8 +57,6 @@ PX.map = (function () {
         'aria-label': `${s.name}, ${s.dateLabel}${s.disputed ? ', disputed' : ''}` });
       const title = PX.svgEl('title'); title.textContent = `${s.name} · ${s.dateLabel}${s.disputed ? ' · Disputed' : ''}`;
       g.appendChild(title);
-      g.appendChild(PX.svgEl('circle', { class: 'marker-halo', r: DOT_R + 7 }));
-      if (s.disputed) g.appendChild(PX.svgEl('circle', { class: 'marker-ring', r: DOT_R + 3.5 }));
       g.appendChild(PX.svgEl('circle', { class: 'marker-dot', r: DOT_R, fill: PX.catColour(s.category) }));
       const label = PX.svgEl('text', { class: 'marker-label', 'text-anchor': 'middle', y: -(DOT_R + 8) });
       label.textContent = s.name.length > 34 ? s.name.slice(0, 32) + '…' : s.name;

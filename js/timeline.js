@@ -95,8 +95,6 @@ PX.timeline = (function () {
       title.textContent = `${s.dateLabel} · ${s.name} (${s.country})${s.disputed ? ' · Disputed' : ''}`;
       g.appendChild(title);
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-hit', r: 10 }));
-      g.appendChild(PX.svgEl('circle', { class: 'tl-node-halo', r: 8.5 }));
-      if (s.disputed) g.appendChild(PX.svgEl('circle', { class: 'tl-node-ring', r: 6 }));
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-dot', r: 4.2, fill: PX.catColour(s.category) }));
 
       const choose = () => { hooks.onSelect && hooks.onSelect(s, { fly: true }); };

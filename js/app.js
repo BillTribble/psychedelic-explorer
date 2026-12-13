@@ -40,10 +40,6 @@ window.PX = window.PX || {};
       item.appendChild(PX.el('span', null, c.label));
       leg.appendChild(item);
     });
-    const disp = PX.el('span', 'legend-item');
-    disp.appendChild(PX.el('span', 'legend-ring'));
-    disp.appendChild(PX.el('span', null, 'Disputed'));
-    leg.appendChild(disp);
   }
 
   function buildSearch(onPick) {
