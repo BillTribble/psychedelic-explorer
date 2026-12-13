@@ -381,10 +381,10 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 }
 .tour-btn .material-symbols-outlined { font-size: 22px; }
 .tour-btn:active { transform: scale(0.97); }
-.tour-btn-prev { padding: 0 20px 0 14px; background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
-.tour-btn-prev:hover { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); }
-.tour-btn-next { padding: 0 14px 0 20px; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
-.tour-btn-next:hover { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24); }
+.tour-btn-prev { padding: 0 20px 0 14px; background: var(--md-sys-color-surface-container-lowest); color: var(--md-sys-color-on-surface); }
+.tour-btn-prev:hover { background: var(--md-sys-color-surface-container-high); }
+.tour-btn-next { padding: 0 14px 0 20px; background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.tour-btn-next:hover { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); }
 @media (max-width: 640px) {
   .tl-controls, .tl-transport { width: 100%; }
   .tour-btn { flex: 1 1 0; min-width: 0; height: 42px; }
