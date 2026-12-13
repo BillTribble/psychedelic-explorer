@@ -52,6 +52,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Fasting and ritual purging",
+      "note": "Ramón Pané and Las Casas describe fasting before cohoba and purging by vomiting with carved spatulas, many of which survive in museum collections.",
+      "basis": "documented"
+    },
+    {
+      "name": "Areíto song and dance",
+      "note": "Communal areíto ceremonies combined chanting, dancing and drumming, and chroniclers link them to cohoba rites.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Deity Figure (Zemí) MET DP295635.jpg",

@@ -159,11 +159,19 @@ PX.panel = (function () {
       elBody.appendChild(renderSection('Plants & Substances', list));
     }
 
-    if (site.disputed === true && site.disputeNote) {
-      const box = PX.el('div', 'dispute-box');
-      box.appendChild(PX.icon('gavel'));
-      box.appendChild(PX.el('div', null, site.disputeNote));
-      elBody.appendChild(box);
+    if (site.otherRoutes && site.otherRoutes.length) {
+      const list = PX.el('ul', 'route-list');
+      site.otherRoutes.forEach((r) => {
+        const li = PX.el('li', 'route-card');
+        const head = PX.el('div', 'route-head');
+        head.appendChild(PX.el('span', 'route-name', r.name));
+        const hyp = r.basis === 'hypothesis';
+        head.appendChild(PX.el('span', `route-basis route-basis-${hyp ? 'hypothesis' : 'documented'}`, hyp ? 'Hypothesis' : 'Documented'));
+        li.appendChild(head);
+        if (r.note) li.appendChild(PX.el('div', 'route-note', r.note));
+        list.appendChild(li);
+      });
+      elBody.appendChild(renderSection('Other Routes to Altered States', list));
     }
 
     if (site.images && site.images.length) {
@@ -178,6 +186,13 @@ PX.panel = (function () {
       const ul = PX.el('ul', 'findings-list');
       site.findings.forEach((f) => ul.appendChild(PX.el('li', null, f)));
       elBody.appendChild(renderSection('Key Findings', ul));
+    }
+
+    if (site.disputed === true && site.disputeNote) {
+      const box = PX.el('div', 'dispute-box');
+      box.appendChild(PX.icon('gavel'));
+      box.appendChild(PX.el('div', null, site.disputeNote));
+      elBody.appendChild(box);
     }
 
     if (site.details && site.details.length) {

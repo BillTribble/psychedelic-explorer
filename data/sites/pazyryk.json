@@ -70,6 +70,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Enclosed smoke tent",
+      "note": "Kurgan 2 preserved six-pole frames once covered with felt or leather over the censers, matching Herodotus (4.73–75), who says Scythians crept into felt tents and threw hemp onto red-hot stones, 'howling with delight' in the vapour.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:PazyrykMounds 013 6483.jpg",

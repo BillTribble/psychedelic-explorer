@@ -52,6 +52,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Harp music",
+      "note": "Angular harps (konghou) recovered from Yanghai graves suggest that music was part of burial or shamanic ritual in the community.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Perspective drawing of M90 in No.1 Plateau, Yanghai Cemetery.jpg",

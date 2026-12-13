@@ -85,6 +85,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Chanted hymns during the pressing",
+      "note": "The Mandala 9 hymns were sung while the soma stalks were pressed and filtered, so chanting and the drink were inseparable in the rite.",
+      "basis": "documented"
+    },
+    {
+      "name": "The long-haired ascetic (keśin)",
+      "note": "Rigveda 10.136 describes a long-haired muni who 'rides the wind' in an ecstatic state; scholars debate whether ascetic discipline, a drink shared with Rudra, or both are meant.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Rigveda MS2097.jpg",

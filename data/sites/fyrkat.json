@@ -50,6 +50,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Chanted spirit-songs (varðlokkur)",
+      "note": "Eiríks saga rauða (ch. 4) describes a völva on a high seat during a seiðr rite, in which women sang varðlokkur songs to call the spirits before she prophesied.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Fyrkat vinkingeborgen.Panorama.ajb.jpg",

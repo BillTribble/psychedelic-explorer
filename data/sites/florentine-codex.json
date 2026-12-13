@@ -85,6 +85,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Fasting before the mushroom feast",
+      "note": "Sahagún's informants (Book 9) describe merchants who ate the mushrooms with honey and took no food beforehand, drinking only chocolate through the night.",
+      "basis": "documented"
+    },
+    {
+      "name": "Dance, song and weeping",
+      "note": "The same passage describes eaters dancing, singing and weeping as the visions came on.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Florentine Codex f.140v medicinal plants.jpg",

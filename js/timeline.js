@@ -1,4 +1,4 @@
-// Chronological timeline panel with non-linear (log years BP) axis, filters, and Play/Pause flight tour.
+// Chronological timeline panel with non-linear (log years BP) axis and Prev / Next stepping through the tour order.
 window.PX = window.PX || {};
 
 PX.timeline = (function () {
@@ -27,9 +27,9 @@ PX.timeline = (function () {
 
   const speed = 0.5;
   let hooks = {}, allSites = [], tourSites = [];
-  let currentId = null, playing = false, playRunId = 0, dwellTimer = 0;
+  let currentId = null;
 
-  let elPlay = null, elPlayIcon = null, elPrev = null, elNext = null;
+  let elPrev = null, elNext = null;
   let elTrack = null, elSvg = null;
   let nodeEls = new Map();
 
@@ -99,7 +99,7 @@ PX.timeline = (function () {
       if (s.disputed) g.appendChild(PX.svgEl('circle', { class: 'tl-node-ring', r: 6 }));
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-dot', r: 4.2, fill: PX.catColour(s.category) }));
 
-      const choose = () => { pause(); hooks.onSelect && hooks.onSelect(s, { fly: true }); };
+      const choose = () => { hooks.onSelect && hooks.onSelect(s, { fly: true }); };
       g.addEventListener('click', choose);
       g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(); } });
       elSvg.appendChild(g);
@@ -120,64 +120,8 @@ PX.timeline = (function () {
     });
   }
 
-  function sleep(ms, runId) {
-    return new Promise((resolve) => {
-      dwellTimer = setTimeout(() => resolve(runId === playRunId && playing), ms);
-    });
-  }
-
-  function syncPlayButton() {
-    if (!elPlay || !elPlayIcon) return;
-    elPlayIcon.textContent = playing ? 'pause' : 'play_arrow';
-    elPlay.setAttribute('aria-label', playing ? 'Pause' : 'Play');
-    elPlay.title = playing ? 'Pause (Space)' : 'Play (Space)';
-  }
-
-  async function runTour(startIdx, runId) {
-    for (let i = startIdx; i < tourSites.length; i++) {
-      if (!playing || runId !== playRunId) return;
-      const site = tourSites[i];
-      setCurrent(site.id);
-      hooks.onSelect && hooks.onSelect(site, { fly: false });
-      const ok = await (hooks.flyToSite ? hooks.flyToSite(site, speed) : Promise.resolve(true));
-      if (!ok || !playing || runId !== playRunId) return;
-      const dwellMs = Math.round(5200 / speed);
-      const keptGoing = await sleep(dwellMs, runId);
-      if (!keptGoing) return;
-    }
-    if (runId === playRunId) {
-      playing = false;
-      syncPlayButton();
-    }
-  }
-
-  function play() {
-    if (!tourSites.length) return;
-    if (playing) return;
-    playing = true;
-    const runId = ++playRunId;
-    syncPlayButton();
-    const curIdx = tourSites.findIndex((s) => s.id === currentId);
-    const startIdx = curIdx < 0 || curIdx >= tourSites.length - 1 ? 0 : curIdx + 1;
-    runTour(startIdx, runId);
-  }
-
-  function pause() {
-    if (!playing) return;
-    playing = false;
-    playRunId++;
-    clearTimeout(dwellTimer);
-    syncPlayButton();
-  }
-
-  function togglePlay() {
-    if (playing) pause();
-    else play();
-  }
-
   function step(delta) {
     if (!tourSites.length) return;
-    pause();
     const curIdx = tourSites.findIndex((s) => s.id === currentId);
     let nextIdx;
     if (curIdx < 0) nextIdx = delta >= 0 ? 0 : tourSites.length - 1;
@@ -191,14 +135,11 @@ PX.timeline = (function () {
     computeTour();
     hooks = h || {};
 
-    elPlay = document.getElementById('tl-play');
-    elPlayIcon = elPlay.querySelector('.material-symbols-outlined');
     elPrev = document.getElementById('tl-prev');
     elNext = document.getElementById('tl-next');
     elTrack = document.getElementById('tl-track');
     elSvg = document.getElementById('tl-svg');
 
-    elPlay.addEventListener('click', togglePlay);
     elPrev.addEventListener('click', () => step(-1));
     elNext.addEventListener('click', () => step(1));
 
@@ -207,8 +148,7 @@ PX.timeline = (function () {
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
       const dlg = document.getElementById('lightbox');
       if (dlg && dlg.open) return;
-      if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
-      else if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
     });
 
@@ -223,10 +163,9 @@ PX.timeline = (function () {
     init,
     setCurrent,
     setStageNote: () => {},
-    play,
-    pause,
     step,
+    /** The guided tour order: Tassili first, chronological to the present, pre-Tassili weak-evidence sites last. */
+    tourSites: () => tourSites.slice(),
     getSpeed: () => speed,
-    isPlaying: () => playing,
   };
 })();

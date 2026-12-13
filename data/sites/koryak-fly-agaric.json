@@ -50,6 +50,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Frame-drumming and singing",
+      "note": "Waldemar Jochelson's Jesup Expedition monograph (1908) describes Koryak family and professional shamanic rituals built on the frame drum and song.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Koryak shaman woman.jpeg",

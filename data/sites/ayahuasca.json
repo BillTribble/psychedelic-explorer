@@ -69,6 +69,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Dieta: restricted diet and isolation",
+      "note": "Vegetalistas and Shipibo apprentices keep strict diets (no salt, sugar, pork or alcohol), sexual abstinence and often isolation in the forest for weeks to months.",
+      "basis": "documented"
+    },
+    {
+      "name": "Icaros (healing songs) in darkness",
+      "note": "Ceremonies are held at night in darkness, where the healer's whistled and sung icaros are said to steer the visions.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Ayahuasca brewing 02.jpg",

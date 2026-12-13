@@ -85,6 +85,23 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Ritual fasting",
+      "note": "Initiates fasted in imitation of the grieving Demeter, then broke the fast with the kykeon, as the Homeric Hymn to Demeter and the formula quoted by Clement of Alexandria ('I have fasted, I have drunk the kykeon') attest.",
+      "basis": "documented"
+    },
+    {
+      "name": "Procession along the Sacred Way",
+      "note": "A day-long procession of roughly 20 km from Athens to Eleusis, with the ecstatic cry 'Iakch' o Iakche' (Herodotus 8.65, Aristophanes' Frogs), left initiates exhausted before the night rites.",
+      "basis": "documented"
+    },
+    {
+      "name": "Darkness and sudden light",
+      "note": "The rite climaxed at night in the Telesterion, where (as Plutarch's comparison of death to initiation describes) wandering in darkness gave way to a sudden blaze of light from the hierophant's fire.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Overall view of the Telesterion, the \"place for initiation\", Eleusis (16177191605).jpg",

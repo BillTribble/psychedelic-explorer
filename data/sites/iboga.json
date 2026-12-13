@@ -53,6 +53,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "All-night music and dance",
+      "note": "Bwiti ceremonies run through the night to the eight-stringed ngombi harp, the mouth bow and polyrhythmic percussion, with dancing (James W. Fernandez, Bwiti, 1982).",
+      "basis": "documented"
+    },
+    {
+      "name": "Sleep deprivation",
+      "note": "Initiation keeps the neophyte awake for a night or more under heavy doses, so exhaustion and the drug act together.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Mimongo-case-bwiti.jpg",

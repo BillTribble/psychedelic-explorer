@@ -85,6 +85,23 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Night-long darkness",
+      "note": "The velada is held at night with the candles put out, so the visions unfold in near-total darkness.",
+      "basis": "documented"
+    },
+    {
+      "name": "Marathon chanting",
+      "note": "María Sabina and other chjota chijne chanted, clapped and prayed for hours through the night, as recorded by Wasson in 1956.",
+      "basis": "documented"
+    },
+    {
+      "name": "Abstinence before and after",
+      "note": "Participants are expected to abstain from sex, and often from certain foods, for days around the ceremony (Wasson; Álvaro Estrada).",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Sabina002.jpg",

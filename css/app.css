@@ -335,6 +335,16 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 .plant-wiki { font-size: 12px; color: var(--md-sys-color-primary); text-decoration: none; font-weight: 500; align-self: flex-start; }
 .plant-wiki:hover { text-decoration: underline; }
 
+/* Other routes to altered states */
+.route-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.route-card { padding: 9px 12px; border-radius: 14px; background: var(--md-sys-color-surface-container-low); display: flex; flex-direction: column; gap: 3px; }
+.route-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+.route-name { font-weight: 600; font-size: 14px; }
+.route-basis { padding: 1px 8px; border-radius: 9999px; font-size: 11px; font-weight: 600; }
+.route-basis-documented { background: var(--md-sys-color-green-tonal); color: var(--md-sys-color-on-green-tonal); }
+.route-basis-hypothesis { background: var(--md-sys-color-orange-tonal); color: var(--md-sys-color-on-orange-tonal); }
+.route-note { font-size: 13px; line-height: 1.45; color: var(--md-sys-color-on-surface-variant); }
+
 /* Findings & Details */
 .findings-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 13.5px; line-height: 1.45; }
 .details-prose { display: flex; flex-direction: column; gap: 8px; max-width: 72ch; }
@@ -369,15 +379,23 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
   .timeline { grid-column: 1 / -1; grid-row: 2; }
 }
 .tl-controls { display: flex; align-items: center; flex: none; }
-.tl-transport { display: flex; align-items: center; gap: 4px; flex: none; }
-.play-btn {
-  width: 40px; height: 40px; border-radius: 9999px;
-  display: inline-flex; align-items: center; justify-content: center;
-  background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);
-  transition: transform 120ms ease;
+.tl-transport { display: flex; align-items: center; gap: 8px; flex: none; }
+.tour-btn {
+  height: 44px; padding: 0 20px 0 14px; border-radius: 9999px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  font-family: var(--md-ref-typeface-brand); font-size: 15px; font-weight: 600; letter-spacing: 0.01em;
+  transition: background 150ms ease, box-shadow 150ms ease, transform 120ms ease;
 }
-.play-btn:hover { transform: scale(1.04); }
-.play-btn .material-symbols-outlined { font-size: 22px; }
+.tour-btn .material-symbols-outlined { font-size: 22px; }
+.tour-btn:active { transform: scale(0.97); }
+.tour-btn-prev { padding: 0 20px 0 14px; background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
+.tour-btn-prev:hover { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); }
+.tour-btn-next { padding: 0 14px 0 20px; background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
+.tour-btn-next:hover { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24); }
+@media (max-width: 640px) {
+  .tl-controls, .tl-transport { width: 100%; }
+  .tour-btn { flex: 1 1 0; min-width: 0; height: 42px; }
+}
 
 .tl-track { flex: 1 1 0; min-width: 0; width: 100%; height: 60px; position: relative; }
 @media (max-width: 640px) { .tl-track { flex: none; height: 52px; } }
@@ -390,10 +408,12 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 }
 .tl-node { cursor: pointer; outline: none; }
 .tl-node-hit { fill: transparent; }
-.tl-node-dot { stroke: var(--md-sys-color-surface-container); stroke-width: 1.5; transition: r 120ms ease; }
+.tl-node-halo { fill: transparent; pointer-events: none; transition: fill 150ms ease, opacity 150ms ease; }
+.tl-node:hover .tl-node-halo, .tl-node:focus-visible .tl-node-halo { fill: var(--md-sys-color-primary-container); opacity: 0.7; }
+.tl-node-dot { stroke: none; transition: r 120ms ease; }
 .tl-node-ring { fill: none; stroke: var(--md-sys-color-on-amber-tonal); stroke-width: 1.5; stroke-dasharray: 2 1.6; }
 .tl-node-active .tl-node-halo { fill: var(--md-sys-color-primary); opacity: 0.25; }
-.tl-node-active .tl-node-dot { stroke: var(--md-sys-color-primary); stroke-width: 2.5; }
+.tl-node-active .tl-node-dot { stroke: var(--md-sys-color-surface-container-lowest); stroke-width: 1.5; }
 
 /* ── Lightbox ── */
 .lightbox {

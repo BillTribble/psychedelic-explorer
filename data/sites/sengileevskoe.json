@@ -52,6 +52,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Steam and smoke enclosure",
+      "note": "Herodotus's account of Scythian felt-tent vapour baths has been applied to the Sengileevskoe-2 vessels; whether they were used in such a tent is unproven.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [],
   "wikipedia": [
     {

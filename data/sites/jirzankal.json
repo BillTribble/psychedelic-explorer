@@ -51,6 +51,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Music in funeral rites",
+      "note": "Excavators reported an angular harp among the Jirzankal finds and suggested that music accompanied the cannabis-burning ceremonies.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Jirzankal Cemetery map (Cannabis site).png",

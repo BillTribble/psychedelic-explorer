@@ -67,6 +67,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Extreme altitude hypoxia and cold",
+      "note": "The children were taken to a shrine near the summit of a 6,739 m volcano, where thin air and freezing cold, along with coca and alcohol, would have dulled consciousness.",
+      "basis": "documented"
+    },
+    {
+      "name": "Long capacocha pilgrimage",
+      "note": "Capacocha victims travelled in procession over hundreds of kilometres, via Cusco, before the final ascent.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Momias de Llullaillaco en la Provincia de Salta (Argentina).jpg",
