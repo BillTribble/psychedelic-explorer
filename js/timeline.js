@@ -22,7 +22,10 @@ PX.timeline = (function () {
     { y: 1950, label: '1950' },
   ];
 
-  let hooks = {}, allSites = [], visibleSites = [];
+  const TASSILI_START = -7050;
+  const isDeferredWeak = (s) => s.dateStart < TASSILI_START && s.evidence === 'weak';
+
+  let hooks = {}, allSites = [], visibleSites = [], tourSites = [];
   let activeCats = new Set(PX.CATEGORIES.map((c) => c.id));
   let showDisputed = true;
   let currentId = null, playing = false, speed = 1, playRunId = 0, dwellTimer = 0;
@@ -85,8 +88,13 @@ PX.timeline = (function () {
     });
   }
 
+  function computeTour() {
+    tourSites = [...visibleSites.filter((s) => !isDeferredWeak(s)), ...visibleSites.filter(isDeferredWeak)];
+  }
+
   function applyFilters() {
     visibleSites = allSites.filter((s) => activeCats.has(s.category) && (showDisputed || !s.disputed));
+    computeTour();
     const ids = new Set(visibleSites.map((s) => s.id));
     hooks.onFilterChange && hooks.onFilterChange(ids);
     if (currentId && !ids.has(currentId)) {
@@ -168,18 +176,19 @@ PX.timeline = (function () {
 
   function updateReadout() {
     if (!elNow) return;
-    if (!visibleSites.length) {
+    if (!tourSites.length) {
       elNow.textContent = 'No sites match the active filters';
       return;
     }
-    const idx = visibleSites.findIndex((s) => s.id === currentId);
+    const idx = tourSites.findIndex((s) => s.id === currentId);
     if (idx < 0) {
-      elNow.innerHTML = `<span class="tl-now-muted">${visibleSites.length} sites (${allSites[0]?.dateLabel || ''} → present) · Press Play or click a marker</span>`;
+      elNow.innerHTML = `<span class="tl-now-muted">${tourSites.length} sites · Press Play to start at ${tourSites[0].name} (earlier weak-evidence sites at end)</span>`;
       return;
     }
-    const s = visibleSites[idx];
+    const s = tourSites[idx];
+    const weakTxt = isDeferredWeak(s) ? ' · Earlier weak evidence' : '';
     const stageTxt = stageNote ? ` [${stageNote}]` : '';
-    elNow.textContent = `${idx + 1}/${visibleSites.length} · ${s.dateLabel} — ${s.name} (${s.country})${stageTxt}`;
+    elNow.textContent = `${idx + 1}/${tourSites.length} · ${s.dateLabel} — ${s.name} (${s.country})${weakTxt}${stageTxt}`;
   }
 
   function setCurrent(id) {
@@ -211,9 +220,9 @@ PX.timeline = (function () {
   }
 
   async function runTour(startIdx, runId) {
-    for (let i = startIdx; i < visibleSites.length; i++) {
+    for (let i = startIdx; i < tourSites.length; i++) {
       if (!playing || runId !== playRunId) return;
-      const site = visibleSites[i];
+      const site = tourSites[i];
       setCurrent(site.id);
       hooks.onSelect && hooks.onSelect(site, { fly: false });
       const ok = await (hooks.flyToSite ? hooks.flyToSite(site, speed) : Promise.resolve(true));
@@ -231,13 +240,13 @@ PX.timeline = (function () {
   }
 
   function play() {
-    if (!visibleSites.length) return;
+    if (!tourSites.length) return;
     if (playing) return;
     playing = true;
     const runId = ++playRunId;
     syncPlayButton();
-    const curIdx = visibleSites.findIndex((s) => s.id === currentId);
-    const startIdx = curIdx < 0 || curIdx >= visibleSites.length - 1 ? 0 : curIdx + 1;
+    const curIdx = tourSites.findIndex((s) => s.id === currentId);
+    const startIdx = curIdx < 0 || curIdx >= tourSites.length - 1 ? 0 : curIdx + 1;
     runTour(startIdx, runId);
   }
 
@@ -256,13 +265,13 @@ PX.timeline = (function () {
   }
 
   function step(delta) {
-    if (!visibleSites.length) return;
+    if (!tourSites.length) return;
     pause();
-    const curIdx = visibleSites.findIndex((s) => s.id === currentId);
+    const curIdx = tourSites.findIndex((s) => s.id === currentId);
     let nextIdx;
-    if (curIdx < 0) nextIdx = delta >= 0 ? 0 : visibleSites.length - 1;
-    else nextIdx = (curIdx + delta + visibleSites.length) % visibleSites.length;
-    const site = visibleSites[nextIdx];
+    if (curIdx < 0) nextIdx = delta >= 0 ? 0 : tourSites.length - 1;
+    else nextIdx = (curIdx + delta + tourSites.length) % tourSites.length;
+    const site = tourSites[nextIdx];
     hooks.onSelect && hooks.onSelect(site, { fly: true });
   }
 
@@ -276,6 +285,7 @@ PX.timeline = (function () {
   function init(sites, h) {
     allSites = sites.slice();
     visibleSites = allSites.slice();
+    computeTour();
     hooks = h || {};
 
     elPlay = document.getElementById('tl-play');

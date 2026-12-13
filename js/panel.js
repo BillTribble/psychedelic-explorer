@@ -118,15 +118,6 @@ PX.panel = (function () {
     head.appendChild(meta);
     elBody.appendChild(head);
 
-    if (site.disputed === true && site.disputeNote) {
-      const box = PX.el('div', 'dispute-box');
-      box.appendChild(PX.icon('gavel'));
-      box.appendChild(PX.el('div', null, site.disputeNote));
-      elBody.appendChild(box);
-    }
-
-    elBody.appendChild(PX.el('p', 'panel-summary', site.summary));
-
     // Collect all images for lightbox navigation (site images + plant images)
     const allImages = [];
     (site.images || []).forEach((im) => allImages.push({ image: im, caption: im.caption || site.name }));
@@ -134,12 +125,6 @@ PX.panel = (function () {
     (site.plants || []).forEach((p) => {
       if (p.image && p.image.src) allImages.push({ image: p.image, caption: `${p.common} (${p.scientific})` });
     });
-
-    if (site.images && site.images.length) {
-      const grid = PX.el('div', 'gallery-grid');
-      site.images.forEach((im, idx) => grid.appendChild(makeImageCard(im, allImages, idx)));
-      elBody.appendChild(renderSection('Site & Artifacts', grid));
-    }
 
     if (site.plants && site.plants.length) {
       const list = PX.el('div', 'plant-list');
@@ -173,6 +158,21 @@ PX.panel = (function () {
       });
       elBody.appendChild(renderSection('Plants & Substances', list));
     }
+
+    if (site.disputed === true && site.disputeNote) {
+      const box = PX.el('div', 'dispute-box');
+      box.appendChild(PX.icon('gavel'));
+      box.appendChild(PX.el('div', null, site.disputeNote));
+      elBody.appendChild(box);
+    }
+
+    if (site.images && site.images.length) {
+      const grid = PX.el('div', 'gallery-grid');
+      site.images.forEach((im, idx) => grid.appendChild(makeImageCard(im, allImages, idx)));
+      elBody.appendChild(renderSection('Site & Artifacts', grid));
+    }
+
+    elBody.appendChild(PX.el('p', 'panel-summary', site.summary));
 
     if (site.findings && site.findings.length) {
       const ul = PX.el('ul', 'findings-list');

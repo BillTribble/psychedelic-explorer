@@ -128,7 +128,7 @@ window.PX = window.PX || {};
 
     const sub = document.getElementById('app-sub');
     if (sub && sites.length) {
-      sub.textContent = `${sites.length} sites · ${sites[0].dateLabel} to present`;
+      sub.textContent = `${sites.length} sites · Tour starts at Tassili n'Ajjer (c. 7050 BCE)`;
     }
 
     const mapHost = document.getElementById('map');
