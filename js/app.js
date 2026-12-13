@@ -107,7 +107,7 @@ window.PX = window.PX || {};
           dot.style.background = PX.catColour(s.category);
           const main = PX.el('div', 'search-main');
           main.appendChild(PX.el('div', 'search-name', s.name));
-          main.appendChild(PX.el('div', 'search-meta', `${s.dateLabel} · ${s.country}${s.disputed ? ' · Disputed' : ''}`));
+          main.appendChild(PX.el('div', 'search-meta', `${PX.yearsAgo(s)} · ${s.country}${s.disputed ? ' · Disputed' : ''}`));
           btn.appendChild(dot);
           btn.appendChild(main);
           btn.addEventListener('click', () => {
@@ -137,7 +137,7 @@ window.PX = window.PX || {};
 
     const sub = document.getElementById('app-sub');
     if (sub && sites.length) {
-      sub.textContent = `${sites.length} sites · Step through with Prev / Next, from Tassili n'Ajjer (c. 7050 BCE)`;
+      sub.textContent = `${sites.length} sites · Step through with Prev / Next, from Tassili n'Ajjer, ${PX.yearsAgo({ dateStart: -7050 })}`;
     }
 
     const mapHost = document.getElementById('map');

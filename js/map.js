@@ -54,8 +54,8 @@ PX.map = (function () {
     gMarkers.replaceChildren();
     markers = sites.map((s) => {
       const g = PX.svgEl('g', { class: 'marker' + (s.disputed ? ' marker-disputed' : ''), tabindex: '0', role: 'button', 'data-id': s.id,
-        'aria-label': `${s.name}, ${s.dateLabel}${s.disputed ? ', disputed' : ''}` });
-      const title = PX.svgEl('title'); title.textContent = `${s.name} · ${s.dateLabel}${s.disputed ? ' · Disputed' : ''}`;
+        'aria-label': `${s.name}, ${PX.yearsAgo(s)}${s.disputed ? ', disputed' : ''}` });
+      const title = PX.svgEl('title'); title.textContent = `${s.name} · ${PX.yearsAgo(s)}${s.disputed ? ' · Disputed' : ''}`;
       g.appendChild(title);
       g.appendChild(PX.svgEl('circle', { class: 'marker-dot', r: DOT_R, fill: PX.catColour(s.category) }));
       const label = PX.svgEl('text', { class: 'marker-label', 'text-anchor': 'middle', y: -(DOT_R + 8) });

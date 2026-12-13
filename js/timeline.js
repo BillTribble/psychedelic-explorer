@@ -8,19 +8,11 @@ PX.timeline = (function () {
   const LOG_MIN = Math.log(MIN_AGE);
   const LOG_MAX = Math.log(MAX_AGE);
 
-  const TICKS = [
-    { y: -20000, label: '20k BP' },
-    { y: -8000, label: '8000 BCE' },
-    { y: -4000, label: '4000 BCE' },
-    { y: -1500, label: '1500 BCE' },
-    { y: -500, label: '500 BCE' },
-    { y: 1, label: '1 CE' },
-    { y: 500, label: '500 CE' },
-    { y: 1000, label: '1000 CE' },
-    { y: 1500, label: '1500 CE' },
-    { y: 1800, label: '1800 CE' },
-    { y: 1950, label: '1950' },
-  ];
+  // Axis ticks in years ago (labels only; positions are calendar years from 2026).
+  const TICKS = [20000, 10000, 5000, 3000, 2000, 1000, 500, 200, 100].map((age) => ({
+    y: REF_YEAR - age,
+    label: age >= 1000 ? `${age / 1000}k yrs ago` : `${age} yrs ago`,
+  }));
 
   const TASSILI_START = -7050;
   const isDeferredWeak = (s) => s.dateStart < TASSILI_START && s.evidence === 'weak';
@@ -60,7 +52,7 @@ PX.timeline = (function () {
     TICKS.forEach((tk) => {
       const x = xForYear(tk.y, w, pad);
       elSvg.appendChild(PX.svgEl('line', { class: 'tl-tick', x1: x.toFixed(1), y1: axisY - 4, x2: x.toFixed(1), y2: axisY + 4 }));
-      if (x - lastLabelX >= 56) {
+      if (x - lastLabelX >= 74) {
         const txt = PX.svgEl('text', { class: 'tl-tick-label', x: x.toFixed(1), y: h - 4 });
         txt.textContent = tk.label;
         elSvg.appendChild(txt);
@@ -89,10 +81,10 @@ PX.timeline = (function () {
         tabindex: '0',
         role: 'button',
         'data-id': s.id,
-        'aria-label': `${s.dateLabel}: ${s.name}`,
+        'aria-label': `${PX.yearsAgo(s)}: ${s.name}`,
       });
       const title = PX.svgEl('title');
-      title.textContent = `${s.dateLabel} · ${s.name} (${s.country})${s.disputed ? ' · Disputed' : ''}`;
+      title.textContent = `${PX.yearsAgo(s)} · ${s.name} (${s.country})${s.disputed ? ' · Disputed' : ''}`;
       g.appendChild(title);
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-hit', r: 10 }));
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-dot', r: 4.2, fill: PX.catColour(s.category) }));
@@ -142,7 +134,7 @@ PX.timeline = (function () {
     TICKS.forEach((tk) => {
       const xn = xForYear(tk.y, w, pad), x = xn.toFixed(1);
       elSheetSvg.appendChild(PX.svgEl('line', { class: 'tl-sheet-grid', x1: x, y1: 12, x2: x, y2: axisY }));
-      if (xn - lastLabelX < 66) return;
+      if (xn - lastLabelX < 78) return;
       const txt = PX.svgEl('text', { class: 'tl-tick-label', x, y: h - 10 });
       txt.textContent = tk.label;
       elSheetSvg.appendChild(txt);
@@ -156,7 +148,7 @@ PX.timeline = (function () {
         class: 'tl-node' + (s.id === currentId ? ' tl-node-active' : ''),
         transform: `translate(${x.toFixed(1)},${y.toFixed(1)})`,
         tabindex: '0', role: 'button', 'data-id': s.id,
-        'aria-label': `${s.dateLabel}: ${s.name}`,
+        'aria-label': `${PX.yearsAgo(s)}: ${s.name}`,
       });
       g.appendChild(PX.svgEl('rect', { class: 'tl-node-hit', x: -12, y: -12, width: 24 + label.length * 6.1, height: 24 }));
       g.appendChild(PX.svgEl('circle', { class: 'tl-node-dot', r: 6, fill: PX.catColour(s.category) }));

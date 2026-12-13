@@ -225,7 +225,38 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
   display: none; width: 36px; height: 4px; border-radius: 9999px;
   margin: 8px auto 2px; background: var(--md-sys-color-outline-variant); flex: none;
 }
-@media (max-width: 899px) { .panel-grip { display: block; cursor: pointer; } }
+@media (max-width: 899px) { .panel-grip { display: block; } }
+
+/* Mobile bottom sheet: drag the handle zone. States: half (default), .sheet-full (whole screen), .sheet-peek (title row). */
+.panel-grip-zone { display: none; }
+.panel-peek { display: none; }
+@media (max-width: 899px) {
+  .panel-grip-zone {
+    display: block; flex: none; padding: 2px 0 8px; margin-bottom: -8px; position: relative; z-index: 2;
+    cursor: grab; touch-action: none; -webkit-tap-highlight-color: transparent;
+  }
+  .panel-grip-zone:active { cursor: grabbing; }
+  .panel { transition: flex-basis 260ms cubic-bezier(0.2, 0, 0, 1); }
+  .panel.sheet-dragging { transition: none; }
+  .stage.sheet-dragging .map { min-height: 0; }
+  .panel.sheet-full {
+    position: fixed; inset: 0; z-index: 75; border-radius: 0; flex: none;
+    padding-top: env(safe-area-inset-top);
+  }
+  .panel.sheet-full .panel-close { top: calc(env(safe-area-inset-top) + 10px); }
+  .panel.sheet-peek { flex: 0 0 58px; }
+  .stage:has(.panel.sheet-peek:not(.sheet-dragging)) .map { min-height: 0; }
+  .panel.sheet-peek .panel-body { display: none; }
+  .panel.sheet-peek .panel-peek {
+    display: flex; align-items: center; width: 100%; min-height: 0; flex: 1 1 auto;
+    padding: 0 60px 6px 18px; text-align: left;
+  }
+  .panel.sheet-peek .panel-close { top: 9px; }
+  .panel-peek-title {
+    font-family: var(--md-ref-typeface-brand); font-size: 17px; font-weight: 500;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;
+  }
+}
 .panel-close {
   position: absolute; top: 10px; right: 10px; z-index: 3;
   background: var(--md-sys-color-surface-container);
@@ -264,6 +295,8 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 }
 .panel-meta-item { display: inline-flex; align-items: center; gap: 4px; }
 .panel-meta-item .material-symbols-outlined { font-size: 16px; }
+.panel-meta-date { flex-basis: 100%; font-size: 14.5px; font-weight: 650; color: var(--md-sys-color-on-surface); }
+.panel-meta-date .material-symbols-outlined { font-size: 18px; color: var(--md-sys-color-on-surface-variant); }
 
 .dispute-box {
   display: flex; gap: 10px; align-items: flex-start;

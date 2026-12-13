@@ -34,6 +34,21 @@ window.PX = window.PX || {};
     { id: 'textual', label: 'Textual', icon: 'menu_book', hue: 'fuchsia', dot: 6 },       // orange
     { id: 'ethnographic', label: 'Ethnographic', icon: 'groups', hue: 'lime', dot: 3 },   // green
   ];
+  // Dates are shown only as "years ago" (from 2026). No year 0: 1 BCE -> 1 CE is one year.
+  PX.NOW_YEAR = 2026;
+  const ageOf = (y) => PX.NOW_YEAR - y - (y < 0 ? 1 : 0);
+  const niceAge = (a) => {
+    const step = a < 100 ? 1 : a < 1000 ? 10 : a < 5000 ? 50 : a < 20000 ? 100 : 500;
+    return Math.max(1, Math.round(a / step) * step);
+  };
+  const fmt = (n) => n.toLocaleString('en-GB');
+  PX.yearsAgo = (s) => {
+    const a1 = niceAge(ageOf(s.dateStart));
+    const ongoing = s.dateEnd != null && s.dateEnd >= PX.NOW_YEAR;
+    if (ongoing) return `${fmt(a1)} years ago to today`;
+    const a2 = s.dateEnd == null ? a1 : niceAge(ageOf(s.dateEnd));
+    return a1 === a2 ? `c. ${fmt(a1)} years ago` : `c. ${fmt(a1)}–${fmt(a2)} years ago`;
+  };
   PX.CAT = Object.fromEntries(PX.CATEGORIES.map((c) => [c.id, c]));
   PX.catColour = (id) => `var(--md-sys-color-cluster-${(PX.CAT[id] || { dot: 0 }).dot})`;
   PX.EVIDENCE = { strong: 'Strong evidence', moderate: 'Moderate evidence', weak: 'Weak evidence' };

@@ -5,11 +5,6 @@ PX.panel = (function () {
   let hooks = {}, elPanel = null, elBody = null, elDlg = null, elLbImg = null, elLbCap = null, elLbPrev = null, elLbNext = null;
   let activeSite = null, lbItems = [], lbIndex = 0;
 
-  function fmtCoord(lat, lon) {
-    const ns = lat >= 0 ? 'N' : 'S', ew = lon >= 0 ? 'E' : 'W';
-    return `${Math.abs(lat).toFixed(4)}° ${ns}, ${Math.abs(lon).toFixed(4)}° ${ew}`;
-  }
-
   function openLightbox(items, idx) {
     if (!items || !items.length || !elDlg) return;
     lbItems = items;
@@ -75,6 +70,7 @@ PX.panel = (function () {
     if (!site || !elPanel) return;
     activeSite = site;
     elPanel.hidden = false;
+    elPeekTitle.textContent = site.name;
     elBody.scrollTop = 0;
     elBody.replaceChildren();
 
@@ -108,15 +104,15 @@ PX.panel = (function () {
       head.appendChild(PX.el('div', 'panel-alts', 'Also known as: ' + site.altNames.join(', ')));
     }
     const meta = PX.el('div', 'panel-meta');
-    const mDate = PX.el('span', 'panel-meta-item');
+    const mDate = PX.el('span', 'panel-meta-item panel-meta-date');
     mDate.appendChild(PX.icon('schedule'));
-    mDate.appendChild(PX.el('span', null, site.dateLabel));
+    mDate.appendChild(PX.el('span', null, PX.yearsAgo(site)));
     meta.appendChild(mDate);
 
     const place = [site.region, site.country].filter(Boolean).join(', ');
     const mLoc = PX.el('span', 'panel-meta-item');
     mLoc.appendChild(PX.icon('location_on'));
-    mLoc.appendChild(PX.el('span', null, `${place} (${fmtCoord(site.lat, site.lon)})`));
+    mLoc.appendChild(PX.el('span', null, place));
     meta.appendChild(mLoc);
     head.appendChild(meta);
     elBody.appendChild(head);
@@ -226,10 +222,94 @@ PX.panel = (function () {
     }
   }
 
+  // ── Mobile bottom sheet (< 900px): drag the handle between peek (title + close), half (default) and full screen ──
+  let elPeekTitle = null, sheet = 'half';
+  const mobileSheet = () => window.matchMedia('(max-width: 899px)').matches;
+
+  function setSheet(state) {
+    sheet = state;
+    elPanel.classList.toggle('sheet-full', state === 'full');
+    elPanel.classList.toggle('sheet-peek', state === 'peek');
+    document.getElementById('panel-grip').setAttribute('aria-label',
+      state === 'full' ? 'Details full screen: drag down to shrink' : 'Resize details: drag up for full screen, down to minimise');
+  }
+
+  function initSheet() {
+    const grip = document.getElementById('panel-grip');
+    const peek = document.getElementById('panel-peek');
+    const stage = document.getElementById('stage');
+    let pid = null, y0 = 0, h0 = 0, lastY = 0, lastT = 0, vel = 0, moved = false, startSheet = 'half';
+
+    const halfH = () => stage.clientHeight * 0.44;
+    const peekH = 58;
+
+    grip.addEventListener('pointerdown', (e) => {
+      if (!mobileSheet()) return;
+      pid = e.pointerId; y0 = lastY = e.clientY; startSheet = sheet; lastT = performance.now(); vel = 0; moved = false;
+      h0 = elPanel.getBoundingClientRect().height;
+      try { grip.setPointerCapture(pid); } catch (err) {}
+    });
+    grip.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== pid) return;
+      const dy = e.clientY - y0;
+      if (!moved && Math.abs(dy) < 6) return;
+      if (!moved) {
+        moved = true;
+        // Lift a full-screen sheet back into the layout so the drag works the same from every state.
+        if (sheet === 'full') { setSheet('half'); h0 = window.innerHeight; }
+        elPanel.classList.add('sheet-dragging');
+        stage.classList.add('sheet-dragging');
+      }
+      const now = performance.now();
+      vel = (e.clientY - lastY) / Math.max(1, now - lastT); lastY = e.clientY; lastT = now;
+      const h = Math.max(peekH, Math.min(stage.clientHeight, h0 - dy));
+      elPanel.style.flexBasis = h + 'px';
+      elPanel.classList.toggle('sheet-peek', h < peekH + 40);
+    });
+    const end = (e) => {
+      if (e.pointerId !== pid) return;
+      pid = null;
+      if (!moved) return;
+      const h = elPanel.getBoundingClientRect().height;
+      elPanel.classList.remove('sheet-dragging');
+      stage.classList.remove('sheet-dragging');
+      elPanel.style.flexBasis = '';
+      // Snap one step in the drag direction once the drag is deliberate (> 60px or a flick); further if the sheet was
+      // dragged past the midpoint to the next stop. Otherwise settle back where it started.
+      const H = stage.clientHeight, half = halfH();
+      const stops = [peekH, half, H], names = ['peek', 'half', 'full'];
+      const from = names.indexOf(startSheet);
+      const dy = lastY - y0;
+      let idx = from;
+      if (Math.abs(dy) > 60 || Math.abs(vel) > 0.5) {
+        const dir = (Math.abs(vel) > 0.5 ? vel : dy) < 0 ? 1 : -1;
+        idx = Math.max(0, Math.min(2, from + dir));
+        let nearest = 0;
+        stops.forEach((v, i) => { if (Math.abs(v - h) < Math.abs(stops[nearest] - h)) nearest = i; });
+        if ((dir > 0 && nearest > idx) || (dir < 0 && nearest < idx)) idx = nearest;
+      }
+      const next = names[idx];
+      setSheet(next);
+    };
+    grip.addEventListener('pointerup', end);
+    grip.addEventListener('pointercancel', end);
+    // Tap / keyboard on the handle: half -> full -> half; peek -> half.
+    const cycle = () => setSheet(sheet === 'half' ? 'full' : 'half');
+    grip.addEventListener('click', () => { if (!moved) cycle(); });
+    grip.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); cycle(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setSheet(sheet === 'peek' ? 'half' : 'full'); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); setSheet(sheet === 'full' ? 'half' : 'peek'); }
+    });
+    peek.addEventListener('click', () => setSheet('half'));
+    window.matchMedia('(max-width: 899px)').addEventListener('change', () => setSheet('half'));
+  }
+
   function close() {
     if (!elPanel) return;
     elPanel.hidden = true;
     activeSite = null;
+    setSheet('half');
     hooks.onClose && hooks.onClose();
   }
 
@@ -244,8 +324,8 @@ PX.panel = (function () {
     elLbNext = document.getElementById('lb-next');
 
     document.getElementById('panel-close').addEventListener('click', close);
-    const grip = elPanel.querySelector('.panel-grip');
-    if (grip) grip.addEventListener('click', close);
+    elPeekTitle = document.getElementById('panel-peek-title');
+    initSheet();
 
     if (elDlg) {
       document.getElementById('lb-close').addEventListener('click', () => elDlg.close());
