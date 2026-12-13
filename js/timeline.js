@@ -25,14 +25,12 @@ PX.timeline = (function () {
   const TASSILI_START = -7050;
   const isDeferredWeak = (s) => s.dateStart < TASSILI_START && s.evidence === 'weak';
 
-  let hooks = {}, allSites = [], visibleSites = [], tourSites = [];
-  let activeCats = new Set(PX.CATEGORIES.map((c) => c.id));
-  let showDisputed = true;
+  let hooks = {}, allSites = [], tourSites = [];
   let currentId = null, playing = false, speed = 1, playRunId = 0, dwellTimer = 0;
 
   let elPlay = null, elPlayIcon = null, elPrev = null, elNext = null;
-  let elNow = null, elFilters = null, elTrack = null, elSvg = null;
-  let nodeEls = new Map(), stageNote = '';
+  let elTrack = null, elSvg = null;
+  let nodeEls = new Map();
 
   function xForYear(year, width, pad = 22) {
     const age = Math.min(MAX_AGE, Math.max(MIN_AGE, REF_YEAR - year));
@@ -40,70 +38,8 @@ PX.timeline = (function () {
     return pad + frac * Math.max(10, width - 2 * pad);
   }
 
-  function buildFilters() {
-    elFilters.replaceChildren();
-    PX.CATEGORIES.forEach((cat) => {
-      const btn = PX.el('button', 'tl-chip');
-      btn.type = 'button';
-      btn.setAttribute('aria-pressed', 'true');
-      btn.dataset.cat = cat.id;
-      const dot = PX.el('span', 'tl-chip-dot');
-      dot.style.background = PX.catColour(cat.id);
-      btn.appendChild(dot);
-      btn.appendChild(PX.el('span', null, cat.label));
-      btn.addEventListener('click', () => {
-        if (activeCats.has(cat.id)) {
-          if (activeCats.size === 1) {
-            // Clicking the last active category restores all categories.
-            PX.CATEGORIES.forEach((c) => activeCats.add(c.id));
-          } else {
-            activeCats.delete(cat.id);
-          }
-        } else {
-          activeCats.add(cat.id);
-        }
-        syncFilterButtons();
-        applyFilters();
-      });
-      elFilters.appendChild(btn);
-    });
-
-    const dispCount = allSites.filter((s) => s.disputed).length;
-    const dBtn = PX.el('button', 'tl-chip tl-chip-disputed');
-    dBtn.type = 'button';
-    dBtn.id = 'tl-filter-disputed';
-    dBtn.setAttribute('aria-pressed', 'true');
-    dBtn.textContent = `Disputed (${dispCount})`;
-    dBtn.addEventListener('click', () => {
-      showDisputed = !showDisputed;
-      dBtn.setAttribute('aria-pressed', String(showDisputed));
-      applyFilters();
-    });
-    elFilters.appendChild(dBtn);
-  }
-
-  function syncFilterButtons() {
-    elFilters.querySelectorAll('[data-cat]').forEach((btn) => {
-      btn.setAttribute('aria-pressed', String(activeCats.has(btn.dataset.cat)));
-    });
-  }
-
   function computeTour() {
-    tourSites = [...visibleSites.filter((s) => !isDeferredWeak(s)), ...visibleSites.filter(isDeferredWeak)];
-  }
-
-  function applyFilters() {
-    visibleSites = allSites.filter((s) => activeCats.has(s.category) && (showDisputed || !s.disputed));
-    computeTour();
-    const ids = new Set(visibleSites.map((s) => s.id));
-    hooks.onFilterChange && hooks.onFilterChange(ids);
-    if (currentId && !ids.has(currentId)) {
-      pause();
-      setCurrent(null);
-      hooks.onClearSelection && hooks.onClearSelection();
-    }
-    renderTrack();
-    updateReadout();
+    tourSites = [...allSites.filter((s) => !isDeferredWeak(s)), ...allSites.filter(isDeferredWeak)];
   }
 
   function renderTrack() {
@@ -136,7 +72,7 @@ PX.timeline = (function () {
     const laneYs = [axisY - 12, axisY - 22, axisY - 32];
     const minGap = 11;
 
-    visibleSites.forEach((s) => {
+    allSites.forEach((s) => {
       const x = xForYear(s.dateStart, w, pad);
       let lane = 0;
       for (let i = 0; i < laneLastX.length; i++) {
@@ -174,23 +110,6 @@ PX.timeline = (function () {
     }
   }
 
-  function updateReadout() {
-    if (!elNow) return;
-    if (!tourSites.length) {
-      elNow.textContent = 'No sites match the active filters';
-      return;
-    }
-    const idx = tourSites.findIndex((s) => s.id === currentId);
-    if (idx < 0) {
-      elNow.innerHTML = `<span class="tl-now-muted">${tourSites.length} sites · Press Play to start at ${tourSites[0].name} (earlier weak-evidence sites at end)</span>`;
-      return;
-    }
-    const s = tourSites[idx];
-    const weakTxt = isDeferredWeak(s) ? ' · Earlier weak evidence' : '';
-    const stageTxt = stageNote ? ` [${stageNote}]` : '';
-    elNow.textContent = `${idx + 1}/${tourSites.length} · ${s.dateLabel} — ${s.name} (${s.country})${weakTxt}${stageTxt}`;
-  }
-
   function setCurrent(id) {
     currentId = id || null;
     nodeEls.forEach((g, gid) => {
@@ -198,12 +117,6 @@ PX.timeline = (function () {
       g.classList.toggle('tl-node-active', on);
       if (on && g.parentNode) g.parentNode.appendChild(g);
     });
-    updateReadout();
-  }
-
-  function setStageNote(txt) {
-    stageNote = txt || '';
-    updateReadout();
   }
 
   function sleep(ms, runId) {
@@ -227,14 +140,12 @@ PX.timeline = (function () {
       hooks.onSelect && hooks.onSelect(site, { fly: false });
       const ok = await (hooks.flyToSite ? hooks.flyToSite(site, speed) : Promise.resolve(true));
       if (!ok || !playing || runId !== playRunId) return;
-      setStageNote('');
       const dwellMs = Math.round(5200 / speed);
       const keptGoing = await sleep(dwellMs, runId);
       if (!keptGoing) return;
     }
     if (runId === playRunId) {
       playing = false;
-      setStageNote('');
       syncPlayButton();
     }
   }
@@ -255,7 +166,6 @@ PX.timeline = (function () {
     playing = false;
     playRunId++;
     clearTimeout(dwellTimer);
-    setStageNote('');
     syncPlayButton();
   }
 
@@ -284,7 +194,6 @@ PX.timeline = (function () {
 
   function init(sites, h) {
     allSites = sites.slice();
-    visibleSites = allSites.slice();
     computeTour();
     hooks = h || {};
 
@@ -292,8 +201,6 @@ PX.timeline = (function () {
     elPlayIcon = elPlay.querySelector('.material-symbols-outlined');
     elPrev = document.getElementById('tl-prev');
     elNext = document.getElementById('tl-next');
-    elNow = document.getElementById('tl-now');
-    elFilters = document.getElementById('tl-filters');
     elTrack = document.getElementById('tl-track');
     elSvg = document.getElementById('tl-svg');
 
@@ -314,9 +221,7 @@ PX.timeline = (function () {
       else if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
     });
 
-    buildFilters();
     renderTrack();
-    updateReadout();
 
     if (window.ResizeObserver) {
       new ResizeObserver(() => requestAnimationFrame(renderTrack)).observe(elTrack);
@@ -326,7 +231,7 @@ PX.timeline = (function () {
   return {
     init,
     setCurrent,
-    setStageNote,
+    setStageNote: () => {},
     play,
     pause,
     step,

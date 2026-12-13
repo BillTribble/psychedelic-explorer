@@ -159,7 +159,6 @@ window.PX = window.PX || {};
       onStage(stage, site) {
         const label = stage === 'world' ? 'World view' : stage === 'country' ? site.country : site.name;
         stagePill.textContent = label;
-        PX.timeline.setStageNote(stage === 'world' ? 'World' : stage === 'country' ? site.country : 'Site');
       },
     });
     PX.map.setSites(sites);
@@ -177,14 +176,6 @@ window.PX = window.PX || {};
       },
       flyToSite(site, speed) {
         return PX.map.flyTo(site, { speed });
-      },
-      onFilterChange(ids) {
-        PX.map.setVisible(ids);
-      },
-      onClearSelection() {
-        PX.map.setCurrent(null);
-        PX.map.highlight(null);
-        PX.panel.close();
       },
     });
 
