@@ -83,8 +83,14 @@ PX.panel = (function () {
     catChip.appendChild(PX.el('span', null, cat.label));
     chips.appendChild(catChip);
 
+    // Living traditions get a Contemporary chip instead of an evidence grade: they bridge the record to the present.
     // Disputed already says it all for weak-evidence sites: show one chip, not both.
-    if (!(site.disputed === true && site.evidence === 'weak')) {
+    if (site.dateEnd != null && site.dateEnd >= PX.NOW_YEAR) {
+      const cChip = PX.el('span', 'chip chip-contemporary');
+      cChip.appendChild(PX.icon('update'));
+      cChip.appendChild(PX.el('span', null, 'Contemporary'));
+      chips.appendChild(cChip);
+    } else if (!(site.disputed === true && site.evidence === 'weak')) {
       const evLabel = PX.EVIDENCE[site.evidence] || site.evidence;
       chips.appendChild(PX.el('span', `chip chip-evidence-${site.evidence}`, evLabel));
     }
@@ -164,8 +170,7 @@ PX.panel = (function () {
         const li = PX.el('li', 'route-card');
         const head = PX.el('div', 'route-head');
         head.appendChild(PX.el('span', 'route-name', r.name));
-        const hyp = r.basis === 'hypothesis';
-        head.appendChild(PX.el('span', `route-basis route-basis-${hyp ? 'hypothesis' : 'documented'}`, hyp ? 'Hypothesis' : 'Documented'));
+        if (r.basis === 'hypothesis') head.appendChild(PX.el('span', 'route-basis route-basis-hypothesis', 'Hypothesis'));
         li.appendChild(head);
         if (r.note) li.appendChild(PX.el('div', 'route-note', r.note));
         list.appendChild(li);

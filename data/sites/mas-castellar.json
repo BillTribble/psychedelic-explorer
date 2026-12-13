@@ -19,23 +19,19 @@
   "details": [
     "Excavated primarily between 1990 and 1998 under the direction of Enriqueta Pons i Brun (Museu d'Arqueologia de Catalunya-Girona), Mas Castellar de Pontós comprises a fortified Iberian settlement, an extensive 2.5-hectare silo field that specialized in cereal storage and trade with Emporion from the late 5th through 4th centuries BCE, and a later rural establishment with sanctuaries and votive pit deposits dating into the 3rd and early 2nd centuries BCE (such as Fossa 101, c. 200–175 BCE, and a marble altar from the 3rd–2nd century BCE).",
     "In analyses published in the 2002 site monograph, archaeobotanist Jordi Juan-Tresserras examined microbotanical remains (phytoliths, starch grains, and fungal structures) and organic residues from ritual contexts linked to Demeter and Persephone. He reported microscopic sclerotia fragments of ergot (Claviceps purpurea) alongside beer and yeast traces inside a miniature ceremonial cup, and also identified Claviceps remains embedded in the mineralized dental calculus of a roughly 25-year-old male mandible recovered at the site.",
-    "Because the cult of Demeter and Persephone at Eleusis centred on the barley-based sacred drink kykeon—hypothesized by Wasson, Hofmann, and Ruck (1978) to have contained psychoactive ergot alkaloids—Mas Castellar de Pontós has been interpreted as rare physical evidence of ritual ergot use in a Hellenistic-influenced Mediterranean sanctuary. Scholars remain cautious, however, because microscopic sclerotia identification lacks direct molecular alkaloid confirmation (such as LC-MS) and Claviceps is a common cereal parasite, leaving open whether its presence reflects deliberate preparation (such as alkaline hydrolysis to yield water-soluble lysergic acid amides) or accidental contamination of stored grain."
+    "Because the cult of Demeter and Persephone at Eleusis centred on the barley-based sacred drink kykeon—hypothesized by Wasson, Hofmann, and Ruck (1978) to have contained psychoactive ergot alkaloids—Mas Castellar de Pontós has been interpreted as rare physical evidence of ritual ergot use in a Hellenistic-influenced Mediterranean sanctuary."
   ],
   "findings": [
     "Microscopic sclerotia fragments of Claviceps purpurea (ergot) identified by Jordi Juan-Tresserras inside a miniature ritual drinking vessel alongside barley beer and yeast indicators.",
     "Claviceps remains detected in the dental calculus of a ~25-year-old male mandible from a sanctuary context at the site.",
     "Cultic architecture, a 3rd–2nd century BCE marble altar, and repurposed cereal silos used as votive offering pits (e.g., Fossa 101, c. 200–175 BCE) linked to the Greek cult of Demeter and Persephone via nearby Emporion.",
-    "Direct material parallel frequently cited in archaeobotanical discussions of the Eleusinian kykeon hypothesis, though micro-residue microscopy alone cannot verify intentional alkaloid extraction."
+    "Direct material parallel frequently cited in archaeobotanical discussions of the Eleusinian kykeon hypothesis."
   ],
   "plants": [
     {
       "common": "Ergot",
       "scientific": "Claviceps purpurea",
-      "compounds": [
-        "Ergonovine (ergometrine)",
-        "Ergotamine",
-        "Lysergic acid amide (ergine)"
-      ],
+      "compounds": ["Ergonovine (ergometrine)", "Ergotamine", "Lysergic acid amide (ergine)"],
       "wikipedia": "https://en.wikipedia.org/wiki/Claviceps_purpurea",
       "image": {
         "file": "File:Claviceps purpurea.JPG",

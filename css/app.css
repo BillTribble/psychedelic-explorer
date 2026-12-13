@@ -277,6 +277,7 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 .chip-evidence-strong { background: var(--md-sys-color-green-tonal); color: var(--md-sys-color-on-green-tonal); }
 .chip-evidence-moderate { background: var(--md-sys-color-blue-tonal); color: var(--md-sys-color-on-blue-tonal); }
 .chip-evidence-weak { background: var(--md-sys-color-orange-tonal); color: var(--md-sys-color-on-orange-tonal); }
+.chip-contemporary { background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container); }
 .chip-muted { background: var(--md-sys-color-surface-container); color: var(--md-sys-color-on-surface-variant); }
 
 /* Category tonal chips */
@@ -363,7 +364,6 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 .route-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
 .route-name { font-weight: 600; font-size: 14px; }
 .route-basis { padding: 1px 8px; border-radius: 9999px; font-size: 11px; font-weight: 600; }
-.route-basis-documented { background: var(--md-sys-color-green-tonal); color: var(--md-sys-color-on-green-tonal); }
 .route-basis-hypothesis { background: var(--md-sys-color-orange-tonal); color: var(--md-sys-color-on-orange-tonal); }
 .route-note { font-size: 13px; line-height: 1.45; color: var(--md-sys-color-on-surface-variant); }
 
