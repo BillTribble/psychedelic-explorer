@@ -385,6 +385,12 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 .tour-btn-prev:hover { background: var(--md-sys-color-surface-container-high); }
 .tour-btn-next { padding: 0 14px 0 20px; background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); }
 .tour-btn-next:hover { box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); }
+.tour-btn-start {
+  min-width: 232px; height: 48px; padding: 0 20px 0 28px; font-size: 16.5px;
+  background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+.tour-btn-start:hover { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.26); }
 @media (max-width: 640px) {
   .tl-controls, .tl-transport { width: 100%; }
   .tour-btn { flex: 1 1 0; min-width: 0; height: 42px; }

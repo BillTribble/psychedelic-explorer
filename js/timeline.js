@@ -29,7 +29,7 @@ PX.timeline = (function () {
   let hooks = {}, allSites = [], tourSites = [];
   let currentId = null;
 
-  let elPrev = null, elNext = null;
+  let elStart = null, elPrev = null, elNext = null;
   let elTrack = null, elSvg = null;
   let nodeEls = new Map();
 
@@ -109,8 +109,18 @@ PX.timeline = (function () {
     }
   }
 
+  /** Before any site is chosen, one big Start button stands in for Prev / Next. */
+  function syncTransport() {
+    if (!elStart) return;
+    const started = !!currentId;
+    elStart.hidden = started;
+    elPrev.hidden = !started;
+    elNext.hidden = !started;
+  }
+
   function setCurrent(id) {
     currentId = id || null;
+    syncTransport();
     nodeEls.forEach((g, gid) => {
       const on = gid === currentId;
       g.classList.toggle('tl-node-active', on);
@@ -133,11 +143,13 @@ PX.timeline = (function () {
     computeTour();
     hooks = h || {};
 
+    elStart = document.getElementById('tl-start');
     elPrev = document.getElementById('tl-prev');
     elNext = document.getElementById('tl-next');
     elTrack = document.getElementById('tl-track');
     elSvg = document.getElementById('tl-svg');
 
+    elStart.addEventListener('click', () => { step(1); elNext.focus(); });
     elPrev.addEventListener('click', () => step(-1));
     elNext.addEventListener('click', () => step(1));
 
