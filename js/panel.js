@@ -251,7 +251,40 @@ PX.panel = (function () {
       document.getElementById('lb-close').addEventListener('click', () => elDlg.close());
       elLbPrev.addEventListener('click', () => stepLightbox(-1));
       elLbNext.addEventListener('click', () => stepLightbox(1));
-      elDlg.addEventListener('click', (e) => { if (e.target === elDlg) elDlg.close(); });
+      elDlg.addEventListener('click', (e) => {
+        if (swipedAt && performance.now() - swipedAt < 400) return; // a swipe that ended on the backdrop isn't a tap
+        if (e.target === elDlg) elDlg.close();
+      });
+
+      // Swipe left / right to change image; the image follows the finger, then springs back or moves on.
+      let sx = 0, sy = 0, sid = null, dragging = false, swipedAt = 0;
+      const setDrag = (dx) => {
+        elLbImg.style.transition = dx ? 'none' : 'transform 200ms ease, opacity 200ms ease';
+        elLbImg.style.transform = dx ? `translateX(${dx}px)` : '';
+        elLbImg.style.opacity = dx ? String(Math.max(0.35, 1 - Math.abs(dx) / 500)) : '';
+      };
+      elDlg.addEventListener('pointerdown', (e) => {
+        if (e.pointerType === 'mouse' || e.target.closest('button, a')) return;
+        sid = e.pointerId; sx = e.clientX; sy = e.clientY; dragging = false;
+      });
+      elDlg.addEventListener('pointermove', (e) => {
+        if (e.pointerId !== sid) return;
+        const dx = e.clientX - sx, dy = e.clientY - sy;
+        if (!dragging && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.2) dragging = true;
+        if (dragging) setDrag(dx);
+      });
+      const endSwipe = (e) => {
+        if (e.pointerId !== sid) return;
+        sid = null;
+        if (!dragging) return;
+        dragging = false;
+        swipedAt = performance.now();
+        const dx = e.clientX - sx;
+        setDrag(0);
+        if (e.type === 'pointerup' && Math.abs(dx) > 50) stepLightbox(dx < 0 ? 1 : -1);
+      };
+      elDlg.addEventListener('pointerup', endSwipe);
+      elDlg.addEventListener('pointercancel', endSwipe);
       elDlg.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowLeft') { e.preventDefault(); stepLightbox(-1); }
         else if (e.key === 'ArrowRight') { e.preventDefault(); stepLightbox(1); }
