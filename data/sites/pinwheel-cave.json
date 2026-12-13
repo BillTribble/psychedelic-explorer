@@ -45,6 +45,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Fasting and seclusion (toloache rites)",
+      "note": "Ethnographies of south-central California (e.g. Richard Applegate, 1975) describe datura (toloache) drinkers fasting from food such as meat and salt, and seeking visions in seclusion.",
+      "basis": "documented"
+    }
+  ],
   "images": [],
   "wikipedia": [
     {

@@ -36,6 +36,23 @@ PX.SITES = [
    "No archaeobotanical remains or chemical residues of psychoactive plants or fungi have been identified at Lascaux; hypothesized altered states rely on cave sensory deprivation, animal-fat stone lamps, and contested neuropsychological inference."
   ],
   "plants": [],
+  "otherRoutes": [
+   {
+    "name": "Deep-cave darkness and sensory deprivation",
+    "note": "David Lewis-Williams and Jean Clottes argue that the dark, silent, enclosed depths of decorated caves were sought out to provoke and frame visionary states, whose entoptic imagery they see in Upper Palaeolithic art.",
+    "basis": "hypothesis"
+   },
+   {
+    "name": "Flickering lamplight",
+    "note": "A carved sandstone lamp that burned animal fat was found in Lascaux's Shaft; researchers propose that its unsteady light animated the painted animals and heightened the experience of the images.",
+    "basis": "hypothesis"
+   },
+   {
+    "name": "Cave acoustics",
+    "note": "Iégor Reznikoff's acoustic surveys of French Palaeolithic caves such as Arcy-sur-Cure and Niaux found painted panels clustering at resonant spots, suggesting voice and sound were part of cave ritual.",
+    "basis": "hypothesis"
+   }
+  ],
   "images": [
    {
     "file": "File:Lascaux painting.jpg",
@@ -156,6 +173,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Cueva del Guitarrero.jpg",
@@ -267,6 +285,13 @@ PX.SITES = [
      "credit": "Arp",
      "license": "CC BY-SA 3.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Rhythmic group dance",
+    "note": "Round Head panels show lines of masked, dancing figures; some rock-art researchers read these as communal trance dances, alongside or instead of mushroom use.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -386,6 +411,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -471,6 +497,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Rock painting of Selva Pascuala, near Villar del Humo, with bovid and fungiform representations.jpg",
@@ -575,6 +602,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Siturile arheologice din zona Gurbanesti - Frasinet.jpg",
@@ -683,6 +711,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Balfarg Henge Remains, Glenrothes.jpg",
@@ -823,6 +852,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Gonur ruins.jpg",
@@ -963,6 +993,18 @@ PX.SITES = [
      "credit": "Paul venter",
      "license": "CC BY-SA 3.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "All-night trance (healing) dance",
+    "note": "In the San medicine dance recorded by ethnographers (Lorna Marshall, Richard Katz, Lewis-Williams), healers dance for hours to women's rhythmic clapping and singing until they enter !kia; the bent-forward postures and nasal bleeding painted at Game Pass match that state.",
+    "basis": "documented"
+   },
+   {
+    "name": "Hyperventilation and exhaustion",
+    "note": "Ethnographic accounts describe rapid, forced breathing and sheer physical exertion during the dance as what tips dancers into trance, with no plant required.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -1113,6 +1155,18 @@ PX.SITES = [
      "credit": "Krzysztof Ziarnek, Kenraiz",
      "license": "CC BY-SA 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Chanted hymns during the pressing",
+    "note": "The Mandala 9 hymns were sung while the soma stalks were pressed and filtered, so chanting and the drink were inseparable in the rite.",
+    "basis": "documented"
+   },
+   {
+    "name": "The long-haired ascetic (keśin)",
+    "note": "Rigveda 10.136 describes a long-haired muni who 'rides the wind' in an ecstatic state; scholars debate whether ascetic discipline, a drink shared with Rudra, or both are meant.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -1269,6 +1323,23 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Ritual fasting",
+    "note": "Initiates fasted in imitation of the grieving Demeter, then broke the fast with the kykeon, as the Homeric Hymn to Demeter and the formula quoted by Clement of Alexandria ('I have fasted, I have drunk the kykeon') attest.",
+    "basis": "documented"
+   },
+   {
+    "name": "Procession along the Sacred Way",
+    "note": "A day-long procession of roughly 20 km from Athens to Eleusis, with the ecstatic cry 'Iakch' o Iakche' (Herodotus 8.65, Aristophanes' Frogs), left initiates exhausted before the night rites.",
+    "basis": "documented"
+   },
+   {
+    "name": "Darkness and sudden light",
+    "note": "The rite climaxed at night in the Telesterion, where (as Plutarch's comparison of death to initiation describes) wandering in darkness gave way to a sudden blaze of light from the hierophant's fire.",
+    "basis": "documented"
+   }
+  ],
   "images": [
    {
     "file": "File:Overall view of the Telesterion, the \"place for initiation\", Eleusis (16177191605).jpg",
@@ -1392,6 +1463,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Floral Collar from Tutankhamun's Embalming Cache MET DP226380.jpg",
@@ -1515,6 +1587,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Atharva-Veda samhita page 471 illustration.png",
@@ -1632,6 +1705,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:The Olmec \"Red Palace\" in San Lorenzo.webp",
@@ -1789,6 +1863,18 @@ PX.SITES = [
      "credit": "Jom / Joachim Müllerchen",
      "license": "CC BY 2.5"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Darkness of the underground galleries",
+    "note": "The temple's narrow, unlit stone galleries create a disorienting labyrinth; John Rick argues they were designed to manipulate initiates' perception and authority.",
+    "basis": "hypothesis"
+   },
+   {
+    "name": "Shell-trumpet sound and gallery acoustics",
+    "note": "Excavations in 2001 recovered 20 decorated Strombus-shell trumpets (pututus); Miriam Kolar's acoustic studies suggest their sound, carried through ducts and galleries, was used to disorient listeners.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -1960,6 +2046,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -2082,6 +2169,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Deir el-Bahari R01.jpg",
@@ -2193,6 +2281,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Stone ground kava.jpg",
@@ -2321,6 +2410,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Escultura en forma de fong, Kaminaljuyú, museu d'Arqueologia i Etnologia, Guatemala.jpg",
@@ -2437,6 +2527,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Петроглифы р. Пегтымель.JPG",
@@ -2572,6 +2663,23 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Purification at the Castalian spring",
+    "note": "Before prophesying, the Pythia purified herself in the Castalian spring, a preparation attested in ancient sources on the oracle.",
+    "basis": "documented"
+   },
+   {
+    "name": "Seclusion in the adyton",
+    "note": "The Pythia prophesied from a tripod in the adyton, the enclosed inner sanctum of the temple of Apollo, cut off from the consultants.",
+    "basis": "documented"
+   },
+   {
+    "name": "Geological vapours (pneuma)",
+    "note": "Plutarch reports a sweet-smelling vapour; geologist Jelle de Boer and colleagues (2001) proposed ethylene seeping from faults beneath the temple, a hypothesis others (e.g. Foster and Lehoux, 2007) reject on concentration grounds.",
+    "basis": "hypothesis"
+   }
+  ],
   "images": [
    {
     "file": "File:Delphi Temple of Apollo.jpg",
@@ -2705,6 +2813,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -2816,6 +2925,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Holy of Holies from the sanctuary at Arad.jpg",
@@ -2939,6 +3049,13 @@ PX.SITES = [
      "credit": "Thayne Tuason",
      "license": "CC BY-SA 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Harp music",
+    "note": "Angular harps (konghou) recovered from Yanghai graves suggest that music was part of burial or shamanic ritual in the community.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -3094,6 +3211,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -3197,6 +3315,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Library of Ashurbanipal.jpg",
@@ -3315,6 +3434,13 @@ PX.SITES = [
      "credit": "Thayne Tuason",
      "license": "CC BY-SA 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Music in funeral rites",
+    "note": "Excavators reported an angular harp among the Jirzankal finds and suggested that music accompanied the cannabis-burning ceremonies.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -3438,6 +3564,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Persepolis Mortars.jpg",
@@ -3559,6 +3686,13 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Steam and smoke enclosure",
+    "note": "Herodotus's account of Scythian felt-tent vapour baths has been applied to the Sengileevskoe-2 vessels; whether they were used in such a tent is unproven.",
+    "basis": "hypothesis"
+   }
+  ],
   "images": [],
   "wikipedia": [
    {
@@ -3645,6 +3779,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Altar de mármol (s. II-III a. C.) Mas Castellar (Pontós, Gerona).jpg",
@@ -3792,6 +3927,13 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Enclosed smoke tent",
+    "note": "Kurgan 2 preserved six-pole frames once covered with felt or leather over the censers, matching Herodotus (4.73–75), who says Scythians crept into felt tents and threw hemp onto red-hot stones, 'howling with delight' in the vapour.",
+    "basis": "documented"
+   }
+  ],
   "images": [
    {
     "file": "File:PazyrykMounds 013 6483.jpg",
@@ -3918,6 +4060,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Bird on a cactus, Peru, South Coast, Nasca, 2nd century BC, earthenware and pigment - De Young Museum - DSC00324.JPG",
@@ -4038,6 +4181,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Zhenglei daguan bencao.png",
@@ -4148,6 +4292,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Fig. 5 – Mujer encapuchada con niño, caja y San Pedro en la mano.jpg",
@@ -4273,6 +4418,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Snuff tablet 4th–8th century.jpg",
@@ -4434,6 +4580,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Väska i wiphala-mönster.jpg",
@@ -4539,6 +4686,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Great Goddess of Teotihuacan (T Aleto).jpg",
@@ -4676,6 +4824,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Tiwanaku - Ponce monolith.jpg",
@@ -4838,6 +4987,18 @@ PX.SITES = [
      "credit": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
      "license": "Public domain"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Bloodletting (autosacrifice)",
+    "note": "Classic Maya nobles drew blood from tongue or genitals; Yaxchilan Lintels 24–25 show Lady K'abal Xook pulling a thorned rope through her tongue and then conjuring a Vision Serpent.",
+    "basis": "documented"
+   },
+   {
+    "name": "Fasting and abstinence",
+    "note": "Diego de Landa describes Maya fasts and sexual abstinence before major rites; scholars assume similar preparation in Classic-period ritual.",
+    "basis": "hypothesis"
    }
   ],
   "images": [
@@ -5020,6 +5181,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -5126,6 +5288,18 @@ PX.SITES = [
      "credit": "Clement b (Wikimedia Commons)",
      "license": "CC BY-SA 3.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Fasting and ritual purging",
+    "note": "Ramón Pané and Las Casas describe fasting before cohoba and purging by vomiting with carved spatulas, many of which survive in museum collections.",
+    "basis": "documented"
+   },
+   {
+    "name": "Areíto song and dance",
+    "note": "Communal areíto ceremonies combined chanting, dancing and drumming, and chroniclers link them to cohoba rites.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -5255,6 +5429,13 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Chanted spirit-songs (varðlokkur)",
+    "note": "Eiríks saga rauða (ch. 4) describes a völva on a high seat during a seiðr rite, in which women sang varðlokkur songs to call the spirits before she prophesied.",
+    "basis": "documented"
+   }
+  ],
   "images": [
    {
     "file": "File:Fyrkat vinkingeborgen.Panorama.ajb.jpg",
@@ -5378,6 +5559,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -5469,6 +5651,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [],
   "wikipedia": [
    {
@@ -5593,6 +5776,13 @@ PX.SITES = [
      "credit": "Alan Rockefeller",
      "license": "CC BY-SA 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Song with a bone rasp",
+    "note": "Folio 24 shows Nine Wind singing while scraping a bone rasp over a skull during the mushroom ceremony, pairing rhythmic sound with the mushrooms.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -5791,6 +5981,13 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Flower-song and dance",
+    "note": "Xochipilli was patron of music, dance and the 'flower and song' (in xochitl in cuicatl) of Nahua poetry; some scholars link that ecstatic poetics to the plants carved on the statue.",
+    "basis": "hypothesis"
+   }
+  ],
   "images": [
    {
     "file": "File:Statue of Xochipilli (From the National Museum of Anthropology, Mexico City).jpg",
@@ -5935,6 +6132,18 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Extreme altitude hypoxia and cold",
+    "note": "The children were taken to a shrine near the summit of a 6,739 m volcano, where thin air and freezing cold, along with coca and alcohol, would have dulled consciousness.",
+    "basis": "documented"
+   },
+   {
+    "name": "Long capacocha pilgrimage",
+    "note": "Capacocha victims travelled in procession over hundreds of kilometres, via Cusco, before the final ascent.",
+    "basis": "documented"
+   }
+  ],
   "images": [
    {
     "file": "File:Momias de Llullaillaco en la Provincia de Salta (Argentina).jpg",
@@ -6062,6 +6271,13 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Fasting and seclusion (toloache rites)",
+    "note": "Ethnographies of south-central California (e.g. Richard Applegate, 1975) describe datura (toloache) drinkers fasting from food such as meat and salt, and seeking visions in seclusion.",
+    "basis": "documented"
+   }
+  ],
   "images": [],
   "wikipedia": [
    {
@@ -6185,6 +6401,18 @@ PX.SITES = [
      "credit": "Unknown (presumably Rafinesque himself)",
      "license": "Public domain"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Fasting before the mushroom feast",
+    "note": "Sahagún's informants (Book 9) describe merchants who ate the mushrooms with honey and took no food beforehand, drinking only chocolate through the night.",
+    "basis": "documented"
+   },
+   {
+    "name": "Dance, song and weeping",
+    "note": "The same passage describes eaters dancing, singing and weeping as the visions came on.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -6321,6 +6549,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Namaqualand, Goegap 0035.jpg",
@@ -6446,6 +6675,13 @@ PX.SITES = [
      "credit": "Kieran Roy Powell",
      "license": "CC BY 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Frame-drumming and singing",
+    "note": "Waldemar Jochelson's Jesup Expedition monograph (1908) describes Koryak family and professional shamanic rituals built on the frame drum and song.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -6602,6 +6838,18 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [
+   {
+    "name": "Dieta: restricted diet and isolation",
+    "note": "Vegetalistas and Shipibo apprentices keep strict diets (no salt, sugar, pork or alcohol), sexual abstinence and often isolation in the forest for weeks to months.",
+    "basis": "documented"
+   },
+   {
+    "name": "Icaros (healing songs) in darkness",
+    "note": "Ceremonies are held at night in darkness, where the healer's whistled and sung icaros are said to steer the visions.",
+    "basis": "documented"
+   }
+  ],
   "images": [
    {
     "file": "File:Ayahuasca brewing 02.jpg",
@@ -6728,6 +6976,7 @@ PX.SITES = [
     }
    }
   ],
+  "otherRoutes": [],
   "images": [
    {
     "file": "File:Simpson Desert approaching Bedourie, 2016.jpg",
@@ -6848,6 +7097,18 @@ PX.SITES = [
      "credit": "Marco Schmidt",
      "license": "CC BY-SA 2.5"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "All-night music and dance",
+    "note": "Bwiti ceremonies run through the night to the eight-stringed ngombi harp, the mouth bow and polyrhythmic percussion, with dancing (James W. Fernandez, Bwiti, 1982).",
+    "basis": "documented"
+   },
+   {
+    "name": "Sleep deprivation",
+    "note": "Initiation keeps the neophyte awake for a night or more under heavy doses, so exhaustion and the drug act together.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -6976,6 +7237,23 @@ PX.SITES = [
      "credit": "Unknown (public domain)",
      "license": "Public domain"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Pilgrimage exhaustion",
+    "note": "Pilgrims travel some 400–500 km to Wirikuta, historically on foot, under the leadership of a mara'akame.",
+    "basis": "documented"
+   },
+   {
+    "name": "Fasting and abstinence",
+    "note": "Peyote seekers restrict food, water, salt, sleep and sex during the pilgrimage, and begin it with a ritual confession (Barbara Myerhoff, Peyote Hunt, 1974; Peter Furst).",
+    "basis": "documented"
+   },
+   {
+    "name": "All-night chanting",
+    "note": "The mara'akame sings through the night around the fire, guiding the pilgrims' visions.",
+    "basis": "documented"
    }
   ],
   "images": [
@@ -7134,6 +7412,23 @@ PX.SITES = [
      "credit": "Alan Rockefeller",
      "license": "CC BY-SA 4.0"
     }
+   }
+  ],
+  "otherRoutes": [
+   {
+    "name": "Night-long darkness",
+    "note": "The velada is held at night with the candles put out, so the visions unfold in near-total darkness.",
+    "basis": "documented"
+   },
+   {
+    "name": "Marathon chanting",
+    "note": "María Sabina and other chjota chijne chanted, clapped and prayed for hours through the night, as recorded by Wasson in 1956.",
+    "basis": "documented"
+   },
+   {
+    "name": "Abstinence before and after",
+    "note": "Participants are expected to abstain from sex, and often from certain foods, for days around the ceremony (Wasson; Álvaro Estrada).",
+    "basis": "documented"
    }
   ],
   "images": [

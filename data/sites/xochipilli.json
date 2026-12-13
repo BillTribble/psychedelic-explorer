@@ -123,6 +123,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Flower-song and dance",
+      "note": "Xochipilli was patron of music, dance and the 'flower and song' (in xochitl in cuicatl) of Nahua poetry; some scholars link that ecstatic poetics to the plants carved on the statue.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Statue of Xochipilli (From the National Museum of Anthropology, Mexico City).jpg",

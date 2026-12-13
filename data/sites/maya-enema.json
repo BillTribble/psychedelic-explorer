@@ -83,6 +83,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Bloodletting (autosacrifice)",
+      "note": "Classic Maya nobles drew blood from tongue or genitals; Yaxchilan Lintels 24–25 show Lady K'abal Xook pulling a thorned rope through her tongue and then conjuring a Vision Serpent.",
+      "basis": "documented"
+    },
+    {
+      "name": "Fasting and abstinence",
+      "note": "Diego de Landa describes Maya fasts and sexual abstinence before major rites; scholars assume similar preparation in Classic-period ritual.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Jar, Ritual Scenes MET 1993.441 a.jpeg",

@@ -25,17 +25,17 @@ window.PX = window.PX || {};
     return a;
   };
 
-  // Category order, labels, icons and colour token (marker = on-<hue>-tonal, chip = <hue>-tonal).
+  // Category order, labels, icons, chip hue (<hue>-tonal) and dot colour (saturated cluster-<n> token).
   PX.CATEGORIES = [
-    { id: 'rock-art', label: 'Rock art', icon: 'palette', hue: 'rose' },
-    { id: 'burial', label: 'Burial', icon: 'local_florist', hue: 'violet' },
-    { id: 'residue', label: 'Residue', icon: 'science', hue: 'teal' },
-    { id: 'artifact', label: 'Artifact', icon: 'museum', hue: 'sky' },
-    { id: 'textual', label: 'Textual', icon: 'menu_book', hue: 'fuchsia' },
-    { id: 'ethnographic', label: 'Ethnographic', icon: 'groups', hue: 'lime' },
+    { id: 'rock-art', label: 'Rock art', icon: 'palette', hue: 'rose', dot: 7 },          // crimson
+    { id: 'burial', label: 'Burial', icon: 'local_florist', hue: 'violet', dot: 5 },      // violet
+    { id: 'residue', label: 'Residue', icon: 'science', hue: 'teal', dot: 2 },            // teal
+    { id: 'artifact', label: 'Artifact', icon: 'museum', hue: 'sky', dot: 0 },            // blue
+    { id: 'textual', label: 'Textual', icon: 'menu_book', hue: 'fuchsia', dot: 6 },       // orange
+    { id: 'ethnographic', label: 'Ethnographic', icon: 'groups', hue: 'lime', dot: 3 },   // green
   ];
   PX.CAT = Object.fromEntries(PX.CATEGORIES.map((c) => [c.id, c]));
-  PX.catColour = (id) => `var(--md-sys-color-on-${(PX.CAT[id] || { hue: 'blue' }).hue}-tonal)`;
+  PX.catColour = (id) => `var(--md-sys-color-cluster-${(PX.CAT[id] || { dot: 0 }).dot})`;
   PX.EVIDENCE = { strong: 'Strong evidence', moderate: 'Moderate evidence', weak: 'Weak evidence' };
 
   /** "5000 BCE", "1500 CE", or "50,000 BP" for very old years (BP counted from 1950). */

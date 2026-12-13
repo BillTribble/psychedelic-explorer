@@ -72,6 +72,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Darkness of the underground galleries",
+      "note": "The temple's narrow, unlit stone galleries create a disorienting labyrinth; John Rick argues they were designed to manipulate initiates' perception and authority.",
+      "basis": "hypothesis"
+    },
+    {
+      "name": "Shell-trumpet sound and gallery acoustics",
+      "note": "Excavations in 2001 recovered 20 decorated Strombus-shell trumpets (pututus); Miriam Kolar's acoustic studies suggest their sound, carried through ducts and galleries, was used to disorient listeners.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Estela del portador del cactus.jpg",

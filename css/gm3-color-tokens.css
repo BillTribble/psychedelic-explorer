@@ -73,6 +73,15 @@
   --md-sys-color-on-fuchsia-tonal: #86198F;
   --md-sys-color-pink-tonal: #FCE7F3;
   --md-sys-color-on-pink-tonal: #9D174D;
+  /* --- Saturated cluster tokens (map / timeline dots; from BillTribble/music-map) --- */
+  --md-sys-color-cluster-0: #1D4ED8;  /* Blue */
+  --md-sys-color-cluster-2: #0F766E;  /* Teal */
+  --md-sys-color-cluster-3: #15803D;  /* Green */
+  --md-sys-color-cluster-5: #7E22CE;  /* Violet */
+  --md-sys-color-cluster-6: #C2410C;  /* Orange */
+  --md-sys-color-cluster-7: #BE123C;  /* Crimson */
+  --md-sys-color-cluster-8: #0E7490;  /* Cyan */
+  --md-sys-color-cluster-10: #A21CAF; /* Magenta */
 
   /* --- Typeface tokens --- */
   --md-ref-typeface-brand: 'Google Sans Flex', 'Google Sans', sans-serif;
@@ -215,6 +224,15 @@ html[data-theme="dark"] {
   --md-sys-color-on-fuchsia-tonal: #F0ABFC;
   --md-sys-color-pink-tonal: rgba(157, 23, 77, 0.4);
   --md-sys-color-on-pink-tonal: #F472B6;
+  /* --- Saturated cluster tokens (map / timeline dots; from BillTribble/music-map) --- */
+  --md-sys-color-cluster-0: #60A5FA;  /* Blue */
+  --md-sys-color-cluster-2: #2DD4BF;  /* Teal */
+  --md-sys-color-cluster-3: #4ADE80;  /* Green */
+  --md-sys-color-cluster-5: #C084FC;  /* Violet */
+  --md-sys-color-cluster-6: #FB923C;  /* Orange */
+  --md-sys-color-cluster-7: #FB7185;  /* Crimson */
+  --md-sys-color-cluster-8: #22D3EE;  /* Cyan */
+  --md-sys-color-cluster-10: #F472B6; /* Magenta */
 
   /* ======== BACKWARD-COMPATIBLE --color-* ALIASES (Dark) ======== */
   --color-primary: var(--md-sys-color-primary);

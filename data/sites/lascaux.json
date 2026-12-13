@@ -33,6 +33,23 @@
     "No archaeobotanical remains or chemical residues of psychoactive plants or fungi have been identified at Lascaux; hypothesized altered states rely on cave sensory deprivation, animal-fat stone lamps, and contested neuropsychological inference."
   ],
   "plants": [],
+  "otherRoutes": [
+    {
+      "name": "Deep-cave darkness and sensory deprivation",
+      "note": "David Lewis-Williams and Jean Clottes argue that the dark, silent, enclosed depths of decorated caves were sought out to provoke and frame visionary states, whose entoptic imagery they see in Upper Palaeolithic art.",
+      "basis": "hypothesis"
+    },
+    {
+      "name": "Flickering lamplight",
+      "note": "A carved sandstone lamp that burned animal fat was found in Lascaux's Shaft; researchers propose that its unsteady light animated the painted animals and heightened the experience of the images.",
+      "basis": "hypothesis"
+    },
+    {
+      "name": "Cave acoustics",
+      "note": "Iégor Reznikoff's acoustic surveys of French Palaeolithic caves such as Arcy-sur-Cure and Niaux found painted panels clustering at resonant spots, suggesting voice and sound were part of cave ritual.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Lascaux painting.jpg",

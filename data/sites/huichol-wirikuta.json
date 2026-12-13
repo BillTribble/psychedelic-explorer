@@ -55,6 +55,23 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Pilgrimage exhaustion",
+      "note": "Pilgrims travel some 400–500 km to Wirikuta, historically on foot, under the leadership of a mara'akame.",
+      "basis": "documented"
+    },
+    {
+      "name": "Fasting and abstinence",
+      "note": "Peyote seekers restrict food, water, salt, sleep and sex during the pilgrimage, and begin it with a ritual confession (Barbara Myerhoff, Peyote Hunt, 1974; Peter Furst).",
+      "basis": "documented"
+    },
+    {
+      "name": "All-night chanting",
+      "note": "The mara'akame sings through the night around the fire, guiding the pilgrims' visions.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:La peregrinación a Wirikuta de los wixaritari.jpg",

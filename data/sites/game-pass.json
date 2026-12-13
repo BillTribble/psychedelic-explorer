@@ -69,6 +69,18 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "All-night trance (healing) dance",
+      "note": "In the San medicine dance recorded by ethnographers (Lorna Marshall, Richard Katz, Lewis-Williams), healers dance for hours to women's rhythmic clapping and singing until they enter !kia; the bent-forward postures and nasal bleeding painted at Game Pass match that state.",
+      "basis": "documented"
+    },
+    {
+      "name": "Hyperventilation and exhaustion",
+      "note": "Ethnographic accounts describe rapid, forced breathing and sheer physical exertion during the dance as what tips dancers into trance, with no plant required.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Southern San - Eland Main Panel - Google Art Project.jpg",

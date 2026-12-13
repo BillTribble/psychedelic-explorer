@@ -128,7 +128,7 @@ window.PX = window.PX || {};
 
     const sub = document.getElementById('app-sub');
     if (sub && sites.length) {
-      sub.textContent = `${sites.length} sites · Tour starts at Tassili n'Ajjer (c. 7050 BCE)`;
+      sub.textContent = `${sites.length} sites · Step through with Prev / Next, from Tassili n'Ajjer (c. 7050 BCE)`;
     }
 
     const mapHost = document.getElementById('map');
@@ -150,15 +150,13 @@ window.PX = window.PX || {};
 
     PX.map.init({
       onSelect(site) {
-        PX.timeline.pause();
         selectSite(site, { fly: true });
       },
       onUserInteract() {
-        PX.timeline.pause();
+        cancelIntro();
       },
       onStage(stage, site) {
-        const label = stage === 'world' ? 'World view' : stage === 'country' ? site.country : site.name;
-        stagePill.textContent = label;
+        stagePill.textContent = `${site.name} · ${site.country}`;
       },
     });
     PX.map.setSites(sites);
@@ -180,22 +178,41 @@ window.PX = window.PX || {};
     });
 
     buildSearch((site) => {
-      PX.timeline.pause();
       selectSite(site, { fly: true });
     });
 
-    document.getElementById('zoom-in').addEventListener('click', () => { PX.timeline.pause(); PX.map.zoomBy(1.8); });
-    document.getElementById('zoom-out').addEventListener('click', () => { PX.timeline.pause(); PX.map.zoomBy(1 / 1.8); });
-    document.getElementById('zoom-fit').addEventListener('click', () => { PX.timeline.pause(); PX.map.highlight(null); PX.map.fitWorld(); });
+    document.getElementById('zoom-in').addEventListener('click', () => PX.map.zoomBy(1.8));
+    document.getElementById('zoom-out').addEventListener('click', () => PX.map.zoomBy(1 / 1.8));
+    document.getElementById('zoom-fit').addEventListener('click', () => { PX.map.highlight(null); PX.map.fitWorld(); });
 
-    // Load site from #site=<id> hash if present.
+    // Load site from #site=<id> hash if present; otherwise start on the whole world and, if the visitor does
+    // nothing for INTRO_IDLE_MS, fly into the first tour stop (Tassili) and open it — once, no auto-advance.
     const m = window.location.hash.match(/^#site=([^&]+)/);
-    if (m) {
-      const target = byId.get(decodeURIComponent(m[1]));
-      if (target) setTimeout(() => selectSite(target, { fly: true }), 80);
+    const target = m && byId.get(decodeURIComponent(m[1]));
+    if (target) setTimeout(() => selectSite(target, { fly: true }), 80);
+    else startIntro();
+
+    function startIntro() {
+      const first = PX.timeline.tourSites()[0];
+      if (!first) return;
+      introTimer = setTimeout(() => { introTimer = 0; stopIntroListeners(); selectSite(first, { fly: true }); }, INTRO_IDLE_MS);
+      INTRO_EVENTS.forEach((ev) => document.addEventListener(ev, cancelIntro, { capture: true, passive: true }));
     }
   }
 
+  // Any action before the intro fires (map pan / zoom, marker, timeline, Prev / Next, search, keys) cancels it.
+  const INTRO_IDLE_MS = 5000;
+  const INTRO_EVENTS = ['pointerdown', 'wheel', 'keydown', 'touchstart'];
+  let introTimer = 0;
+  function stopIntroListeners() {
+    INTRO_EVENTS.forEach((ev) => document.removeEventListener(ev, cancelIntro, { capture: true }));
+  }
+  function cancelIntro() {
+    if (!introTimer) return;
+    clearTimeout(introTimer);
+    introTimer = 0;
+    stopIntroListeners();
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();

@@ -52,6 +52,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Rhythmic group dance",
+      "note": "Round Head panels show lines of masked, dancing figures; some rock-art researchers read these as communal trance dances, alongside or instead of mushroom use.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Tassili mushroom man Matalem-Amazar.png",

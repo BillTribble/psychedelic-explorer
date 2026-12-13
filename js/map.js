@@ -1,6 +1,6 @@
 // World map: equirectangular SVG (PX.WORLD from tools/build_world.py), drag to pan, wheel / pinch to zoom, one marker
-// per site, and flyTo(site): a three-leg smooth flight world → country (highlighted) → site using van Wijk & Nuij
-// interpolation (js/zoom.js). Pan/zoom gestures and marker fanning follow groove-explorer's js/nodemap.js.
+// per site, and flyTo(site): one smooth van Wijk & Nuij arc (js/zoom.js) from the current view to the site's regional
+// view, pulling out only as far as the hop needs (never past the world fit), with the destination country highlighted. Pan/zoom gestures and marker fanning follow groove-explorer's js/nodemap.js.
 window.PX = window.PX || {};
 
 PX.map = (function () {
@@ -83,8 +83,12 @@ PX.map = (function () {
     const k = clampK(Math.min((w - 2 * pad) / bw, (h - 2 * pad) / bh));
     return { k, x: w / 2 - ((x0 + x1) / 2) * k, y: h / 2 - ((y0 + y1) / 2) * k };
   }
-  const toZ = (v) => { const s = Math.max(w, h) / v.k; return [(w / 2 - v.x) / v.k, (h / 2 - v.y) / v.k, s]; };
-  const fromZ = ([cx, cy, s]) => { const k = Math.max(w, h) / s; return { k, x: w / 2 - cx * k, y: h / 2 - cy * k }; };
+  // Zoom-space views [cx, cy, size]: size = the viewport's SHORTER side in map units, so both ends of a hop fit on screen.
+  const toZ = (v) => { const s = Math.min(w, h) / v.k; return [(w / 2 - v.x) / v.k, (h / 2 - v.y) / v.k, s]; };
+  const fromZ = ([cx, cy, s]) => { const k = Math.min(w, h) / s; return { k, x: w / 2 - cx * k, y: h / 2 - cy * k }; };
+  /** fromZ, but never zoomed out past the world fit (long hops pull out to the whole world at most). */
+  const fromZClamped = (z) => { const k = Math.max(fitK, Math.min(w, h) / z[2]); return { k, x: w / 2 - z[0] * k, y: h / 2 - z[1] * k }; };
+  const RHO = 1.55; // van Wijk curvature: lower = less pull-out on the way
 
   function resize() {
     if (!host) return;
@@ -234,7 +238,7 @@ PX.map = (function () {
       const frame = (now) => {
         if (!flight) return resolve(false);
         const t = Math.min(1, (now - t0) / ms);
-        view = fromZ(f(ease(t)));
+        view = (f.clamp ? fromZClamped : fromZ)(f(ease(t)));
         render();
         if (t < 1) flight.raf = requestAnimationFrame(frame);
         else resolve(true);
@@ -243,30 +247,19 @@ PX.map = (function () {
     });
   }
 
-  /** The country leg's view: the country's main bbox (including the site), at least 4° across. */
-  function countryView(site) {
-    const c = countryById.get(site.countryCode);
-    let [x0, y0, x1, y1] = c ? c.bbox : [site.lon - 10, site.lat - 8, site.lon + 10, site.lat + 8];
-    let lon = site.lon;
-    if (lon < x0 - 180) lon += 360; // bbox that runs past 180 (Russia, Fiji)
-    const inside = lon >= x0 - 2 && lon <= x1 + 2 && site.lat >= y0 - 2 && site.lat <= y1 + 2;
-    if (!inside) { x0 = site.lon - 10; x1 = site.lon + 10; y0 = site.lat - 8; y1 = site.lat + 8; }
-    const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-    const hw = Math.max(12, (x1 - x0) / 2), hh = Math.max(9, (y1 - y0) / 2);
-    return boxView(cx - hw, cy - hh, cx + hw, cy + hh);
-  }
-
-  /** The site leg's view: regional/local-geography scale (~9° exact, ~11.5° approximate), deeper than the country leg. */
-  function siteView(site, countryK) {
+  /** Arrival view: regional coastline/border scale (~9° exact, ~11.5° approximate across the shorter side). */
+  function siteView(site) {
     const span = SPAN[site.locationPrecision] || SPAN.approximate;
     const [px, py] = project(site.lon, site.lat);
-    const k = clampK(Math.max(Math.min(w, h) / (span * U), countryK * 1.35));
+    const k = clampK(Math.min(w, h) / (span * U));
     return { k, x: w / 2 - px * k, y: h / 2 - py * k };
   }
 
   /**
-   * Fly to a site: (a) out to the world fit, (b) in to its country (highlighted), (c) in to the site.
-   * opts.duration = total ms at 1× (default: natural van Wijk durations, ~3-5 s); opts.speed divides it.
+   * Fly to a site along a single van Wijk & Nuij arc from wherever the view is now: it pulls out just far enough for
+   * the previous and next places to share the screen (clamped at the world fit), then settles on the site's regional
+   * view. The destination country is highlighted as the flight starts.
+   * opts.duration = ms at 1× (default: natural van Wijk duration, clamped 0.7-3.2 s); opts.speed divides it.
    * Resolves true when it lands, false if cancelled (user drag/zoom, another flyTo, cancelFlight()).
    */
   function flyTo(site, opts = {}) {
@@ -275,45 +268,19 @@ PX.map = (function () {
     const speed = opts.speed || 1;
     return new Promise((resolve) => {
       flight = { raf: 0, resolve };
-      const done = (ok) => { if (flight && flight.resolve === resolve) { flight = null; host.classList.remove('map-flying'); resolve(ok); } };
-      if (PX.reducedMotion() || opts.instant) {
-        highlight(site.countryCode);
-        view = siteView(site, countryView(site).k); render();
-        return done(true);
-      }
+      const done = (ok) => { if (flight && flight.resolve === resolve) { flight = null; host.classList.remove('map-flying'); delete host.dataset.stage; resolve(ok); } };
+      highlight(site.countryCode);
+      const target = siteView(site);
+      if (PX.reducedMotion() || opts.instant) { view = target; render(); return done(true); }
+      const f = PX.interpolateZoom(toZ(view), toZ(target), RHO);
+      if (f.S < 0.02) { view = target; render(); return done(true); }
+      f.clamp = true;
+      const natural = Math.min(3200, Math.max(700, f.duration * 0.9));
+      const ms = (opts.duration || natural) / speed;
       host.classList.add('map-flying');
-      const targets = [() => worldFit(), () => countryView(site), (cv) => siteView(site, cv.k)];
-      // Natural duration per leg, clamped; then scaled to opts.duration if given.
-      const plan = [], from = [toZ(view)];
-      let cv = null;
-      targets.forEach((t, i) => {
-        const v = i === 2 ? t(cv) : t();
-        if (i === 1) cv = v;
-        const f = PX.interpolateZoom(from[i], toZ(v));
-        from.push(toZ(v));
-        plan.push({ f, ms: f.S < 0.05 ? 0 : Math.min(2400, Math.max(600, f.duration * 0.9)), stage: ['world', 'country', 'site'][i] });
-      });
-      const total = plan.reduce((a, p) => a + p.ms, 0) || 1;
-      const scale = (opts.duration ? opts.duration / total : 1) / speed;
-      (async () => {
-        for (const p of plan) {
-          if (!flight || flight.resolve !== resolve) return;
-          host.dataset.stage = p.stage;
-          if (p.stage === 'country') highlight(site.countryCode);
-          if (p.stage === 'world' && highlighted && highlighted !== site.countryCode) highlight(null);
-          if (hooks.onStage) hooks.onStage(p.stage, site);
-          if (p.ms > 0) {
-            // Re-plan the leg from wherever the view is now (the panel may have resized the map meanwhile).
-            const target = p.stage === 'world' ? worldFit() : p.stage === 'country' ? countryView(site) : siteView(site, countryView(site).k);
-            const f = PX.interpolateZoom(toZ(view), toZ(target));
-            const ok = await leg(target, p.ms * scale, f);
-            if (!ok) return;
-            await new Promise((r) => setTimeout(r, 120 / speed)); // a beat between legs
-          }
-        }
-        delete host.dataset.stage;
-        done(true);
-      })();
+      host.dataset.stage = 'site';
+      if (hooks.onStage) hooks.onStage('site', site);
+      leg(target, ms, f).then((ok) => done(ok));
     });
   }
 

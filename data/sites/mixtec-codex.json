@@ -77,6 +77,13 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Song with a bone rasp",
+      "note": "Folio 24 shows Nine Wind singing while scraping a bone rasp over a skull during the mushroom ceremony, pairing rhythmic sound with the mushrooms.",
+      "basis": "documented"
+    }
+  ],
   "images": [
     {
       "file": "File:Codex Vindobonensis, f.24.jpg",

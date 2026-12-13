@@ -70,6 +70,23 @@
       }
     }
   ],
+  "otherRoutes": [
+    {
+      "name": "Purification at the Castalian spring",
+      "note": "Before prophesying, the Pythia purified herself in the Castalian spring, a preparation attested in ancient sources on the oracle.",
+      "basis": "documented"
+    },
+    {
+      "name": "Seclusion in the adyton",
+      "note": "The Pythia prophesied from a tripod in the adyton, the enclosed inner sanctum of the temple of Apollo, cut off from the consultants.",
+      "basis": "documented"
+    },
+    {
+      "name": "Geological vapours (pneuma)",
+      "note": "Plutarch reports a sweet-smelling vapour; geologist Jelle de Boer and colleagues (2001) proposed ethylene seeping from faults beneath the temple, a hypothesis others (e.g. Foster and Lehoux, 2007) reject on concentration grounds.",
+      "basis": "hypothesis"
+    }
+  ],
   "images": [
     {
       "file": "File:Delphi Temple of Apollo.jpg",

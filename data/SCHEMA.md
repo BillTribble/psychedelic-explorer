@@ -30,11 +30,22 @@ Years are integers: **negative = BCE**, positive = CE (no year 0; `-60000` = 60,
       "image": { /* Image object, a photo of the plant itself */ }
     }
   ],
+  "otherRoutes": [                         // optional, default []: non-drug routes to altered states at this site / tradition
+    {
+      "name": "Multi-day fasting",
+      "note": "One or two sentences: what, and the source or scholar behind it.",
+      "basis": "documented"                // "documented" (attested in texts, ethnography or the archaeology) | "hypothesis" (scholarly proposal)
+    }
+  ],
   "images": [ /* 1–4 Image objects: the cave art / artifacts / site itself, most important first */ ],
   "wikipedia": [ { "title": "Tel Arad", "url": "https://en.wikipedia.org/wiki/Tel_Arad" } ],   // ≥1, site article first
   "references": [ { "title": "Arie et al. 2020, Tel Aviv 47(1)", "url": "https://doi.org/10.1080/03344355.2020.1732046" } ]
 }
 ```
+
+Shown in the panel as **Other Routes to Altered States**, directly below *Plants & Substances* (even when `plants` is empty):
+fasting, sleep deprivation, rhythmic drumming / dance, chanting, darkness and sensory deprivation, cave acoustics,
+heat / smoke enclosures, pilgrimage exhaustion, hypoxia, bloodletting, purgation. Mark scholarly proposals as `"hypothesis"`.
 
 ## Image object
 

@@ -24,6 +24,9 @@ KEYS = ['id', 'name', 'altNames', 'country', 'countryCode', 'region', 'lat', 'lo
         'plants', 'images', 'wikipedia', 'references']
 IMAGE_KEYS = ['file', 'page', 'src', 'caption', 'credit', 'license']
 PLANT_KEYS = ['common', 'scientific', 'compounds', 'wikipedia', 'image']
+OPTIONAL_KEYS = ['otherRoutes']
+ROUTE_KEYS = ['name', 'note', 'basis']
+ROUTE_BASIS = {'documented', 'hypothesis'}
 ID_RE = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 
 
@@ -99,7 +102,7 @@ def validate(rec, stem, ids):
     for k in KEYS:
         if k not in rec:
             errs.append(f'{k}: missing')
-    for k in set(rec) - set(KEYS):
+    for k in set(rec) - set(KEYS) - set(OPTIONAL_KEYS):
         warns.append(f'{k}: unknown key')
     g = rec.get
     # strings
@@ -176,6 +179,22 @@ def validate(rec, stem, ids):
                 else:
                     check_image(p['image'], f'{w}.image', errs, warns)
                 for k in set(p) - set(PLANT_KEYS):
+                    warns.append(f'{w}.{k}: unknown key')
+    routes = g('otherRoutes')
+    if 'otherRoutes' in rec:
+        if not isinstance(routes, list):
+            errs.append('otherRoutes: must be a list')
+        else:
+            for i, r in enumerate(routes):
+                w = f'otherRoutes[{i}]'
+                if not isinstance(r, dict):
+                    errs.append(f'{w}: must be an object'); continue
+                for k in ('name', 'note'):
+                    if not isinstance(r.get(k), str) or not r[k].strip():
+                        errs.append(f'{w}.{k}: missing or empty')
+                if r.get('basis') not in ROUTE_BASIS:
+                    errs.append(f'{w}.basis: "{r.get("basis")}" not one of {sorted(ROUTE_BASIS)}')
+                for k in set(r) - set(ROUTE_KEYS):
                     warns.append(f'{w}.{k}: unknown key')
     images = g('images')
     if 'images' in rec:
