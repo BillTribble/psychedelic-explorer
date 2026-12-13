@@ -8,7 +8,7 @@ PX.map = (function () {
   const U = WORLD.unit || WORLD.width / 360;
   const PAD = 24, DOT_R = 6.5, HIT_R = 18, TAP_MOVE = 8, CLUSTER_PX = 11;
   const CLOSE_DEG = 0.09; // deepest zoom: the shorter viewport side spans ~0.09° (~10 km)
-  const SPAN = { exact: 1.6, approximate: 7 }; // degrees across the shorter side when arriving at a site
+  const SPAN = { exact: 9, approximate: 11.5 }; // degrees across the shorter side when arriving at a site (regional/coastline scale)
   const LABEL_ZOOM = 4; // labels show from this many times the world-fit zoom
 
   let hooks = {}, host = null, svg = null, gWorld = null, gMarkers = null;
@@ -252,15 +252,15 @@ PX.map = (function () {
     const inside = lon >= x0 - 2 && lon <= x1 + 2 && site.lat >= y0 - 2 && site.lat <= y1 + 2;
     if (!inside) { x0 = site.lon - 10; x1 = site.lon + 10; y0 = site.lat - 8; y1 = site.lat + 8; }
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-    const hw = Math.max(2, (x1 - x0) / 2), hh = Math.max(2, (y1 - y0) / 2);
+    const hw = Math.max(12, (x1 - x0) / 2), hh = Math.max(9, (y1 - y0) / 2);
     return boxView(cx - hw, cy - hh, cx + hw, cy + hh);
   }
 
-  /** The site leg's view: close for exact locations, regional for approximate ones; always deeper than the country. */
+  /** The site leg's view: regional/local-geography scale (~9° exact, ~11.5° approximate), deeper than the country leg. */
   function siteView(site, countryK) {
     const span = SPAN[site.locationPrecision] || SPAN.approximate;
     const [px, py] = project(site.lon, site.lat);
-    const k = clampK(Math.max(Math.min(w, h) / (span * U), countryK * (site.locationPrecision === 'exact' ? 2.2 : 1.4)));
+    const k = clampK(Math.max(Math.min(w, h) / (span * U), countryK * 1.35));
     return { k, x: w / 2 - px * k, y: h / 2 - py * k };
   }
 
