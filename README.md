@@ -8,7 +8,7 @@ An interactive world map and chronological timeline of archaeological, historica
 
 - **56 global sites & traditions** spanning rock art, burials, chemical residue analyses, artifacts, ancient texts, and ethnographic practices.
 - **Three-stage map flight** (`World → Country → Site`): clicking Play (or any site) smoothly zooms out to the whole world using van Wijk & Nuij interpolation, highlights the country, and zooms in to the exact site or approximate region.
-- **Non-linear chronological timeline**: plots all 56 sites on a logarithmic years-before-present axis with Play/Pause (`Space`), Prev/Next (`←`/`→`), and speed controls (`0.5×` / `1×` / `2×`).
+- **Non-linear chronological timeline**: plots all 56 sites on a logarithmic years-before-present axis with Play/Pause (`Space`) and Prev/Next (`←`/`→`).
 - **Scholarly nuance & Disputed flags**: contested claims (such as the Tassili "mushroom shaman", Selva Pascuala, or Eleusis ergot hypothesis) remain in the atlas with an amber **Disputed** badge explaining the debate.
 - **Rich detail panels & lightbox**: site/artifact photography, plant cards with active compounds and Wikipedia links, key findings, scholarly references, and full image attributions.
 - **CI-cached Wikimedia Commons imagery**: a GitHub Actions workflow ([cache-images.yml](.github/workflows/cache-images.yml)) mirrors every referenced Commons thumbnail locally into `img/` and generates `js/image-manifest.js`, preventing broken external links while keeping pulls light via partial clone / sparse checkout.

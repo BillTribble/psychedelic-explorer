@@ -378,17 +378,6 @@ h1, h2, h3 { font-family: var(--md-ref-typeface-brand); margin: 0; font-weight: 
 }
 .play-btn:hover { transform: scale(1.04); }
 .play-btn .material-symbols-outlined { font-size: 22px; }
-.seg {
-  display: inline-flex; padding: 2px; border-radius: 9999px; margin-left: 4px;
-  background: var(--md-sys-color-surface-container-high);
-}
-.seg button {
-  height: 28px; padding: 0 9px; border-radius: 9999px; font-size: 12px; font-weight: 600;
-  color: var(--md-sys-color-on-surface-variant);
-}
-.seg button[aria-pressed="true"] {
-  background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container);
-}
 
 .tl-track { flex: 1 1 0; min-width: 0; width: 100%; height: 60px; position: relative; }
 @media (max-width: 640px) { .tl-track { flex: none; height: 52px; } }

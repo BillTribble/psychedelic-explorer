@@ -25,8 +25,9 @@ PX.timeline = (function () {
   const TASSILI_START = -7050;
   const isDeferredWeak = (s) => s.dateStart < TASSILI_START && s.evidence === 'weak';
 
+  const speed = 0.5;
   let hooks = {}, allSites = [], tourSites = [];
-  let currentId = null, playing = false, speed = 1, playRunId = 0, dwellTimer = 0;
+  let currentId = null, playing = false, playRunId = 0, dwellTimer = 0;
 
   let elPlay = null, elPlayIcon = null, elPrev = null, elNext = null;
   let elTrack = null, elSvg = null;
@@ -185,13 +186,6 @@ PX.timeline = (function () {
     hooks.onSelect && hooks.onSelect(site, { fly: true });
   }
 
-  function setSpeed(val) {
-    speed = Number(val) || 1;
-    document.querySelectorAll('#tl-speed button').forEach((b) => {
-      b.setAttribute('aria-pressed', String(Number(b.dataset.speed) === speed));
-    });
-  }
-
   function init(sites, h) {
     allSites = sites.slice();
     computeTour();
@@ -207,9 +201,6 @@ PX.timeline = (function () {
     elPlay.addEventListener('click', togglePlay);
     elPrev.addEventListener('click', () => step(-1));
     elNext.addEventListener('click', () => step(1));
-    document.querySelectorAll('#tl-speed button').forEach((b) => {
-      b.addEventListener('click', () => setSpeed(b.dataset.speed));
-    });
 
     document.addEventListener('keydown', (e) => {
       const tag = (e.target && e.target.tagName) || '';
