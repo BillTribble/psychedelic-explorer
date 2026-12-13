@@ -50,24 +50,6 @@
         "credit": "Walther Otto Müller",
         "license": "Public domain"
       }
-    },
-    {
-      "common": "Opium poppy",
-      "scientific": "Papaver somniferum",
-      "compounds": [
-        "Morphine",
-        "Codeine",
-        "Thebaine"
-      ],
-      "wikipedia": "https://en.wikipedia.org/wiki/Papaver_somniferum",
-      "image": {
-        "file": "File:Papaver somniferum flowers.jpg",
-        "page": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/960px-Papaver_somniferum_flowers.jpg",
-        "caption": "Flowering opium poppy (Papaver somniferum)",
-        "credit": "tanja niggendijker from apeldoorn, the netherlands",
-        "license": "CC BY 2.0"
-      }
     }
   ],
   "images": [],
@@ -83,10 +65,6 @@
     {
       "title": "Cannabis",
       "url": "https://en.wikipedia.org/wiki/Cannabis"
-    },
-    {
-      "title": "Papaver somniferum",
-      "url": "https://en.wikipedia.org/wiki/Papaver_somniferum"
     },
     {
       "title": "Herodotus",

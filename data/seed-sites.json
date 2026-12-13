@@ -1,65 +1,394 @@
 [
-  {"id":"lascaux","name":"Lascaux Cave","country":"France","hint":"Upper Palaeolithic cave art; Lewis-Williams neuropsychological / entoptic altered-states hypothesis, c. 17,000 BP","disputedHint":true},
-  {"id":"guitarrero","name":"Guitarrero Cave","country":"Peru","hint":"Claimed early San Pedro / Echinopsis remains; check dating","disputedHint":true},
-  {"id":"tassili","name":"Tassili n'Ajjer 'mushroom shaman' (Matalem-Amazar)","country":"Algeria","hint":"Round Head period rock art, bee-faced figure covered in mushrooms, c. 9,000-7,000 BP","disputedHint":true},
-  {"id":"selva-pascuala","name":"Selva Pascuala rock shelter","country":"Spain","hint":"Villar del Humo, Cuenca; painting interpreted as Psilocybe hispanica mushrooms, c. 4000 BCE","disputedHint":true},
-  {"id":"la-marmotta","name":"La Marmotta","country":"Italy","hint":"Submerged Neolithic village, Lake Bracciano; opium poppy, c. 5700 BCE","disputedHint":false},
-  {"id":"cueva-murcielagos","name":"Cueva de los Murciélagos (Albuñol)","country":"Spain","hint":"Esparto grass bags with opium poppy capsules, redated c. 4200 BCE","disputedHint":false},
-  {"id":"can-tintorer","name":"Can Tintorer (Gavà mines)","country":"Spain","hint":"Neolithic variscite mines; opium alkaloid traces in skeletons, c. 4000 BCE","disputedHint":false},
-  {"id":"gurbanesti","name":"Gurbănești brazier","country":"Romania","hint":"Charred hemp seeds in a 'pipe-cup'/brazier, c. 3500 BCE (Sherratt)","disputedHint":true},
-  {"id":"swiss-pile-dwellings","name":"Arbon Bleiche 3 and the Alpine pile dwellings","country":"Switzerland","hint":"Neolithic lakeside poppy cultivation, c. 3400 BCE","disputedHint":false},
-  {"id":"balfarg","name":"Balfarg henge","country":"United Kingdom","hint":"Fife, Scotland; Grooved Ware with henbane residue claim, c. 3000 BCE","disputedHint":true},
-  {"id":"sumer-hul-gil","name":"Sumerian 'hul gil' joy plant (Nippur)","country":"Iraq","hint":"Claimed Sumerian name for opium poppy, c. 3000 BCE; likely mistranslation","disputedHint":true},
-  {"id":"shumla","name":"Shumla Caves","country":"United States","hint":"Lower Pecos, Texas; peyote buttons radiocarbon dated c. 3780-3660 BCE","disputedHint":false},
-  {"id":"white-shaman","name":"White Shaman Shelter","country":"United States","hint":"Lower Pecos rock art, Texas, c. 4,000 BP; peyote/datura shamanic interpretation","disputedHint":true},
-  {"id":"gonur-depe","name":"Gonur Depe","country":"Turkmenistan","hint":"BMAC; Sarianidi's ephedra/cannabis/poppy 'temple' residues (soma/haoma), c. 2000 BCE","disputedHint":true},
-  {"id":"rigveda-soma","name":"Soma in the Rigveda","country":"India","hint":"Textual; Punjab/Saptasindhu, c. 1500-1200 BCE; plant identity unknown (Ephedra, Amanita, Peganum)","disputedHint":true},
-  {"id":"bhang-atharvaveda","name":"Bhang in the Atharvaveda","country":"India","hint":"Textual; cannabis among five sacred plants, c. 1200-1000 BCE","disputedHint":true},
-  {"id":"base-ring-juglets","name":"Base-ring juglets of Cyprus","country":"Cyprus","hint":"Poppy-capsule-shaped juglets traded to Egypt; opiate residues, c. 1650-1350 BCE","disputedHint":true},
-  {"id":"gazi-poppy-goddess","name":"Poppy Goddess of Gazi","country":"Greece","hint":"Crete; Late Minoan figurine with poppy-capsule pins, c. 1300-1100 BCE","disputedHint":true},
-  {"id":"tutankhamun-lotus","name":"Tomb of Tutankhamun: the blue lotus","country":"Egypt","hint":"Valley of the Kings; Nymphaea caerulea petals, c. 1323 BCE","disputedHint":false},
-  {"id":"cocaine-mummies","name":"The 'cocaine mummies' (Henut Taui)","country":"Egypt","hint":"Balabanova 1992 nicotine/cocaine in mummies, c. 1000 BCE","disputedHint":true},
-  {"id":"chavin","name":"Chavín de Huántar","country":"Peru","hint":"Carved figure holding San Pedro cactus, snuff spoons, c. 1200-500 BCE","disputedHint":false},
-  {"id":"san-lorenzo-toad","name":"Olmec toads of San Lorenzo","country":"Mexico","hint":"Cane-toad bones and toad iconography; bufotenin hypothesis, c. 1200-900 BCE","disputedHint":true},
-  {"id":"mushroom-stones","name":"Maya mushroom stones","country":"Guatemala","hint":"Highland Guatemala (Kaminaljuyu); psilocybin cult hypothesis, c. 1000 BCE-500 CE","disputedHint":true},
-  {"id":"eleusis","name":"Eleusinian Mysteries","country":"Greece","hint":"Kykeon; ergot hypothesis (Wasson, Hofmann, Ruck), c. 1500 BCE-392 CE","disputedHint":true},
-  {"id":"cova-des-carritx","name":"Cova des Càrritx","country":"Spain","hint":"Menorca; hair strands with ephedrine, atropine, scopolamine, c. 800 BCE","disputedHint":false},
-  {"id":"delphi","name":"Oracle of Delphi","country":"Greece","hint":"Pythia; ethylene vapour and laurel-chewing hypotheses, c. 800 BCE-390 CE","disputedHint":true},
-  {"id":"tel-arad","name":"Tel Arad shrine","country":"Israel","hint":"Judahite shrine altars with burnt cannabis and frankincense, c. 750 BCE","disputedHint":false},
-  {"id":"nineveh-qunubu","name":"Assyrian medical tablets (Nineveh)","country":"Iraq","hint":"Library of Ashurbanipal; qunnabu as cannabis, 7th c BCE","disputedHint":true},
-  {"id":"yanghai","name":"Yanghai Tombs","country":"China","hint":"Turpan; shaman burial with ~789 g of cannabis, c. 2700 BP","disputedHint":false},
-  {"id":"jiayi","name":"Jiayi cemetery","country":"China","hint":"Turpan; whole cannabis plants laid over a body as a shroud, c. 2500 BP","disputedHint":false},
-  {"id":"persepolis-haoma","name":"Persepolis haoma mortars","country":"Iran","hint":"Achaemenid green chert mortars and pestles inscribed for haoma ritual, c. 500 BCE","disputedHint":true},
-  {"id":"jirzankal","name":"Jirzankal Cemetery","country":"China","hint":"Pamir plateau; wooden braziers with high-THC cannabis residue, c. 500 BCE","disputedHint":false},
-  {"id":"mas-castellar","name":"Mas Castellar de Pontós","country":"Spain","hint":"Iberian/Greek site, Girona; ergot in vessel and dental calculus, 5th-4th c BCE","disputedHint":false},
-  {"id":"sengileevskoe","name":"Sengileevskoe-2 kurgan (Scythian gold vessels)","country":"Russia","hint":"Gold vessels with cannabis and opium residue; Herodotus' hemp sauna, 4th c BCE","disputedHint":false},
-  {"id":"pazyryk","name":"Pazyryk burials","country":"Russia","hint":"Altai; braziers with burnt cannabis seeds, c. 300 BCE","disputedHint":false},
-  {"id":"pegtymel","name":"Pegtymel petroglyphs","country":"Russia","hint":"Chukotka; mushroom-headed figures, fly agaric, 1st millennium BCE/CE","disputedHint":true},
-  {"id":"nasca","name":"Nazca San Pedro iconography","country":"Peru","hint":"Nasca ceramics depicting San Pedro cactus, c. 100 BCE-700 CE","disputedHint":false},
-  {"id":"moche","name":"Moche San Pedro iconography","country":"Peru","hint":"Moche ceramics with San Pedro cactus, c. 100-700 CE","disputedHint":false},
-  {"id":"shennong","name":"Shennong Bencao Jing","country":"China","hint":"Textual; cannabis 'ma fen' makes one 'see demons', c. 200 CE","disputedHint":false},
-  {"id":"san-pedro-atacama","name":"San Pedro de Atacama snuff trays","country":"Chile","hint":"Snuff kits, Anadenanthera colubrina (bufotenine), c. 300-1000 CE","disputedHint":false},
-  {"id":"nino-korin","name":"Niño Korin medicine bundle","country":"Bolivia","hint":"Tiwanaku-era healer's snuff kit, Ilex guayusa, bufotenine, c. 400 CE","disputedHint":false},
-  {"id":"tepantitla","name":"Tepantitla murals (Teotihuacan)","country":"Mexico","hint":"'Great Goddess' mural, morning glory (ololiuhqui) interpretation, c. 500 CE","disputedHint":true},
-  {"id":"tiwanaku","name":"Tiwanaku","country":"Bolivia","hint":"Snuff tablets and San Pedro iconography (Ponce stela, Gateway of the Sun), c. 500-1000 CE","disputedHint":false},
-  {"id":"maya-enema","name":"Maya ritual enemas","country":"Guatemala","hint":"Vessel scenes of intoxicating enemas (balché, water lily), c. 600-900 CE","disputedHint":true},
-  {"id":"cuatro-cienegas","name":"Cuatro Ciénegas peyote effigy","country":"Mexico","hint":"Coahuila; peyote effigy, c. 810-1070 CE","disputedHint":false},
-  {"id":"fyrkat","name":"Fyrkat völva grave","country":"Denmark","hint":"Viking ring fortress; seeress grave with henbane seeds, c. 980 CE","disputedHint":false},
-  {"id":"cueva-del-chileno","name":"Cueva del Chileno ritual bundle","country":"Bolivia","hint":"Lípez; DMT, bufotenine, harmine, cocaine, psilocin, c. 1000 CE","disputedHint":false},
-  {"id":"taino-cohoba","name":"Taíno cohoba","country":"Dominican Republic","hint":"Hispaniola; Anadenanthera peregrina snuff, zemí cohoba stands, c. 1000-1500 CE","disputedHint":false},
-  {"id":"mississippian-datura","name":"Mississippian datura effigy vessels","country":"United States","hint":"Datura seed-pod ceramic vessels, c. 1200-1500 CE","disputedHint":true},
-  {"id":"mixtec-codex","name":"Codex Vindobonensis mushroom ceremony","country":"Mexico","hint":"Oaxaca; Mixtec codex showing mushroom ritual, c. 14th c CE","disputedHint":false},
-  {"id":"xochipilli","name":"Xochipilli statue","country":"Mexico","hint":"Tlalmanalco; Aztec god of flowers carved with psychoactive plants (Wasson), c. 1450-1521 CE","disputedHint":true},
-  {"id":"llullaillaco","name":"Llullaillaco mummies","country":"Argentina","hint":"Inca capacocha children; coca and alcohol in hair, c. 1500 CE","disputedHint":false},
-  {"id":"pinwheel-cave","name":"Pinwheel Cave","country":"United States","hint":"California; Chumash datura quids in the cave ceiling, c. 1500s-1800s CE","disputedHint":false},
-  {"id":"florentine-codex","name":"Teonanácatl in the Florentine Codex","country":"Mexico","hint":"Sahagún; Aztec mushrooms, peyote, ololiuhqui, 1540s-1570s","disputedHint":false},
-  {"id":"kanna","name":"Kanna in Namaqualand","country":"South Africa","hint":"Khoikhoi use of Sceletium tortuosum, first recorded 1600s","disputedHint":false},
-  {"id":"koryak-fly-agaric","name":"Koryak fly-agaric use (Kamchatka)","country":"Russia","hint":"Ethnographic; Amanita muscaria, 17th-18th c accounts","disputedHint":false},
-  {"id":"game-pass","name":"Game Pass Shelter (San trance art)","country":"South Africa","hint":"Drakensberg; 'Rosetta Stone' of San trance art, a few thousand years old; plant use disputed","disputedHint":true},
-  {"id":"huichol-wirikuta","name":"Wirikuta peyote pilgrimage","country":"Mexico","hint":"Wixárika (Huichol) pilgrimage, San Luis Potosí; ethnographic with ancient roots","disputedHint":false},
-  {"id":"mazatec-mushrooms","name":"Mazatec mushroom velada (Huautla de Jiménez)","country":"Mexico","hint":"María Sabina, Wasson 1955; Psilocybe; ethnographic","disputedHint":false},
-  {"id":"ayahuasca","name":"Ayahuasca in the upper Amazon","country":"Peru","hint":"Banisteriopsis caapi + Psychotria viridis; ethnographic, antiquity debated","disputedHint":true},
-  {"id":"kava","name":"Kava in Vanuatu and the Pacific","country":"Vanuatu","hint":"Piper methysticum, domesticated in northern Vanuatu c. 3,000 BP; ethnographic","disputedHint":false},
-  {"id":"pituri","name":"Pituri trade (Mulligan River)","country":"Australia","hint":"Duboisia hopwoodii; Aboriginal trade routes, ethnographic, deep antiquity","disputedHint":false},
-  {"id":"iboga","name":"Iboga and Bwiti","country":"Gabon","hint":"Tabernanthe iboga; Bwiti initiation, ethnographic","disputedHint":false}
+  {
+    "id": "lascaux",
+    "name": "Lascaux Cave",
+    "country": "France",
+    "hint": "Upper Palaeolithic cave art; Lewis-Williams neuropsychological / entoptic altered-states hypothesis, c. 17,000 BP",
+    "disputedHint": true
+  },
+  {
+    "id": "guitarrero",
+    "name": "Guitarrero Cave",
+    "country": "Peru",
+    "hint": "Claimed early San Pedro / Echinopsis remains; check dating",
+    "disputedHint": true
+  },
+  {
+    "id": "tassili",
+    "name": "Tassili n'Ajjer 'mushroom shaman' (Matalem-Amazar)",
+    "country": "Algeria",
+    "hint": "Round Head period rock art, bee-faced figure covered in mushrooms, c. 9,000-7,000 BP",
+    "disputedHint": true
+  },
+  {
+    "id": "selva-pascuala",
+    "name": "Selva Pascuala rock shelter",
+    "country": "Spain",
+    "hint": "Villar del Humo, Cuenca; painting interpreted as Psilocybe hispanica mushrooms, c. 4000 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "gurbanesti",
+    "name": "Gurbănești brazier",
+    "country": "Romania",
+    "hint": "Charred hemp seeds in a 'pipe-cup'/brazier, c. 3500 BCE (Sherratt)",
+    "disputedHint": true
+  },
+  {
+    "id": "balfarg",
+    "name": "Balfarg henge",
+    "country": "United Kingdom",
+    "hint": "Fife, Scotland; Grooved Ware with henbane residue claim, c. 3000 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "shumla",
+    "name": "Shumla Caves",
+    "country": "United States",
+    "hint": "Lower Pecos, Texas; peyote buttons radiocarbon dated c. 3780-3660 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "white-shaman",
+    "name": "White Shaman Shelter",
+    "country": "United States",
+    "hint": "Lower Pecos rock art, Texas, c. 4,000 BP; peyote/datura shamanic interpretation",
+    "disputedHint": true
+  },
+  {
+    "id": "gonur-depe",
+    "name": "Gonur Depe",
+    "country": "Turkmenistan",
+    "hint": "BMAC; Sarianidi's ephedra/cannabis/poppy 'temple' residues (soma/haoma), c. 2000 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "rigveda-soma",
+    "name": "Soma in the Rigveda",
+    "country": "India",
+    "hint": "Textual; Punjab/Saptasindhu, c. 1500-1200 BCE; plant identity unknown (Ephedra, Amanita, Peganum)",
+    "disputedHint": true
+  },
+  {
+    "id": "bhang-atharvaveda",
+    "name": "Bhang in the Atharvaveda",
+    "country": "India",
+    "hint": "Textual; cannabis among five sacred plants, c. 1200-1000 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "tutankhamun-lotus",
+    "name": "Tomb of Tutankhamun: the blue lotus",
+    "country": "Egypt",
+    "hint": "Valley of the Kings; Nymphaea caerulea petals, c. 1323 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "cocaine-mummies",
+    "name": "The 'cocaine mummies' (Henut Taui)",
+    "country": "Egypt",
+    "hint": "Balabanova 1992 nicotine/cocaine in mummies, c. 1000 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "chavin",
+    "name": "Chavín de Huántar",
+    "country": "Peru",
+    "hint": "Carved figure holding San Pedro cactus, snuff spoons, c. 1200-500 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "san-lorenzo-toad",
+    "name": "Olmec toads of San Lorenzo",
+    "country": "Mexico",
+    "hint": "Cane-toad bones and toad iconography; bufotenin hypothesis, c. 1200-900 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "mushroom-stones",
+    "name": "Maya mushroom stones",
+    "country": "Guatemala",
+    "hint": "Highland Guatemala (Kaminaljuyu); psilocybin cult hypothesis, c. 1000 BCE-500 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "eleusis",
+    "name": "Eleusinian Mysteries",
+    "country": "Greece",
+    "hint": "Kykeon; ergot hypothesis (Wasson, Hofmann, Ruck), c. 1500 BCE-392 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "cova-des-carritx",
+    "name": "Cova des Càrritx",
+    "country": "Spain",
+    "hint": "Menorca; hair strands with ephedrine, atropine, scopolamine, c. 800 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "delphi",
+    "name": "Oracle of Delphi",
+    "country": "Greece",
+    "hint": "Pythia; ethylene vapour and laurel-chewing hypotheses, c. 800 BCE-390 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "tel-arad",
+    "name": "Tel Arad shrine",
+    "country": "Israel",
+    "hint": "Judahite shrine altars with burnt cannabis and frankincense, c. 750 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "nineveh-qunubu",
+    "name": "Assyrian medical tablets (Nineveh)",
+    "country": "Iraq",
+    "hint": "Library of Ashurbanipal; qunnabu as cannabis, 7th c BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "yanghai",
+    "name": "Yanghai Tombs",
+    "country": "China",
+    "hint": "Turpan; shaman burial with ~789 g of cannabis, c. 2700 BP",
+    "disputedHint": false
+  },
+  {
+    "id": "jiayi",
+    "name": "Jiayi cemetery",
+    "country": "China",
+    "hint": "Turpan; whole cannabis plants laid over a body as a shroud, c. 2500 BP",
+    "disputedHint": false
+  },
+  {
+    "id": "persepolis-haoma",
+    "name": "Persepolis haoma mortars",
+    "country": "Iran",
+    "hint": "Achaemenid green chert mortars and pestles inscribed for haoma ritual, c. 500 BCE",
+    "disputedHint": true
+  },
+  {
+    "id": "jirzankal",
+    "name": "Jirzankal Cemetery",
+    "country": "China",
+    "hint": "Pamir plateau; wooden braziers with high-THC cannabis residue, c. 500 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "mas-castellar",
+    "name": "Mas Castellar de Pontós",
+    "country": "Spain",
+    "hint": "Iberian/Greek site, Girona; ergot in vessel and dental calculus, 5th-4th c BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "sengileevskoe",
+    "name": "Sengileevskoe-2 kurgan (Scythian gold vessels)",
+    "country": "Russia",
+    "hint": "Gold vessels with cannabis and opium residue; Herodotus' hemp sauna, 4th c BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "pazyryk",
+    "name": "Pazyryk burials",
+    "country": "Russia",
+    "hint": "Altai; braziers with burnt cannabis seeds, c. 300 BCE",
+    "disputedHint": false
+  },
+  {
+    "id": "pegtymel",
+    "name": "Pegtymel petroglyphs",
+    "country": "Russia",
+    "hint": "Chukotka; mushroom-headed figures, fly agaric, 1st millennium BCE/CE",
+    "disputedHint": true
+  },
+  {
+    "id": "nasca",
+    "name": "Nazca San Pedro iconography",
+    "country": "Peru",
+    "hint": "Nasca ceramics depicting San Pedro cactus, c. 100 BCE-700 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "moche",
+    "name": "Moche San Pedro iconography",
+    "country": "Peru",
+    "hint": "Moche ceramics with San Pedro cactus, c. 100-700 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "shennong",
+    "name": "Shennong Bencao Jing",
+    "country": "China",
+    "hint": "Textual; cannabis 'ma fen' makes one 'see demons', c. 200 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "san-pedro-atacama",
+    "name": "San Pedro de Atacama snuff trays",
+    "country": "Chile",
+    "hint": "Snuff kits, Anadenanthera colubrina (bufotenine), c. 300-1000 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "nino-korin",
+    "name": "Niño Korin medicine bundle",
+    "country": "Bolivia",
+    "hint": "Tiwanaku-era healer's snuff kit, Ilex guayusa, bufotenine, c. 400 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "tepantitla",
+    "name": "Tepantitla murals (Teotihuacan)",
+    "country": "Mexico",
+    "hint": "'Great Goddess' mural, morning glory (ololiuhqui) interpretation, c. 500 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "tiwanaku",
+    "name": "Tiwanaku",
+    "country": "Bolivia",
+    "hint": "Snuff tablets and San Pedro iconography (Ponce stela, Gateway of the Sun), c. 500-1000 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "maya-enema",
+    "name": "Maya ritual enemas",
+    "country": "Guatemala",
+    "hint": "Vessel scenes of intoxicating enemas (balché, water lily), c. 600-900 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "cuatro-cienegas",
+    "name": "Cuatro Ciénegas peyote effigy",
+    "country": "Mexico",
+    "hint": "Coahuila; peyote effigy, c. 810-1070 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "fyrkat",
+    "name": "Fyrkat völva grave",
+    "country": "Denmark",
+    "hint": "Viking ring fortress; seeress grave with henbane seeds, c. 980 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "cueva-del-chileno",
+    "name": "Cueva del Chileno ritual bundle",
+    "country": "Bolivia",
+    "hint": "Lípez; DMT, bufotenine, harmine, cocaine, psilocin, c. 1000 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "taino-cohoba",
+    "name": "Taíno cohoba",
+    "country": "Dominican Republic",
+    "hint": "Hispaniola; Anadenanthera peregrina snuff, zemí cohoba stands, c. 1000-1500 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "mississippian-datura",
+    "name": "Mississippian datura effigy vessels",
+    "country": "United States",
+    "hint": "Datura seed-pod ceramic vessels, c. 1200-1500 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "mixtec-codex",
+    "name": "Codex Vindobonensis mushroom ceremony",
+    "country": "Mexico",
+    "hint": "Oaxaca; Mixtec codex showing mushroom ritual, c. 14th c CE",
+    "disputedHint": false
+  },
+  {
+    "id": "xochipilli",
+    "name": "Xochipilli statue",
+    "country": "Mexico",
+    "hint": "Tlalmanalco; Aztec god of flowers carved with psychoactive plants (Wasson), c. 1450-1521 CE",
+    "disputedHint": true
+  },
+  {
+    "id": "llullaillaco",
+    "name": "Llullaillaco mummies",
+    "country": "Argentina",
+    "hint": "Inca capacocha children; coca and alcohol in hair, c. 1500 CE",
+    "disputedHint": false
+  },
+  {
+    "id": "pinwheel-cave",
+    "name": "Pinwheel Cave",
+    "country": "United States",
+    "hint": "California; Chumash datura quids in the cave ceiling, c. 1500s-1800s CE",
+    "disputedHint": false
+  },
+  {
+    "id": "florentine-codex",
+    "name": "Teonanácatl in the Florentine Codex",
+    "country": "Mexico",
+    "hint": "Sahagún; Aztec mushrooms, peyote, ololiuhqui, 1540s-1570s",
+    "disputedHint": false
+  },
+  {
+    "id": "kanna",
+    "name": "Kanna in Namaqualand",
+    "country": "South Africa",
+    "hint": "Khoikhoi use of Sceletium tortuosum, first recorded 1600s",
+    "disputedHint": false
+  },
+  {
+    "id": "koryak-fly-agaric",
+    "name": "Koryak fly-agaric use (Kamchatka)",
+    "country": "Russia",
+    "hint": "Ethnographic; Amanita muscaria, 17th-18th c accounts",
+    "disputedHint": false
+  },
+  {
+    "id": "game-pass",
+    "name": "Game Pass Shelter (San trance art)",
+    "country": "South Africa",
+    "hint": "Drakensberg; 'Rosetta Stone' of San trance art, a few thousand years old; plant use disputed",
+    "disputedHint": true
+  },
+  {
+    "id": "huichol-wirikuta",
+    "name": "Wirikuta peyote pilgrimage",
+    "country": "Mexico",
+    "hint": "Wixárika (Huichol) pilgrimage, San Luis Potosí; ethnographic with ancient roots",
+    "disputedHint": false
+  },
+  {
+    "id": "mazatec-mushrooms",
+    "name": "Mazatec mushroom velada (Huautla de Jiménez)",
+    "country": "Mexico",
+    "hint": "María Sabina, Wasson 1955; Psilocybe; ethnographic",
+    "disputedHint": false
+  },
+  {
+    "id": "ayahuasca",
+    "name": "Ayahuasca in the upper Amazon",
+    "country": "Peru",
+    "hint": "Banisteriopsis caapi + Psychotria viridis; ethnographic, antiquity debated",
+    "disputedHint": true
+  },
+  {
+    "id": "kava",
+    "name": "Kava in Vanuatu and the Pacific",
+    "country": "Vanuatu",
+    "hint": "Piper methysticum, domesticated in northern Vanuatu c. 3,000 BP; ethnographic",
+    "disputedHint": false
+  },
+  {
+    "id": "pituri",
+    "name": "Pituri trade (Mulligan River)",
+    "country": "Australia",
+    "hint": "Duboisia hopwoodii; Aboriginal trade routes, ethnographic, deep antiquity",
+    "disputedHint": false
+  },
+  {
+    "id": "iboga",
+    "name": "Iboga and Bwiti",
+    "country": "Gabon",
+    "hint": "Tabernanthe iboga; Bwiti initiation, ethnographic",
+    "disputedHint": false
+  }
 ]
